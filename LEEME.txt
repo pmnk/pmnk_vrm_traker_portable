@@ -1,13 +1,14 @@
-﻿VRM Mirror v0.1.0 (Edicion Portable)
+﻿VRM Traker v0.1.0 (Edicion Portable)
 =======================================
 
-Esta carpeta es 100% portable y no requiere instalar Visual C++ ni DLLs externas en Windows 10/11.
+Esta carpeta es 100% portable y no requiere instalar Visual C++ ni Python en Windows 10/11.
 
 Estructura de carpetas:
-- vrm_mirror.exe      -> Ejecutable principal
+- vrm_traker.exe      -> Ejecutable principal
 - portable.flag       -> Indica a la app que guarde sus datos aqui mismo en data/
 - locales/            -> Plantillas oficiales de idioma (es.json, en.json, ja.json, zh.json)
-- data/config/        -> Tu configuracion y lista de modelos (config.json)
+- tracking_models/    -> Modelos neuronales MediaPipe ONNX (rostro 468pt + manos 21pt) y motor ONNX Runtime
+- data/config/        -> Tu configuracion, lista de modelos y animaciones (config.json)
 - data/languages/     -> Tus traducciones personalizadas (.json)
 - data/models/        -> Carpeta sugerida para tus modelos .vrm
 - data/cache/         -> Archivos temporales y descargas de actualizaciones

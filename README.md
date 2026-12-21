@@ -1,18 +1,189 @@
-﻿# VRM Mirror — Edición Portable (Windows)
+# VRM Traker — Manual de Usuario (Edición Portable)
 
-Descarga y actualizaciones oficiales de **VRM Mirror** (v0.1.0) — 100% autónomo en Windows 10/11, sin instaladores externos ni DLLs adicionales.
+**VRM Traker** es una aplicación nativa de escritorio para **Windows 10/11** escrita en Rust que te permite cargar y animar avatares 3D `.vrm` (VRM 0.x y VRM 1.0) en tiempo real, **100% autónoma** (sin instalar Python, Unity ni librerías externas).
 
-## Descarga rápida
+> Creado por **pmnk** • Twitch: [twitch.tv/thepmnk](https://www.twitch.tv/thepmnk)  
+> Código fuente: [github.com/pmnk/vrm_traker](https://github.com/pmnk/vrm_traker) • Descargas portables: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
+> Versión imprimible: **[Manual de Usuario en PDF (`VRM-Traker-Manual.pdf`)](VRM-Traker-Manual.pdf)**
 
-1. Descarga **$ZipName** (o clona este repositorio).
-2. Descomprime la carpeta en cualquier ubicación y ejecuta **rm_mirror.exe**.
-3. Tus configuraciones, biblioteca .vrm e idiomas personalizados se guardan dentro de data/ y **se conservan intactos** cuando actualices desde la app (*Ajustes → Actualizaciones*).
+---
 
-## Idiomas incluidos
+## Tabla de contenido
 
-- Español (es)
-- English (en)
-- 日本語 (ja)
-- 简体中文 (zh)
+1. [Descarga, instalación y actualizaciones](#1-descarga-instalación-y-actualizaciones)
+2. [Inicio rápido y controles de la ventana 3D](#2-inicio-rápido-y-controles-de-la-ventana-3d)
+3. [Biblioteca de avatares (.vrm)](#3-biblioteca-de-avatares-vrm)
+4. [Cámara IA, guía por ratón, teléfono Wi-Fi y micrófono](#4-cámara-ia-guía-por-ratón-teléfono-wi-fi-y-micrófono)
+5. [Seguimiento de manos 3D y bailes (.vrma)](#5-seguimiento-de-manos-3d-y-bailes-vrma)
+6. [Apariencia, poses y física del cabello (SpringBone)](#6-apariencia-poses-y-física-del-cabello-springbone)
+7. [Expresiones faciales y atajos globales](#7-expresiones-faciales-y-atajos-globales)
+8. [Salida limpia para OBS Studio y Discord](#8-salida-limpia-para-obs-studio-y-discord)
+9. [Integración con Twitch (Canjes de Puntos + Chat)](#9-integración-con-twitch-canjes-de-puntos--chat)
+10. [Idiomas y traducciones personalizadas](#10-idiomas-y-traducciones-personalizadas)
+11. [Solución de problemas frecuentes](#11-solución-de-problemas-frecuentes)
 
-Código fuente principal: https://github.com/pmnk/vrm_traker
+---
+
+## 1. Descarga, instalación y actualizaciones
+
+### Descarga portable (recomendada)
+1. Descarga **`VRM-Traker-v0.1.0-portable.zip`** desde el repositorio portable.
+2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
+3. Ejecuta **`vrm_traker.exe`**.
+
+### Estructura de carpetas
+| Archivo / Carpeta | Función |
+|---|---|
+| `vrm_traker.exe` | Ejecutable principal nativo de Windows. |
+| `portable.flag` | Activa el modo portable (guarda todo dentro de `data/`). |
+| `tracking_models/` | Modelos neuronales MediaPipe ONNX (rostro 468 pts + manos 21 pts) y motor ONNX Runtime. |
+| `locales/` | Idiomas oficiales integrados (`es.json`, `en.json`, `ja.json`, `zh.json`). |
+| `data/config/` | Tu configuración, biblioteca de rutas `.vrm`/`.vrma`, reglas de Twitch y posiciones (`config.json`). |
+| `data/languages/` | Tus traducciones personalizadas `.json`. |
+| `data/models/` | Carpeta sugerida para guardar modelos `.vrm` si lo deseas. |
+| `data/cache/` | Caché temporal para descargas de actualizaciones. |
+
+### Actualizaciones sin perder tus datos
+- Ve a **Ajustes → Actualizaciones** y pulsa **Buscar actualizaciones**.
+- Al actualizar, tu carpeta `data/` (modelos recientes, `.vrma`, ajustes e idiomas propios) **se conserva intacta**.
+
+---
+
+## 2. Inicio rápido y controles de la ventana 3D
+
+Al abrir **VRM Traker** verás dos ventanas:
+- **Panel de Control:** desde **Inicio** puedes activar/apagar en 1 clic tu avatar, cámara, micrófono, salida OBS, Twitch y poses rápidas.
+- **Ventana del Avatar (3D):** ventana flotante independiente lista para usar en tu escritorio o capturar en OBS.
+
+### Controles con el ratón sobre la ventana del avatar
+| Acción | Control |
+|---|---|
+| **Girar cámara** | Arrastrar con clic izquierdo *(en modo sin bordes: clic derecho)* |
+| **Mover personaje (X / Y)** | Arrastrar con clic derecho o botón central |
+| **Acercar / Alejar (Zoom)** | Rueda del ratón *(rango ampliado hasta 14 m para modelos grandes)* |
+| **Mover teclado 3D en vivo** | `Shift` + arrastrar con clic izquierdo (cuando el teclado virtual está visible) |
+| **Cargar `.vrm` o `.vrma`** | Arrastrar y soltar el archivo directamente sobre cualquiera de las dos ventanas |
+
+En la barra inferior de la ventana del avatar también tienes accesos rápidos para **Poses**, **Encuadres** (*Rostro / Busto / Cuerpo*), **Mirar al frente**, **Fijar cabeza**, **Teclado 3D** y **Ocultar (OBS)**.
+
+---
+
+## 3. Biblioteca de avatares (.vrm)
+
+1. Abre la pestaña **Avatares**.
+2. Pulsa **`+ Añadir avatares .vrm...`** o arrastra uno o varios archivos `.vrm` a la ventana.
+3. **Sin duplicar archivos:** VRM Traker guarda únicamente la ruta original de cada archivo y extrae su miniatura automáticamente.
+4. Cambia entre vista **Tarjetas** o **Lista**, busca por nombre o creador y haz clic en **Usar** para cambiar de personaje al instante.
+
+---
+
+## 4. Cámara IA, guía por ratón, teléfono Wi-Fi y micrófono
+
+### Cámara y seguimiento facial (IA 468 puntos)
+- Ve a **Cámara y Voz → Cámara**, elige tu webcam y pulsa **Encender cámara**.
+- **Privacidad por defecto:** tu video real permanece oculto y solo se muestra la malla facial 3D de 468 puntos (puedes activar *Mostrar mi rostro real* si deseas verlo al calibrar).
+- Pulsa **Centrar mi rostro** mirando al frente para calibrar el ángulo `0°`.
+- Si el parpadeo por cámara falla con gafas o poca luz, puedes desactivar **Seguimiento de ojos por cámara** para usar parpadeo automático natural.
+
+### Guía por ratón cuando no hay cámara
+- Si apagas la cámara o no se detecta tu rostro, y tienes activada la opción **Seguir el ratón con la cabeza (cuando la cámara está apagada)** (activada por defecto), el avatar girará suavemente la cabeza hacia donde muevas el cursor en pantalla.
+
+### Conectar teléfono por Wi-Fi (estilo VTube Studio)
+- Ve a **Cámara y Voz → Teléfono Wi-Fi**.
+- Conecta PC y teléfono al mismo Wi-Fi, copia la **IP y puerto** en tu app móvil (**Waidayo**, **MeowFace** o **iFacialMocap**) y pulsa **Activar conexión Wi-Fi**.
+- También puedes usar apps de webcam virtual (**DroidCam**, **Iriun**, **Camo** u **OBS Virtual Camera**) directamente desde la pestaña **Cámara**.
+
+### Micrófono y Lip-Sync (vocales A/I/U/E/O)
+- Ve a **Cámara y Voz → Micrófono y Boca**, elige tu micrófono y activa **Activar micrófono en vivo**.
+- Ajusta **Volumen del micrófono**, **Filtro de ruido de fondo** (línea amarilla en el medidor) y **Apertura máxima de boca** para que la boca se mueva natural al hablar sin abrirse de más.
+
+---
+
+## 5. Seguimiento de manos 3D y bailes (.vrma)
+
+### Modos de manos (**Manos y Bailes → Tracking de Manos**)
+- **Teclado + Ratón:** muestra un teclado y ratón virtual 3D frente al avatar (en poses sentadas). Al escribir, cada dedo presiona su tecla; al mover o hacer clic en el ratón, el dedo índice/medio presiona el botón real. Puedes ajustar altura, distancia, inclinación y tamaño separado del teclado y del ratón.
+- **Cámara (Manos):** usa MediaPipe Hands (21 articulaciones 3D por mano) para seguir tus manos y dedos reales frente a la webcam.
+- **Desactivado:** mantiene las manos relajadas según la pose elegida.
+
+### Bailes rítmicos y animaciones `.vrma` (**Manos y Bailes → Bailes y Animaciones**)
+- Incluye **8 coreografías rítmicas** (K-Pop, Hip-Hop, Salsa, Electro Shuffle, Disco, Urbano, Anime Kawaii y Club) con control de **BPM**, **Energía** y **Bucle**.
+- **Biblioteca `.vrma`:** pulsa **`+ Añadir animaciones .vrma...`** (o arrastra un `.vrma` a la ventana). Tus animaciones guardadas aparecen directamente en la cuadrícula de **Tus bailes personalizados (.vrma)** y también en el selector **Bailar** de Twitch.
+- **Posición de cámara al bailar:** configura una posición por defecto para todos los bailes o una específica por cada baile (*Cuerpo completo*, *Plano medio*, *Rostro* o *Posición personalizada* con **Capturar posición actual**). Al iniciar el baile, la cámara se mueve suavemente y al terminar **regresa a tu posición original**.
+- Al abrir el programa **nunca arranca bailando** aunque hayas dejado un baile activo al cerrar.
+
+---
+
+## 6. Apariencia, poses y física del cabello (SpringBone)
+
+En la pestaña **Apariencia** encontrarás 4 sub-secciones:
+- **Iluminación y Colores:** 4 estilos rápidos (*Anime Natural*, *Cálido*, *Neón Gamer*, *Suave Pastel*) más controles de luz principal, relleno, sombras toon, brillo de bordes, sombra en el suelo, exposición y saturación.
+- **Poses y Posición:** 7 poses predefinidas, controles finos de cámara 3D y el motor opcional de **Física del cabello y ropa (SpringBone + Colisiones)**:
+  - Compatible con **VRM 0.x** (`secondaryAnimation`) y **VRM 1.0** (`VRMC_springBone`).
+  - Utiliza los colisionadores del cuerpo del VRM junto con colisionadores anatómicos suaves de torso, cuello y hombros para evitar que el pelo atraviese el cuerpo.
+  - Puedes activarlo/desactivarlo cuando quieras y regular su suavidad (`0.25 – 1.80`).
+- **Ventana y Fondo:** modo siempre visible, sin bordes, fondo transparente, bloqueo de clics (*click-through*), fondos Chroma verde/azul y tamaños rápidos.
+- **Salida OBS:** transmisión limpia sin botones ni bordes (detallada en la sección 8).
+
+---
+
+## 7. Expresiones faciales y atajos globales
+
+En la pestaña **Expresiones**:
+1. Elige la **Duración del gesto**:
+   - **Siempre:** queda fija hasta que la vuelvas a pulsar o elijas *Volver a cara neutra*.
+   - **Temporal:** regresa sola a cara neutra después de los segundos configurados.
+2. Asigna una **tecla rápida** a cada expresión (*Feliz*, *Enojado*, *Triste*, *Sorprendido*, *Neutral*). Los atajos funcionan en segundo plano incluso mientras juegas o usas otra aplicación.
+3. En **Animaciones automáticas** puedes activar/desactivar Lip-Sync, seguimiento de ojos, seguimiento de cabeza por ratón, parpadeo automático, respiración y física de cabello.
+
+---
+
+## 8. Salida limpia para OBS Studio y Discord
+
+Si quieres capturar **únicamente el avatar 3D** sin que aparezcan botones, barras ni el panel de control:
+
+1. Ve a **Apariencia → Salida OBS**.
+2. Elige el modo de fondo:
+   - **Fondo transparente real (PNG alfa):** ideal para superponer sobre tu juego en OBS sin usar filtro Chroma Key.
+   - **MJPEG ultrarrápido:** con opción de fondo verde Chroma Key (`#00FF00`) para máxima fluidez.
+3. Pulsa **Activar salida limpia OBS** y haz clic en **Copiar URL** (`http://127.0.0.1:18765/obs`).
+4. En **OBS Studio**, añade una **Fuente de Navegador**, pega la URL y ajusta el ancho/alto a tu gusto.
+5. *(Opcional)* Para usarlo en **Discord, Zoom o Meet**, pulsa **Iniciar cámara virtual** dentro de OBS.
+
+---
+
+## 9. Integración con Twitch (Canjes de Puntos + Chat)
+
+Conecta tu canal para que tus espectadores activen bailes, `.vrma`, expresiones, poses o cambios de avatar en vivo:
+
+1. Ve a la pestaña **Twitch**.
+2. Pulsa **Iniciar sesión con Twitch**: se abrirá tu navegador para autorizar **VRM Traker** en 1 clic (no necesitas crear apps ni configurar Client ID manualmente).
+3. Al autorizar, VRM Traker se conecta automáticamente a **EventSub** (canjes de Puntos del Canal) y al **Chat**, y carga la lista de tus recompensas activas.
+4. Pulsa **`+ Nueva regla de Twitch`** para abrir el **Asistente paso a paso**:
+   - **Paso 1 (Disparador):** elige un **Canje de Puntos del Canal** desde el desplegable de tus canjes activos (pulsa *Actualizar canjes* si creaste uno nuevo) o un **Comando de Chat** (ej. `!kpop`).
+   - **Paso 2 (Acción):** elige *Bailar* (integrados o tus `.vrma` con `★`), *Expresión facial*, *Cambiar pose*, *Cambiar modelo .vrm* o *Detener baile*. Para bailes puedes elegir la posición de cámara (*Usar la posición del baile*, *Cuerpo completo*, *Personalizada*, etc.) con regreso automático al terminar.
+   - **Paso 3 (Tiempo y Cooldown):** define si la acción tiene duración límite (en segundos) y enfriamiento (*cooldown*) anti-spam.
+5. Usa **Probar** en cualquier regla para verificarla antes del stream y revisa el **Registro en vivo de Twitch** abajo.
+
+> Nota: Los **Canjes de Puntos del Canal** requieren una cuenta de Twitch Afiliado o Partner. Los **Comandos de Chat (`!comando`)** funcionan en cualquier canal incluso sin iniciar sesión OAuth.
+
+---
+
+## 10. Idiomas y traducciones personalizadas
+
+- Ve a **Ajustes → Idioma** y selecciona entre los 4 idiomas integrados: **Español (`es`)**, **English (`en`)**, **日本語 (`ja`)** y **简体中文 (`zh`)**.
+- **Crea tu propia traducción:** despliega *Crear o gestionar traducciones personalizadas (.json)*, descarga cualquiera de las plantillas oficiales, edita los textos en un editor de texto y cárgala con **Importar traducción (.json)...**. Se guardará en `data/languages/` y no se perderá al actualizar.
+
+---
+
+## 11. Solución de problemas frecuentes
+
+- **La cámara no muestra mi rostro:** por privacidad el video real viene desactivado; solo se dibuja la malla facial. Si quieres ver tu video para encuadrar, marca *Mostrar mi rostro real* en **Cámara y Voz → Cámara**.
+- **El modelo `.vrm` se ve muy grande o cortado:** usa la rueda del ratón sobre la ventana del avatar para alejarlo (hasta 14 m) o pulsa el encuadre **Cuerpo** en la barra inferior.
+- **El parpadeo tiembla o se queda cerrado (gafas / poca luz):** desactiva *Seguimiento de ojos por cámara* en **Cámara y Voz → Cámara** para usar parpadeo automático.
+- **El pelo atraviesa el pecho:** asegúrate de tener activada la casilla *Activar física de cabello y ropa* en **Apariencia → Poses y Posición**.
+- **No aparecen mis canjes en Twitch:** verifica que hayas iniciado sesión con el botón morado **Iniciar sesión con Twitch** y pulsa **Actualizar canjes**.
+
+---
+
+*VRM Traker — Desarrollado por **pmnk** ([twitch.tv/thepmnk](https://www.twitch.tv/thepmnk))*

@@ -1,9 +1,9 @@
 ﻿{
     "version":  "0.1.0",
-    "published_at":  "2026-12-21T10:53:31-05:00",
-    "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_mirror.exe",
+    "published_at":  "2026-12-21T17:39:03-05:00",
+    "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
     "channel":  "stable",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Mirror-v0.1.0-portable.zip",
-    "zip_file":  "VRM-Mirror-v0.1.0-portable.zip",
-    "notes":  "VRM Mirror v0.1.0 portable: motor 3D VRM 0.x/1.0, tracking facial/manos/teclado 3D, 8 bailes fluidos, expresiones con atajos globales y 4 idiomas (es/en/ja/zh)."
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.1.0-portable.zip",
+    "zip_file":  "VRM-Traker-v0.1.0-portable.zip",
+    "notes":  "VRM Traker v0.1.0: MediaPipe IA 468pt/21pt, fisica SpringBone con colisiones, salida OBS limpia, Twitch 1-clic, guia por raton y manual PDF"
 }
