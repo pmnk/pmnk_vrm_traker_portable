@@ -11,11 +11,11 @@
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.1.3-portable.zip`** from the portable repository.
+1. Download **`VRM-Traker-v0.1.4-portable.zip`** from the portable repository.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
-3. To update without losing settings, go to **Settings → Updates → Check for updates**. Your `data/` folder (models, `.vrma`, Twitch rules, and custom languages) is preserved intact.
+3. To update without losing settings, go to **Settings → Updates → Check for updates**. Your `data/` folder (models, `.vrma`, Twitch rules, and custom languages) is preserved intact. The app also checks on startup: a red dot on **Settings** means there is a new version. Nothing is installed unless you ask.
 
 | File / Folder | Purpose |
 |---|---|
@@ -62,7 +62,7 @@
 ## 5. 3D Hand Tracking & Dances (`.vrma`)
 
 - **Hand modes (`Hands & Dances → Hand Tracking`):**
-  - **Keyboard + Mouse:** 3D tilted virtual keyboard & mouse in seated poses with per-finger typing and realistic mouse button clicks. Adjust height, distance, tilt, and separate keyboard/mouse sizes.
+  - **Keyboard + Mouse:** 3D tilted virtual keyboard & mouse in seated poses with per-finger typing and realistic mouse button clicks. Adjust height, distance, tilt, and separate keyboard/mouse sizes. In **Camera & Voice → Phone Wi-Fi** choose whether the keyboard, mouse or an **Xbox-compatible controller** (initial support) moves the hands; with the controller they move as if you were playing with keyboard and mouse.
   - **Webcam Hands:** MediaPipe Hands (21 3D joints per hand) tracking your real hands and fingers.
   - **Disabled:** relaxed hands matching your selected pose.
 - **Rhythmic Dances & `.vrma` (`Dances & Animations`):**

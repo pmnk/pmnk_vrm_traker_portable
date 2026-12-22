@@ -1,66 +1,58 @@
 {
-  "version": "0.1.3",
-  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.1.3-portable.zip",
+  "version": "0.1.4",
+  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.1.4-portable.zip",
   "banner_url": "https://pmnkvt.com/assets/screenshots/es/pngtuber.png",
   "languages": {
     "es": {
       "label": "🇪🇸 Español",
-      "title": "VRM Tracker v0.1.3 disponible",
+      "title": "VRM Tracker v0.1.4 disponible",
       "added": [
-        "Los ojos del avatar siguen tu mirada por cámara; sin cámara, se mueven solos de forma natural.",
-        "Movimiento corporal natural ajustable: el torso acompaña a la cabeza, respira y cambia de peso.",
-        "Nueva pantalla de carga animada."
+        "Soporte inicial para mandos compatibles con Xbox: las manos del avatar se mueven como si jugaras con teclado y ratón.",
+        "Al abrir, la app busca versiones nuevas en segundo plano y te avisa con un punto rojo en Ajustes."
       ],
       "fixed": [
-        "Mirar hacia arriba y hacia abajo ya se sigue bien, y la cabeza responde unas 3 veces más rápido.",
-        "Física del pelo más estable: menos temblor y vuelve antes a su sitio.",
-        "Cerca de la mitad de uso de CPU y salida OBS transparente más fluida.",
-        "La ventana del avatar se abre al lado del panel y ya no lo tapa mientras lo usas."
+        "Ya puedes elegir si el teclado, el ratón o el mando mueven las manos del avatar.",
+        "Las reglas de Twitch se leen completas y sus botones ya no se montan sobre el texto.",
+        "Las vocales del micrófono aparecen alineadas con sus barras."
       ]
     },
     "en": {
       "label": "🇺🇸 English",
-      "title": "VRM Tracker v0.1.3 is out",
+      "title": "VRM Tracker v0.1.4 is out",
       "added": [
-        "Avatar eyes follow your gaze through the camera; with no camera they move naturally on their own.",
-        "Adjustable natural body motion: the torso follows the head, breathes and shifts its weight.",
-        "New animated loading screen."
+        "Initial support for Xbox-compatible controllers: the avatar’s hands move as if you were playing with keyboard and mouse.",
+        "On startup the app looks for new versions in the background and shows a red dot on Settings."
       ],
       "fixed": [
-        "Looking up and down is now tracked properly, and the head responds about 3x faster.",
-        "Steadier hair physics: less jitter and a quicker return to rest.",
-        "About half the CPU usage and smoother transparent OBS output.",
-        "The avatar window opens beside the panel and no longer covers it while you use it."
+        "You can now choose whether the keyboard, mouse or controller moves the avatar’s hands.",
+        "Twitch rules are fully readable and their buttons no longer cover the text.",
+        "Microphone vowels now line up with their bars."
       ]
     },
     "ja": {
       "label": "🇯🇵 日本語",
-      "title": "VRM Tracker v0.1.3 リリース",
+      "title": "VRM Tracker v0.1.4 リリース",
       "added": [
-        "カメラでアバターの目が視線に追従。カメラなしでも自然に動きます。",
-        "自然な体の動き（強さ調整可）：頭に合わせて上半身が動き、呼吸や重心移動も表現。",
-        "ロード画面をアニメーション付きに一新。"
+        "Xbox互換コントローラーに初期対応：キーボードとマウスで遊んでいるようにアバターの手が動きます。",
+        "起動時にバックグラウンドで新しいバージョンを確認し、「設定」の赤い点でお知らせします。"
       ],
       "fixed": [
-        "上下を向く動きを正しく追従し、頭の反応が約3倍速くなりました。",
-        "髪の物理演算が安定：揺れの震えを抑え、元の位置へ素早く戻ります。",
-        "CPU使用率を約半分に削減し、透過OBS出力がより滑らかに。",
-        "アバターウィンドウはパネルの横に開き、操作中のパネルを隠さなくなりました。"
+        "アバターの手を動かす機器（キーボード・マウス・コントローラー）を選べるようになりました。",
+        "Twitchルールの文字が最後まで読め、ボタンと重ならなくなりました。",
+        "マイク画面の母音表示がバーとそろいました。"
       ]
     },
     "zh": {
       "label": "🇨🇳 简体中文",
-      "title": "VRM Tracker v0.1.3 已发布",
+      "title": "VRM Tracker v0.1.4 已发布",
       "added": [
-        "角色眼睛可通过摄像头跟随你的视线；没有摄像头时也会自然转动。",
-        "可调节的自然身体动作：躯干随头部运动，并有呼吸与重心变化。",
-        "全新动画加载界面。"
+        "初步支持兼容 Xbox 的手柄：角色双手会像使用键盘和鼠标玩游戏一样动作。",
+        "启动时在后台检查新版本，并在“设置”上用红点提醒。"
       ],
       "fixed": [
-        "抬头和低头现在可以正确追踪，头部响应速度约为原来的 3 倍。",
-        "头发物理更稳定：抖动更少，回位更快。",
-        "CPU 占用约减半，OBS 透明输出更流畅。",
-        "角色窗口会在面板旁边打开，使用面板时不再遮挡。"
+        "现在可以选择由键盘、鼠标或手柄驱动角色的双手。",
+        "Twitch 规则可完整显示，按钮不再遮挡文字。",
+        "麦克风页面的元音与音量条对齐。"
       ]
     }
   }
