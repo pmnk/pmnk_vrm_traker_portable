@@ -1,9 +1,9 @@
 ﻿{
-    "version":  "0.1.1",
-    "published_at":  "2026-12-21T19:20:20-05:00",
+    "version":  "0.1.2",
+    "published_at":  "2026-12-22T09:56:16-05:00",
     "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
     "channel":  "stable",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.1.1-portable.zip",
-    "zip_file":  "VRM-Traker-v0.1.1-portable.zip",
-    "notes":  "VRM Traker v0.1.1: OBS continua activo al ocultar/minimizar ventana del avatar, nombrar y renombrar bailes .vrma en cualquier momento, bloqueo de instancia unica, ventana sin superponerse por defecto, VERSIONINFO/manifiesto Windows y manuales en ES/EN/JA/ZH + PDF."
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.1.2-portable.zip",
+    "zip_file":  "VRM-Traker-v0.1.2-portable.zip",
+    "notes":  "v0.1.2: Modo PNGTuber 2D por microfono (1/2/4 PNG, GIF/WebP y secuencias por FPS/volumen), trackers apagados por defecto, salida OBS 60 FPS en 2do plano y Twitch 3D/PNGTuber."
 }

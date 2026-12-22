@@ -5,13 +5,13 @@
 > 官方网站: [pmnkvt.com](https://pmnkvt.com) • 便携版下载: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
 > 可打印版本: **[PDF 用户手册 (`VRM-Traker-Manual-zh.pdf`)](../VRM-Traker-Manual-zh.pdf)**
 
-**VRM Traker** 是一款使用 Rust 编写的 **Windows 10/11** 原生桌面软件，用于实时加载和驱动 3D `.vrm` 虚拟形象（兼容 VRM 0.x 与 VRM 1.0），**100% 绿色便携独立运行**（无需安装 Python、Unity 或其他运行库）。
+**VRM Traker** 是一款使用 Rust 编写的 **Windows 10/11** 原生桌面软件，同时支持 **3D `.vrm` 虚拟形象**（VRM 0.x / 1.0）与 **纯麦克风驱动的 2D PNGTuber**（PNG、动态 GIF、WebP 及序列帧），**100% 绿色便携独立运行**。所有追踪器（摄像头、手部、鼠标引导、物理）默认均为 **关闭状态**，由你按需开启。
 
 ---
 
 ## 1. 下载、便携运行与更新
 
-1. 从便携版仓库下载 **`VRM-Traker-v0.1.1-portable.zip`**。
+1. 从便携版仓库下载 **`VRM-Traker-v0.1.2-portable.zip`**。
 2. 解压到任意可写目录（例如 `C:\VRM-Traker\`），双击运行 **`vrm_traker.exe`**。
    - **单实例保护：** 如果程序已在运行，再次双击 `.exe` 会直接唤起已有窗口，不会重复打开多个实例。
    - 首次运行时若 Windows SmartScreen 提示“Windows 已保护你的电脑”，点击 **更多信息 → 仍要运行** 即可。
@@ -43,11 +43,10 @@
 
 ---
 
-## 3. 虚拟形象库（`.vrm`）
+## 3. 虚拟形象库（`.vrm`）与 2D PNGTuber 模式
 
-- 在 **虚拟形象** 页面点击 **`+ 添加 .vrm 形象...`** 或直接拖放文件。
-- **不复制占用硬盘：** 仅保存原文件路径并自动生成面部缩略图。
-- 支持 **卡片 / 列表** 视图切换、按名称或作者搜索，一键切换模型。
+- **3D 虚拟形象（`虚拟形象 → 3D .vrm`）：** 点击 **`+ 添加 .vrm 形象...`** 或直接拖放，不复制文件、自动生成缩略图并支持卡片/列表视图。
+- **2D PNGTuber 模式（`虚拟形象 → PNGTuber 2D`）：** 无需摄像头，仅靠麦克风即可驱动 **1、2 或 4 张经典立绘**（静音 / 说话 / 眨眼，支持 **PNG / JPG / 动态 GIF / WebP**），或拖入多张图片组成 **说话序列帧**（支持 **FPS 循环** 或 **按麦克风音量分层**）。自带开口弹跳、弹性形变、呼吸、大声震动、静音变暗、自定义全局快捷键、隐藏窗口不断流的 60 FPS OBS 透明输出，以及 Twitch 兑换临时切换 `3D ↔ PNG`。
 
 ---
 

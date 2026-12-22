@@ -5,7 +5,7 @@
 > Web oficial: [pmnkvt.com](https://pmnkvt.com) • Descargas portables: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
 > Versión imprimible: **[Manual de Usuario en PDF (`VRM-Traker-Manual.pdf`)](VRM-Traker-Manual.pdf)**
 
-**VRM Traker** es una aplicación nativa de escritorio para **Windows 10/11** escrita en Rust que te permite cargar y animar avatares 3D `.vrm` (VRM 0.x y VRM 1.0) en tiempo real, **100% autónoma** (sin instalar Python, Unity ni librerías externas).
+**VRM Traker** es una aplicación nativa de escritorio para **Windows 10/11** escrita en Rust que te permite animar **avatares 3D `.vrm`** (VRM 0.x y VRM 1.0) y **avatares 2D PNGTuber por micrófono** (PNG, GIF, WebP y secuencias de frames), **100% autónoma** (sin instalar Python, Unity ni librerías externas). Todos los trackers (cámara, manos, seguimiento por ratón y física) inician **desactivados por defecto** para que actives únicamente lo que quieras usar.
 
 ---
 
@@ -28,7 +28,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.1.1-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.1.2-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -71,12 +71,21 @@ En la barra inferior de la ventana del avatar también tienes accesos rápidos p
 
 ---
 
-## 3. Biblioteca de avatares (.vrm)
+## 3. Biblioteca de avatares (.vrm) y Modo PNGTuber 2D
 
-1. Abre la pestaña **Avatares**.
+### Avatares 3D (`.vrm`)
+1. Abre **Avatares → 3D (.vrm)**.
 2. Pulsa **`+ Añadir avatares .vrm...`** o arrastra uno o varios archivos `.vrm` a la ventana.
 3. **Sin duplicar archivos:** VRM Traker guarda únicamente la ruta original de cada archivo y extrae su miniatura automáticamente.
 4. Cambia entre vista **Tarjetas** o **Lista**, busca por nombre o creador y haz clic en **Usar** para cambiar de personaje al instante.
+
+### Modo PNGTuber 2D (Reactivo por micrófono)
+Ideal si usas uno o varios PNGs sin cámara ni modelo 3D:
+1. Abre **Avatares → PNGTuber 2D** y pulsa **Activar modo PNGTuber 2D** (también puedes alternar `3D ↔ PNG` desde **Inicio** o la barra inferior del avatar).
+2. Enciende tu micrófono y carga por estado **1, 2 o 4 imágenes** (`Callado`, `Hablando`, `Parpadeando callado`, `Parpadeando hablando`) en formato **PNG, JPG, GIF animado o WebP animado** (sincronizados).
+3. **Secuencias de PNGs al hablar:** agrega 2 o más imágenes ordenadas (o arrastra 3+ imágenes a la ventana) y elige entre **Ciclo animado (FPS)** o **Por volumen del micrófono** (silencio → suave → fuerte / gritando).
+4. **Física 2D por voz:** rebote vertical al empezar a hablar, *Squash & Stretch*, respiración suave, temblor al gritar, atenuación en silencio (estilo Discord Reactive) e inclinación opcional hacia el ratón.
+5. **Estados, atajos y Twitch:** crea perfiles y estados ilimitados con teclas globales propias, salida transparente OBS a 60 FPS en 2do plano y canjes de Twitch (incluso para cambiar temporalmente de 3D a un PNGTuber meme y volver solo).
 
 ---
 
@@ -89,7 +98,7 @@ En la barra inferior de la ventana del avatar también tienes accesos rápidos p
 - Si el parpadeo por cámara falla con gafas o poca luz, puedes desactivar **Seguimiento de ojos por cámara** para usar parpadeo automático natural.
 
 ### Guía por ratón cuando no hay cámara
-- Si apagas la cámara o no se detecta tu rostro, y tienes activada la opción **Seguir el ratón con la cabeza (cuando la cámara está apagada)** (activada por defecto), el avatar girará suavemente la cabeza hacia donde muevas el cursor en pantalla.
+- Si apagas la cámara o no se detecta tu rostro y activas la opción **Seguir el ratón con la cabeza (cuando la cámara está apagada)** (desactivada por defecto en instalaciones limpias), el avatar girará suavemente la cabeza hacia donde muevas el cursor en pantalla.
 
 ### Conectar teléfono por Wi-Fi (estilo VTube Studio)
 - Ve a **Cámara y Voz → Teléfono Wi-Fi**.

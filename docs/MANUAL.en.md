@@ -5,13 +5,13 @@
 > Official site: [pmnkvt.com](https://pmnkvt.com) • Portable downloads: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
 > Printable guide: **[User Manual PDF (`VRM-Traker-Manual-en.pdf`)](../VRM-Traker-Manual-en.pdf)**
 
-**VRM Traker** is a native **Windows 10/11** desktop app written in Rust that loads and animates 3D `.vrm` avatars (VRM 0.x and VRM 1.0) in real time — **100% standalone** (no Python, Unity, or external runtimes required).
+**VRM Traker** is a native **Windows 10/11** desktop app written in Rust that animates both **3D `.vrm` avatars** (VRM 0.x & 1.0) and **mic-reactive 2D PNGTuber avatars** (PNG, animated GIF, WebP, and frame sequences) — **100% standalone** (no Python, Unity, or external runtimes). All trackers (camera, hands, mouse-guide, physics) start **off by default** so you enable only what you use.
 
 ---
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.1.1-portable.zip`** from the portable repository.
+1. Download **`VRM-Traker-v0.1.2-portable.zip`** from the portable repository.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
@@ -43,11 +43,10 @@
 
 ---
 
-## 3. Avatar Library (`.vrm`)
+## 3. Avatar Library (`.vrm`) & 2D PNGTuber Mode
 
-- Open **Avatars** and click **`+ Add .vrm avatars...`** (or drag & drop).
-- **Zero file duplication:** only original file paths are stored and face thumbnails are generated automatically.
-- Switch between **Cards** and **List** views, search by name/creator, and swap avatars in 1 click.
+- **3D Avatars (`Avatars → 3D .vrm`):** click **`+ Add .vrm avatars...`** or drag & drop. Zero file duplication (only original paths are saved) with automatic thumbnails and **Cards / List** views.
+- **2D PNGTuber Mode (`Avatars → PNGTuber 2D`):** built for mic-only streamers — load **1, 2, or 4 images** (*Silent*, *Talking*, *Blink Silent*, *Blink Talking*) in **PNG, JPG, animated GIF, or animated WebP**, or drop a **multi-frame PNG sequence** driven by **FPS loop** or **microphone volume levels**. Includes hop bounce, squash & stretch, breathing, shout shake, silent dimming, optional mouse tilt, custom states with global hotkeys, 60 FPS transparent background OBS output, and 1-click Twitch triggers (even temporary `3D ↔ PNG` switches).
 
 ---
 
