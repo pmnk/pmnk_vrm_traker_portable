@@ -3,7 +3,7 @@
   "name": "Chinese (Simplified)",
   "native_name": "简体中文",
   "author": "pmnk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "strings": {
     "app.panel_subtitle": "控制面板",
     "app.status_ready": "准备就绪。请选择一个 .vrm 虚拟形象，或调整摄像头与麦克风。",
@@ -403,6 +403,11 @@
     "dance.vrma_desc": "添加 .vrma / .glb 动画（仅保存原始路径，不重复复制文件），可在此列表或 Twitch 兑换中一键触发。",
     "dance.btn_load_vrma": "+ 添加 .vrma 动画...",
     "dance.btn_play_vrma": "播放",
+    "dance.rename_btn": "重命名",
+    "dance.rename_title": "设置舞蹈名称 (.vrma)",
+    "dance.rename_prompt": "为此舞蹈动画输入一个方便识别的名称：",
+    "dance.rename_save": "保存名称",
+    "dance.rename_keep": "保持当前",
     "dance.vrma_empty": "尚未保存 .vrma 动画。点击“+ 添加 .vrma 动画...”或将 .vrma 文件拖入窗口。",
 
     "nav.twitch": "Twitch",

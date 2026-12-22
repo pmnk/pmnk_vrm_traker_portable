@@ -1,10 +1,11 @@
 # VRM Traker — Manual de Usuario (Edición Portable)
 
-**VRM Traker** es una aplicación nativa de escritorio para **Windows 10/11** escrita en Rust que te permite cargar y animar avatares 3D `.vrm` (VRM 0.x y VRM 1.0) en tiempo real, **100% autónoma** (sin instalar Python, Unity ni librerías externas).
-
+> 🌐 **Idioma / Language:** **Español** · [English](docs/MANUAL.en.md) · [日本語](docs/MANUAL.ja.md) · [简体中文](docs/MANUAL.zh.md)  
 > Creado por **pmnk** • Twitch: [twitch.tv/thepmnk](https://www.twitch.tv/thepmnk)  
 > Código fuente: [github.com/pmnk/vrm_traker](https://github.com/pmnk/vrm_traker) • Descargas portables: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
 > Versión imprimible: **[Manual de Usuario en PDF (`VRM-Traker-Manual.pdf`)](VRM-Traker-Manual.pdf)**
+
+**VRM Traker** es una aplicación nativa de escritorio para **Windows 10/11** escrita en Rust que te permite cargar y animar avatares 3D `.vrm` (VRM 0.x y VRM 1.0) en tiempo real, **100% autónoma** (sin instalar Python, Unity ni librerías externas).
 
 ---
 
@@ -27,9 +28,11 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.1.0-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.1.1-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
+   - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
+   - Si Windows SmartScreen muestra *«Windows protegió su PC»* la primera vez, pulsa **Más información → Ejecutar de todas formas**.
 
 ### Estructura de carpetas
 | Archivo / Carpeta | Función |
@@ -53,7 +56,7 @@
 
 Al abrir **VRM Traker** verás dos ventanas:
 - **Panel de Control:** desde **Inicio** puedes activar/apagar en 1 clic tu avatar, cámara, micrófono, salida OBS, Twitch y poses rápidas.
-- **Ventana del Avatar (3D):** ventana flotante independiente lista para usar en tu escritorio o capturar en OBS.
+- **Ventana del Avatar (3D):** ventana flotante independiente lista para usar en tu escritorio o capturar en OBS *(por defecto NO se superpone sobre otras ventanas; puedes activar «Siempre encima» si lo deseas en **Apariencia → Ventana y Fondo**)*.
 
 ### Controles con el ratón sobre la ventana del avatar
 | Acción | Control |
@@ -108,7 +111,7 @@ En la barra inferior de la ventana del avatar también tienes accesos rápidos p
 
 ### Bailes rítmicos y animaciones `.vrma` (**Manos y Bailes → Bailes y Animaciones**)
 - Incluye **8 coreografías rítmicas** (K-Pop, Hip-Hop, Salsa, Electro Shuffle, Disco, Urbano, Anime Kawaii y Club) con control de **BPM**, **Energía** y **Bucle**.
-- **Biblioteca `.vrma`:** pulsa **`+ Añadir animaciones .vrma...`** (o arrastra un `.vrma` a la ventana). Tus animaciones guardadas aparecen directamente en la cuadrícula de **Tus bailes personalizados (.vrma)** y también en el selector **Bailar** de Twitch.
+- **Biblioteca `.vrma` y renombrado:** pulsa **`+ Añadir animaciones .vrma...`** (o arrastra un `.vrma` a la ventana). Al importar, VRM Traker te pide un **nombre personalizado** (proponiendo el nombre del archivo en lugar del genérico `"Animation"`) y además puedes pulsar **Renombrar** en cualquier baile guardado. Tus bailes aparecen directamente en la cuadrícula **Tus bailes personalizados (.vrma)** y en el selector **Bailar** de Twitch.
 - **Posición de cámara al bailar:** configura una posición por defecto para todos los bailes o una específica por cada baile (*Cuerpo completo*, *Plano medio*, *Rostro* o *Posición personalizada* con **Capturar posición actual**). Al iniciar el baile, la cámara se mueve suavemente y al terminar **regresa a tu posición original**.
 - Al abrir el programa **nunca arranca bailando** aunque hayas dejado un baile activo al cerrar.
 
@@ -148,7 +151,8 @@ Si quieres capturar **únicamente el avatar 3D** sin que aparezcan botones, barr
    - **MJPEG ultrarrápido:** con opción de fondo verde Chroma Key (`#00FF00`) para máxima fluidez.
 3. Pulsa **Activar salida limpia OBS** y haz clic en **Copiar URL** (`http://127.0.0.1:18765/obs`).
 4. En **OBS Studio**, añade una **Fuente de Navegador**, pega la URL y ajusta el ancho/alto a tu gusto.
-5. *(Opcional)* Para usarlo en **Discord, Zoom o Meet**, pulsa **Iniciar cámara virtual** dentro de OBS.
+5. **Puedes ocultar o minimizar la ventana del avatar sin pausar OBS:** VRM Traker cambia automáticamente a renderizado GPU fuera de pantalla (FBO) para que la señal de OBS siga fluida sin interrupciones.
+6. *(Opcional)* Para usarlo en **Discord, Zoom o Meet**, pulsa **Iniciar cámara virtual** dentro de OBS.
 
 ---
 

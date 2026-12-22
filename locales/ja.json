@@ -3,7 +3,7 @@
   "name": "Japanese",
   "native_name": "日本語",
   "author": "pmnk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "strings": {
     "app.panel_subtitle": "コントロールパネル",
     "app.status_ready": "準備完了。アバターを選ぶかカメラ・マイクを設定してください。",
@@ -403,6 +403,11 @@
     "dance.vrma_desc": ".vrma / .glb の元のパスを保存し、ここからワンクリック再生や Twitch 引き換えで起動できます。",
     "dance.btn_load_vrma": "+ .vrma を追加...",
     "dance.btn_play_vrma": "再生",
+    "dance.rename_btn": "名前変更",
+    "dance.rename_title": "ダンスの名前設定 (.vrma)",
+    "dance.rename_prompt": "このダンスのわかりやすい名前を入力してください:",
+    "dance.rename_save": "名前を保存",
+    "dance.rename_keep": "そのまま",
     "dance.vrma_empty": "保存された .vrma はまだありません。「+ .vrma を追加...」から選択するかドラッグ＆ドロップしてください。",
 
     "nav.twitch": "Twitch",

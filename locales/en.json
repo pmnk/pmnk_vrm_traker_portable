@@ -3,7 +3,7 @@
   "name": "English",
   "native_name": "English",
   "author": "pmnk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "strings": {
     "app.panel_subtitle": "Control Panel",
     "app.status_ready": "Ready. Pick a .vrm avatar or adjust your camera and mic.",
@@ -403,6 +403,11 @@
     "dance.vrma_desc": "Add .vrma / .glb files (stores original file paths without duplicating) and trigger them from this list or Twitch redemptions.",
     "dance.btn_load_vrma": "+ Add .vrma animations...",
     "dance.btn_play_vrma": "Play",
+    "dance.rename_btn": "Rename",
+    "dance.rename_title": "Name your dance (.vrma)",
+    "dance.rename_prompt": "Choose a clear name for this dance animation:",
+    "dance.rename_save": "Save name",
+    "dance.rename_keep": "Keep current",
     "dance.vrma_empty": "No .vrma animations saved yet. Click «+ Add .vrma animations...» or drag a .vrma file into the window.",
 
     "nav.twitch": "Twitch",

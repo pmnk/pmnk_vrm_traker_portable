@@ -1,0 +1,122 @@
+# VRM Traker — User Manual (Portable Edition)
+
+> 🌐 **Language / Idioma:** [Español](../README.md) · **English** · [日本語](MANUAL.ja.md) · [简体中文](MANUAL.zh.md)  
+> Created by **pmnk** • Twitch: [twitch.tv/thepmnk](https://www.twitch.tv/thepmnk)  
+> Source code: [github.com/pmnk/vrm_traker](https://github.com/pmnk/vrm_traker) • Portable downloads: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
+> Printable guide: **[User Manual PDF (`VRM-Traker-Manual.pdf`)](../VRM-Traker-Manual.pdf)**
+
+**VRM Traker** is a native **Windows 10/11** desktop app written in Rust that loads and animates 3D `.vrm` avatars (VRM 0.x and VRM 1.0) in real time — **100% standalone** (no Python, Unity, or external runtimes required).
+
+---
+
+## 1. Download, Portable Setup & Updates
+
+1. Download **`VRM-Traker-v0.1.1-portable.zip`** from the portable repository.
+2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
+   - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
+   - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
+3. To update without losing settings, go to **Settings → Updates → Check for updates**. Your `data/` folder (models, `.vrma`, Twitch rules, and custom languages) is preserved intact.
+
+| File / Folder | Purpose |
+|---|---|
+| `vrm_traker.exe` | Native Windows 64-bit executable. |
+| `portable.flag` | Keeps all user data inside `data/` next to the `.exe`. |
+| `tracking_models/` | MediaPipe ONNX models (468-pt face + 21-joint hands) and ONNX Runtime. |
+| `locales/` | Built-in languages (`es.json`, `en.json`, `ja.json`, `zh.json`). |
+| `data/config/` | Your settings, `.vrm`/`.vrma` paths, custom dance names, and Twitch rules (`config.json`). |
+| `data/languages/` | Custom `.json` translations you import. |
+
+---
+
+## 2. Home Dashboard & 3D Avatar Window Controls
+
+- **Control Panel (`Home`):** 1-click controls for your avatar, camera, microphone, OBS output, Twitch, and quick poses.
+- **Avatar Window (3D):** independent window ready for your desktop or OBS capture (not forced always-on-top by default; toggleable in **Appearance → Window & Background**).
+
+| Action in Avatar Window | How to do it |
+|---|---|
+| **Orbit camera** | Left-click drag *(borderless mode: right-click drag)* |
+| **Pan character (X / Y)** | Right-click or middle-click drag |
+| **Zoom in / out** | Mouse wheel *(extended up to 14 m for tall models)* |
+| **Move 3D virtual keyboard** | `Shift` + left-click drag while the 3D desk is visible |
+| **Load `.vrm` or `.vrma`** | Drag & drop onto either window |
+
+---
+
+## 3. Avatar Library (`.vrm`)
+
+- Open **Avatars** and click **`+ Add .vrm avatars...`** (or drag & drop).
+- **Zero file duplication:** only original file paths are stored and face thumbnails are generated automatically.
+- Switch between **Cards** and **List** views, search by name/creator, and swap avatars in 1 click.
+
+---
+
+## 4. AI Camera, Mouse Head Guide, Wi-Fi Phone & Microphone
+
+- **AI Face Tracking (468 pts) & Privacy:** in **Camera & Voice → Camera**, your real webcam video is hidden by default (only the 3D face mesh is displayed). Click **Center my face** to calibrate `0°`. You can disable camera eye-blink tracking if you wear glasses or stream in low light.
+- **Mouse Head Guide (when camera is off):** if camera tracking is off or no face is detected, the avatar smoothly turns its head toward your mouse cursor (configurable in **Camera** and **Expressions**).
+- **Phone over Wi-Fi (VTube Studio style):** in **Phone Wi-Fi**, enter the shown PC IP & port in **Waidayo**, **MeowFace**, or **iFacialMocap** on the same Wi-Fi. Virtual webcam apps (**DroidCam**, **Iriun**, **Camo**, **OBS Virtual Camera**) appear directly in **Camera**.
+- **Microphone Lip-Sync (A/I/U/E/O):** in **Mic & Mouth**, tune volume, noise gate (yellow line), and max mouth opening for natural speech.
+
+---
+
+## 5. 3D Hand Tracking & Dances (`.vrma`)
+
+- **Hand modes (`Hands & Dances → Hand Tracking`):**
+  - **Keyboard + Mouse:** 3D tilted virtual keyboard & mouse in seated poses with per-finger typing and realistic mouse button clicks. Adjust height, distance, tilt, and separate keyboard/mouse sizes.
+  - **Webcam Hands:** MediaPipe Hands (21 3D joints per hand) tracking your real hands and fingers.
+  - **Disabled:** relaxed hands matching your selected pose.
+- **Rhythmic Dances & `.vrma` (`Dances & Animations`):**
+  - 8 built-in choreographies (K-Pop, Hip-Hop, Salsa, Shuffle, Disco, Urban, Kawaii, Club) with BPM, energy, and loop controls.
+  - **Import & rename `.vrma` dances:** adding a `.vrma` file prompts you for a custom name (defaulting to the file name instead of generic `"Animation"`), and you can click **Rename** anytime on any saved dance.
+  - **Automatic dance camera position:** configure a default or per-dance camera framing (*Full Body*, *Bust*, *Face*, or **Capture current position**). When the dance ends, the camera smoothly returns to your pre-dance position.
+  - VRM Traker never starts dancing automatically on launch.
+
+---
+
+## 6. Appearance, Poses & Optional Hair Physics (`SpringBone`)
+
+- **Lighting & Colors:** 4 presets (*Natural Anime*, *Warm*, *Neon Gamer*, *Soft Pastel*) plus light direction, fill light, toon shadows, rim glow, ground shadow, exposure, and saturation.
+- **Poses & Hair/Cloth Physics (Optional):** 7 preset poses plus native **VRM 0.x & 1.0 SpringBone physics + body colliders** (prevents hair from clipping through chest, neck, and shoulders). Toggle on/off and adjust smoothness (`0.25 – 1.80`) anytime in **Appearance → Poses & Framing**.
+- **Window & Background:** always-on-top toggle, borderless, transparent background, click-through, and green/blue Chroma backgrounds.
+
+---
+
+## 7. Facial Expressions & Global Hotkeys
+
+In **Expressions**, choose **Always** (toggle) or **Temporary** (auto-reset after N seconds) and bind global hotkeys that work in the background even while gaming.
+
+---
+
+## 8. Clean OBS Output (Works Even When Avatar Window Is Hidden or Minimized!)
+
+Stream **only the 3D avatar** with zero buttons or UI:
+1. Go to **Appearance → OBS Output** and choose **True transparent background (Alpha PNG)** or **MJPEG** (with optional `#00FF00` Chroma Key).
+2. Click **Start clean OBS output** and copy the URL (`http://127.0.0.1:18765/obs`).
+3. Add a **Browser Source** in **OBS Studio** and paste the URL.
+4. **Hide or minimize the avatar window freely:** VRM Traker automatically switches to offscreen GPU rendering so your OBS feed **never pauses**.
+5. *(Optional)* Use OBS's **Start Virtual Camera** to bring your avatar into Discord, Zoom, or Meet.
+
+---
+
+## 9. Twitch Integration (1-Click OAuth, Channel Points + Chat)
+
+1. Open **Twitch** and click **Sign in with Twitch** (1-click OAuth — no manual Client ID setup needed).
+2. EventSub (Channel Point redemptions) and Chat connect automatically and load your active rewards.
+3. Click **`+ Add Twitch rule`** to launch the step-by-step wizard:
+   - **Step 1:** pick an active **Channel Point Reward** from the dropdown or enter a **Chat Command** (e.g. `!kpop`).
+   - **Step 2:** pick a dance (built-in or saved `.vrma`), expression, pose, `.vrm` model swap, or stop dance, plus optional camera position during dances.
+   - **Step 3:** configure optional duration limit and anti-spam cooldown.
+4. Test any rule with **Test** and monitor activity in the live Twitch log.
+
+> Note: Channel Point redemptions require a Twitch Affiliate or Partner account. Chat commands (`!command`) work on any channel.
+
+---
+
+## 10. Languages & Custom Translations
+
+Switch live between **Español (`es`)**, **English (`en`)**, **日本語 (`ja`)**, and **简体中文 (`zh`)** in **Settings → Language**, or export a `.json` template to create and import your own translation into `data/languages/`.
+
+---
+
+*VRM Traker — Created by **pmnk** ([twitch.tv/thepmnk](https://www.twitch.tv/thepmnk))*
