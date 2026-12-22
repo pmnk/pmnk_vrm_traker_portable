@@ -78,7 +78,7 @@ jobs:
             const linksValue = [
               `[⬇️ Portable ZIP v${version}](${downloadUrl})`,
               `[🌐 Web ES](https://pmnkvt.com/?lang=es) · [EN](https://pmnkvt.com/?lang=en) · [日本語](https://pmnkvt.com/?lang=ja) · [中文](https://pmnkvt.com/?lang=zh)`,
-              `[📘 Manuals](https://pmnkvt.com/docs.html) · [💜 Twitch (thepmnk)](https://www.twitch.tv/thepmnk)`
+              `[📘 Manuals](https://pmnkvt.com/docs) · [💜 Twitch (thepmnk)](https://www.twitch.tv/thepmnk)`
             ].join("\n");
 
             const fields = [];
