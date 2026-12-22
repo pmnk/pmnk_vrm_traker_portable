@@ -2,8 +2,8 @@
 
 > 🌐 **语言 / Language:** [Español](../README.md) · [English](MANUAL.en.md) · [日本語](MANUAL.ja.md) · **简体中文**  
 > 作者: **pmnk** • Twitch: [twitch.tv/thepmnk](https://www.twitch.tv/thepmnk)  
-> 源代码: [github.com/pmnk/vrm_traker](https://github.com/pmnk/vrm_traker) • 便携版下载: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
-> 可打印版本: **[PDF 用户手册 (`VRM-Traker-Manual.pdf`)](../VRM-Traker-Manual.pdf)**
+> 官方网站: [pmnkvt.com](https://pmnkvt.com) • 便携版下载: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
+> 可打印版本: **[PDF 用户手册 (`VRM-Traker-Manual-zh.pdf`)](../VRM-Traker-Manual-zh.pdf)**
 
 **VRM Traker** 是一款使用 Rust 编写的 **Windows 10/11** 原生桌面软件，用于实时加载和驱动 3D `.vrm` 虚拟形象（兼容 VRM 0.x 与 VRM 1.0），**100% 绿色便携独立运行**（无需安装 Python、Unity 或其他运行库）。
 

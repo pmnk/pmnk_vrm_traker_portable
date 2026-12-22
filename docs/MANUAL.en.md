@@ -2,8 +2,8 @@
 
 > 🌐 **Language / Idioma:** [Español](../README.md) · **English** · [日本語](MANUAL.ja.md) · [简体中文](MANUAL.zh.md)  
 > Created by **pmnk** • Twitch: [twitch.tv/thepmnk](https://www.twitch.tv/thepmnk)  
-> Source code: [github.com/pmnk/vrm_traker](https://github.com/pmnk/vrm_traker) • Portable downloads: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
-> Printable guide: **[User Manual PDF (`VRM-Traker-Manual.pdf`)](../VRM-Traker-Manual.pdf)**
+> Official site: [pmnkvt.com](https://pmnkvt.com) • Portable downloads: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
+> Printable guide: **[User Manual PDF (`VRM-Traker-Manual-en.pdf`)](../VRM-Traker-Manual-en.pdf)**
 
 **VRM Traker** is a native **Windows 10/11** desktop app written in Rust that loads and animates 3D `.vrm` avatars (VRM 0.x and VRM 1.0) in real time — **100% standalone** (no Python, Unity, or external runtimes required).
 

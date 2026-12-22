@@ -2,8 +2,8 @@
 
 > 🌐 **言語 / Language:** [Español](../README.md) · [English](MANUAL.en.md) · **日本語** · [简体中文](MANUAL.zh.md)  
 > 制作: **pmnk** • Twitch: [twitch.tv/thepmnk](https://www.twitch.tv/thepmnk)  
-> ソースコード: [github.com/pmnk/vrm_traker](https://github.com/pmnk/vrm_traker) • ポータブル配布: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
-> 印刷用ガイド: **[PDFマニュアル (`VRM-Traker-Manual.pdf`)](../VRM-Traker-Manual.pdf)**
+> 公式サイト: [pmnkvt.com](https://pmnkvt.com) • ポータブル配布: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
+> 印刷用ガイド: **[PDFマニュアル (`VRM-Traker-Manual-ja.pdf`)](../VRM-Traker-Manual-ja.pdf)**
 
 **VRM Traker** は Rust で開発された **Windows 10/11** 向けのネイティブデスクトップアプリです。Python や Unity をインストールすることなく、3D `.vrm` アバター (VRM 0.x / VRM 1.0) をリアルタイムに動かせます。
 
