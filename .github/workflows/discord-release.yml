@@ -1,0 +1,147 @@
+name: Discord Release Announcement
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      language:
+        description: "Language to post (all = 4 languages in one clean embed)"
+        required: true
+        default: "all"
+        type: choice
+        options:
+          - all
+          - es
+          - en
+          - ja
+          - zh
+
+permissions:
+  contents: read
+
+jobs:
+  notify-discord:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Send release announcement via Discord Webhook
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SELECTED_LANG: ${{ inputs.language || 'all' }}
+          GITHUB_REF_NAME: ${{ github.ref_name }}
+        run: |
+          node -e '
+          const fs = require("fs");
+
+          async function main() {
+            const webhookUrl = (process.env.DISCORD_WEBHOOK_URL || "").trim();
+            if (!webhookUrl) {
+              console.log("DISCORD_WEBHOOK_URL secret is not configured yet. Skipping Discord notification cleanly.");
+              return;
+            }
+            if (!webhookUrl.startsWith("https://discord.com/api/webhooks/") && !webhookUrl.startsWith("https://discordapp.com/api/webhooks/")) {
+              throw new Error("DISCORD_WEBHOOK_URL must be an official Discord Webhook HTTPS URL.");
+            }
+
+            const notes = fs.existsSync("release_notes.json")
+              ? JSON.parse(fs.readFileSync("release_notes.json", "utf8"))
+              : (fs.existsSync("docs/release_notes.json")
+                  ? JSON.parse(fs.readFileSync("docs/release_notes.json", "utf8"))
+                  : null);
+            const verFile = fs.existsSync("version.json")
+              ? JSON.parse(fs.readFileSync("version.json", "utf8"))
+              : null;
+
+            const version = (notes && notes.version)
+              || (verFile && verFile.version)
+              || (process.env.GITHUB_REF_NAME || "0.1.2").replace(/^v/, "");
+            const downloadUrl = (verFile && verFile.download_url)
+              || (notes && notes.download_url)
+              || `https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v${version}-portable.zip`;
+            const logoUrl = "https://pmnkvt.com/assets/discord_logo.png";
+            const langChoice = process.env.SELECTED_LANG || "all";
+
+            const formatLangBlock = (data) => {
+              const added = (data.added || []).map(x => `• ${x}`).join("\n");
+              const fixed = (data.fixed || []).map(x => `• ${x}`).join("\n");
+              let out = "";
+              if (added) out += `✨ **New / Nuevo**\n${added}`;
+              if (fixed) out += `${out ? "\n" : ""}🛠️ **Fix / Mejoras**\n${fixed}`;
+              return out.slice(0, 1020);
+            };
+
+            const linksValue = [
+              `[⬇️ Portable ZIP v${version}](${downloadUrl})`,
+              `[🌐 Web ES](https://pmnkvt.com/?lang=es) · [EN](https://pmnkvt.com/?lang=en) · [日本語](https://pmnkvt.com/?lang=ja) · [中文](https://pmnkvt.com/?lang=zh)`,
+              `[📘 Manuals](https://pmnkvt.com/docs.html) · [💜 Twitch (thepmnk)](https://www.twitch.tv/thepmnk)`
+            ].join("\n");
+
+            const fields = [];
+            let embedTitle = `🚀 VRM Traker v${version}`;
+
+            if (notes && notes.languages) {
+              const order = langChoice === "all" ? ["es", "en", "ja", "zh"] : [langChoice];
+              if (order.length === 1 && notes.languages[order[0]]) {
+                const d = notes.languages[order[0]];
+                embedTitle = `🚀 ${d.title || `VRM Traker v${version}`}`;
+                if (d.added && d.added.length) {
+                  fields.push({ name: "✨ Nuevo / Added", value: d.added.map(x => `• ${x}`).join("\n").slice(0, 1020), inline: false });
+                }
+                if (d.fixed && d.fixed.length) {
+                  fields.push({ name: "🛠️ Corregido / Fixed", value: d.fixed.map(x => `• ${x}`).join("\n").slice(0, 1020), inline: false });
+                }
+              } else {
+                for (const code of order) {
+                  const d = notes.languages[code];
+                  if (!d) continue;
+                  fields.push({ name: d.label || code.toUpperCase(), value: formatLangBlock(d), inline: false });
+                }
+              }
+            } else if (verFile && verFile.notes) {
+              fields.push({ name: "📝 Release Notes", value: String(verFile.notes).slice(0, 1020), inline: false });
+            }
+
+            fields.push({ name: "📦 Download & Links", value: linksValue, inline: false });
+
+            const embed = {
+              title: embedTitle,
+              url: "https://pmnkvt.com",
+              color: 0x2CECFF,
+              thumbnail: { url: logoUrl },
+              fields,
+              footer: {
+                text: `VRM Traker v${version} • Windows 10/11 Portable • by pmnk`,
+                icon_url: logoUrl
+              },
+              timestamp: new Date().toISOString()
+            };
+
+            const payload = {
+              username: "VRM Traker",
+              avatar_url: logoUrl,
+              allowed_mentions: { parse: [] },
+              embeds: [embed]
+            };
+
+            const res = await fetch(webhookUrl, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(payload)
+            });
+
+            if (!res.ok) {
+              const txt = await res.text();
+              throw new Error(`Discord Webhook HTTP ${res.status}: ${txt}`);
+            }
+            console.log(`Discord release announcement sent successfully for v${version} (${langChoice}).`);
+          }
+
+          main().catch((err) => {
+            console.error(err);
+            process.exit(1);
+          });
+          '
