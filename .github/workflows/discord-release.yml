@@ -36,6 +36,7 @@ jobs:
         run: |
           node -e '
           const fs = require("fs");
+          const readJson = (p) => JSON.parse(fs.readFileSync(p, "utf8").replace(/^\uFEFF/, ""));
 
           async function main() {
             const webhookUrl = (process.env.DISCORD_WEBHOOK_URL || "").trim();
@@ -48,12 +49,12 @@ jobs:
             }
 
             const notes = fs.existsSync("release_notes.json")
-              ? JSON.parse(fs.readFileSync("release_notes.json", "utf8"))
+              ? readJson("release_notes.json")
               : (fs.existsSync("docs/release_notes.json")
-                  ? JSON.parse(fs.readFileSync("docs/release_notes.json", "utf8"))
+                  ? readJson("docs/release_notes.json")
                   : null);
             const verFile = fs.existsSync("version.json")
-              ? JSON.parse(fs.readFileSync("version.json", "utf8"))
+              ? readJson("version.json")
               : null;
 
             const version = (notes && notes.version)
