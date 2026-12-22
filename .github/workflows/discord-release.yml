@@ -59,7 +59,7 @@ jobs:
 
             const version = (notes && notes.version)
               || (verFile && verFile.version)
-              || (process.env.GITHUB_REF_NAME || "0.1.2").replace(/^v/, "");
+              || (process.env.GITHUB_REF_NAME || "0.1.3").replace(/^v/, "");
             const downloadUrl = (verFile && verFile.download_url)
               || (notes && notes.download_url)
               || `https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v${version}-portable.zip`;
@@ -82,13 +82,13 @@ jobs:
             ].join("\n");
 
             const fields = [];
-            let embedTitle = `🚀 VRM Traker v${version}`;
+            let embedTitle = `🚀 VRM Tracker v${version}`;
 
             if (notes && notes.languages) {
               const order = langChoice === "all" ? ["es", "en", "ja", "zh"] : [langChoice];
               if (order.length === 1 && notes.languages[order[0]]) {
                 const d = notes.languages[order[0]];
-                embedTitle = `🚀 ${d.title || `VRM Traker v${version}`}`;
+                embedTitle = `🚀 ${d.title || `VRM Tracker v${version}`}`;
                 if (d.added && d.added.length) {
                   fields.push({ name: "✨ Nuevo / Added", value: d.added.map(x => `• ${x}`).join("\n").slice(0, 1020), inline: false });
                 }
@@ -115,14 +115,14 @@ jobs:
               thumbnail: { url: logoUrl },
               fields,
               footer: {
-                text: `VRM Traker v${version} • Windows 10/11 Portable • by pmnk`,
+                text: `VRM Tracker v${version} • Windows 10/11 Portable • by pmnk`,
                 icon_url: logoUrl
               },
               timestamp: new Date().toISOString()
             };
 
             const payload = {
-              username: "VRM Traker",
+              username: "VRM Tracker",
               avatar_url: logoUrl,
               allowed_mentions: { parse: [] },
               embeds: [embed]

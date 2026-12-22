@@ -1,17 +1,17 @@
-# VRM Traker — ユーザーマニュアル (ポータブル版)
+# VRM Tracker — ユーザーマニュアル (ポータブル版)
 
 > 🌐 **言語 / Language:** [Español](../README.md) · [English](MANUAL.en.md) · **日本語** · [简体中文](MANUAL.zh.md)  
 > 制作: **pmnk** • Twitch: [twitch.tv/thepmnk](https://www.twitch.tv/thepmnk)  
 > 公式サイト: [pmnkvt.com](https://pmnkvt.com) • ポータブル配布: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
 > 印刷用ガイド: **[PDFマニュアル (`VRM-Traker-Manual-ja.pdf`)](../VRM-Traker-Manual-ja.pdf)**
 
-**VRM Traker** は Rust で開発された **Windows 10/11** 向けのネイティブデスクトップアプリです。Python や Unity 不要で **3D `.vrm` アバター** (VRM 0.x / 1.0) と **マイク連動 2D PNGTuber** (PNG・GIF・WebP・連番画像) の両方に対応。カメラや手追従などのトラッカーは初期状態で **すべてオフ** のため、必要な機能だけ自由に有効化できます。
+**VRM Tracker** は Rust で開発された **Windows 10/11** 向けのネイティブデスクトップアプリです。Python や Unity 不要で **3D `.vrm` アバター** (VRM 0.x / 1.0) と **マイク連動 2D PNGTuber** (PNG・GIF・WebP・連番画像) の両方に対応。カメラや手追従などのトラッカーは初期状態で **すべてオフ** のため、必要な機能だけ自由に有効化できます。
 
 ---
 
 ## 1. ダウンロード・起動・アップデート
 
-1. ポータブルリポジトリから **`VRM-Traker-v0.1.2-portable.zip`** をダウンロードします。
+1. ポータブルリポジトリから **`VRM-Traker-v0.1.3-portable.zip`** をダウンロードします。
 2. 任意のフォルダ (例: `C:\VRM-Traker\`) に解凍し、**`vrm_traker.exe`** を実行します。
    - 多重起動防止機能により、すでに起動中の場合は新しいウィンドウを増やさず既存ウィンドウを前面に表示します。
    - 初回起動時に Windows SmartScreen (「Windows によって PC が保護されました」) が表示された場合は、**詳細情報 → 実行** をクリックしてください。
@@ -113,4 +113,4 @@ UIやボタンを一切含まない3Dアバター映像だけを出力できま�
 
 ---
 
-*VRM Traker — 制作: **pmnk** ([twitch.tv/thepmnk](https://www.twitch.tv/thepmnk))*
+*VRM Tracker — 制作: **pmnk** ([twitch.tv/thepmnk](https://www.twitch.tv/thepmnk))*

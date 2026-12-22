@@ -1,11 +1,11 @@
-# VRM Traker — Manual de Usuario (Edición Portable)
+# VRM Tracker — Manual de Usuario (Edición Portable)
 
 > 🌐 **Idioma / Language:** **Español** · [English](docs/MANUAL.en.md) · [日本語](docs/MANUAL.ja.md) · [简体中文](docs/MANUAL.zh.md)  
 > Creado por **pmnk** • Twitch: [twitch.tv/thepmnk](https://www.twitch.tv/thepmnk)  
 > Web oficial: [pmnkvt.com](https://pmnkvt.com) • Descargas portables: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
 > Versión imprimible: **[Manual de Usuario en PDF (`VRM-Traker-Manual.pdf`)](VRM-Traker-Manual.pdf)**
 
-**VRM Traker** es una aplicación nativa de escritorio para **Windows 10/11** escrita en Rust que te permite animar **avatares 3D `.vrm`** (VRM 0.x y VRM 1.0) y **avatares 2D PNGTuber por micrófono** (PNG, GIF, WebP y secuencias de frames), **100% autónoma** (sin instalar Python, Unity ni librerías externas). Todos los trackers (cámara, manos, seguimiento por ratón y física) inician **desactivados por defecto** para que actives únicamente lo que quieras usar.
+**VRM Tracker** es una aplicación nativa de escritorio para **Windows 10/11** escrita en Rust que te permite animar **avatares 3D `.vrm`** (VRM 0.x y VRM 1.0) y **avatares 2D PNGTuber por micrófono** (PNG, GIF, WebP y secuencias de frames), **100% autónoma** (sin instalar Python, Unity ni librerías externas). Todos los trackers (cámara, manos, seguimiento por ratón y física) inician **desactivados por defecto** para que actives únicamente lo que quieras usar.
 
 ---
 
@@ -28,7 +28,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.1.2-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.1.3-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -54,7 +54,7 @@
 
 ## 2. Inicio rápido y controles de la ventana 3D
 
-Al abrir **VRM Traker** verás dos ventanas:
+Al abrir **VRM Tracker** verás dos ventanas:
 - **Panel de Control:** desde **Inicio** puedes activar/apagar en 1 clic tu avatar, cámara, micrófono, salida OBS, Twitch y poses rápidas.
 - **Ventana del Avatar (3D):** ventana flotante independiente lista para usar en tu escritorio o capturar en OBS *(por defecto NO se superpone sobre otras ventanas; puedes activar «Siempre encima» si lo deseas en **Apariencia → Ventana y Fondo**)*.
 
@@ -76,7 +76,7 @@ En la barra inferior de la ventana del avatar también tienes accesos rápidos p
 ### Avatares 3D (`.vrm`)
 1. Abre **Avatares → 3D (.vrm)**.
 2. Pulsa **`+ Añadir avatares .vrm...`** o arrastra uno o varios archivos `.vrm` a la ventana.
-3. **Sin duplicar archivos:** VRM Traker guarda únicamente la ruta original de cada archivo y extrae su miniatura automáticamente.
+3. **Sin duplicar archivos:** VRM Tracker guarda únicamente la ruta original de cada archivo y extrae su miniatura automáticamente.
 4. Cambia entre vista **Tarjetas** o **Lista**, busca por nombre o creador y haz clic en **Usar** para cambiar de personaje al instante.
 
 ### Modo PNGTuber 2D (Reactivo por micrófono)
@@ -120,7 +120,7 @@ Ideal si usas uno o varios PNGs sin cámara ni modelo 3D:
 
 ### Bailes rítmicos y animaciones `.vrma` (**Manos y Bailes → Bailes y Animaciones**)
 - Incluye **8 coreografías rítmicas** (K-Pop, Hip-Hop, Salsa, Electro Shuffle, Disco, Urbano, Anime Kawaii y Club) con control de **BPM**, **Energía** y **Bucle**.
-- **Biblioteca `.vrma` y renombrado:** pulsa **`+ Añadir animaciones .vrma...`** (o arrastra un `.vrma` a la ventana). Al importar, VRM Traker te pide un **nombre personalizado** (proponiendo el nombre del archivo en lugar del genérico `"Animation"`) y además puedes pulsar **Renombrar** en cualquier baile guardado. Tus bailes aparecen directamente en la cuadrícula **Tus bailes personalizados (.vrma)** y en el selector **Bailar** de Twitch.
+- **Biblioteca `.vrma` y renombrado:** pulsa **`+ Añadir animaciones .vrma...`** (o arrastra un `.vrma` a la ventana). Al importar, VRM Tracker te pide un **nombre personalizado** (proponiendo el nombre del archivo en lugar del genérico `"Animation"`) y además puedes pulsar **Renombrar** en cualquier baile guardado. Tus bailes aparecen directamente en la cuadrícula **Tus bailes personalizados (.vrma)** y en el selector **Bailar** de Twitch.
 - **Posición de cámara al bailar:** configura una posición por defecto para todos los bailes o una específica por cada baile (*Cuerpo completo*, *Plano medio*, *Rostro* o *Posición personalizada* con **Capturar posición actual**). Al iniciar el baile, la cámara se mueve suavemente y al terminar **regresa a tu posición original**.
 - Al abrir el programa **nunca arranca bailando** aunque hayas dejado un baile activo al cerrar.
 
@@ -160,7 +160,7 @@ Si quieres capturar **únicamente el avatar 3D** sin que aparezcan botones, barr
    - **MJPEG ultrarrápido:** con opción de fondo verde Chroma Key (`#00FF00`) para máxima fluidez.
 3. Pulsa **Activar salida limpia OBS** y haz clic en **Copiar URL** (`http://127.0.0.1:18765/obs`).
 4. En **OBS Studio**, añade una **Fuente de Navegador**, pega la URL y ajusta el ancho/alto a tu gusto.
-5. **Puedes ocultar o minimizar la ventana del avatar sin pausar OBS:** VRM Traker cambia automáticamente a renderizado GPU fuera de pantalla (FBO) para que la señal de OBS siga fluida sin interrupciones.
+5. **Puedes ocultar o minimizar la ventana del avatar sin pausar OBS:** VRM Tracker cambia automáticamente a renderizado GPU fuera de pantalla (FBO) para que la señal de OBS siga fluida sin interrupciones.
 6. *(Opcional)* Para usarlo en **Discord, Zoom o Meet**, pulsa **Iniciar cámara virtual** dentro de OBS.
 
 ---
@@ -170,8 +170,8 @@ Si quieres capturar **únicamente el avatar 3D** sin que aparezcan botones, barr
 Conecta tu canal para que tus espectadores activen bailes, `.vrma`, expresiones, poses o cambios de avatar en vivo:
 
 1. Ve a la pestaña **Twitch**.
-2. Pulsa **Iniciar sesión con Twitch**: se abrirá tu navegador para autorizar **VRM Traker** en 1 clic (no necesitas crear apps ni configurar Client ID manualmente).
-3. Al autorizar, VRM Traker se conecta automáticamente a **EventSub** (canjes de Puntos del Canal) y al **Chat**, y carga la lista de tus recompensas activas.
+2. Pulsa **Iniciar sesión con Twitch**: se abrirá tu navegador para autorizar **VRM Tracker** en 1 clic (no necesitas crear apps ni configurar Client ID manualmente).
+3. Al autorizar, VRM Tracker se conecta automáticamente a **EventSub** (canjes de Puntos del Canal) y al **Chat**, y carga la lista de tus recompensas activas.
 4. Pulsa **`+ Nueva regla de Twitch`** para abrir el **Asistente paso a paso**:
    - **Paso 1 (Disparador):** elige un **Canje de Puntos del Canal** desde el desplegable de tus canjes activos (pulsa *Actualizar canjes* si creaste uno nuevo) o un **Comando de Chat** (ej. `!kpop`).
    - **Paso 2 (Acción):** elige *Bailar* (integrados o tus `.vrma` con `★`), *Expresión facial*, *Cambiar pose*, *Cambiar modelo .vrm* o *Detener baile*. Para bailes puedes elegir la posición de cámara (*Usar la posición del baile*, *Cuerpo completo*, *Personalizada*, etc.) con regreso automático al terminar.
@@ -199,4 +199,4 @@ Conecta tu canal para que tus espectadores activen bailes, `.vrma`, expresiones,
 
 ---
 
-*VRM Traker — Desarrollado por **pmnk** ([twitch.tv/thepmnk](https://www.twitch.tv/thepmnk))*
+*VRM Tracker — Desarrollado por **pmnk** ([twitch.tv/thepmnk](https://www.twitch.tv/thepmnk))*

@@ -1,58 +1,66 @@
 {
-  "version": "0.1.2",
-  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.1.2-portable.zip",
+  "version": "0.1.3",
+  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.1.3-portable.zip",
   "banner_url": "https://pmnkvt.com/assets/screenshots/es/pngtuber.png",
   "languages": {
     "es": {
       "label": "🇪🇸 Español",
-      "title": "VRM Traker v0.1.2 disponible",
+      "title": "VRM Tracker v0.1.3 disponible",
       "added": [
-        "Nuevo Modo PNGTuber 2D por micrófono (1, 2 o 4 PNG, GIF/WebP animados y secuencias por FPS o volumen).",
-        "Física 2D por voz: rebote, Squash & Stretch, respiración, temblor al gritar y atenuación en silencio.",
-        "Canjes de Twitch compatibles con estados PNGTuber y cambio temporal 3D ↔ PNGTuber."
+        "Los ojos del avatar siguen tu mirada por cámara; sin cámara, se mueven solos de forma natural.",
+        "Movimiento corporal natural ajustable: el torso acompaña a la cabeza, respira y cambia de peso.",
+        "Nueva pantalla de carga animada."
       ],
       "fixed": [
-        "Todos los trackers (cámara, manos, guía por ratón y física) inician apagados por defecto.",
-        "Salida limpia OBS 60 FPS en 2do plano también disponible en modo PNGTuber 2D."
+        "Mirar hacia arriba y hacia abajo ya se sigue bien, y la cabeza responde unas 3 veces más rápido.",
+        "Física del pelo más estable: menos temblor y vuelve antes a su sitio.",
+        "Cerca de la mitad de uso de CPU y salida OBS transparente más fluida.",
+        "La ventana del avatar se abre al lado del panel y ya no lo tapa mientras lo usas."
       ]
     },
     "en": {
       "label": "🇺🇸 English",
-      "title": "VRM Traker v0.1.2 is out",
+      "title": "VRM Tracker v0.1.3 is out",
       "added": [
-        "New mic-reactive 2D PNGTuber Mode (1/2/4 PNG, animated GIF/WebP & FPS or volume sequences).",
-        "2D voice motion FX: hop bounce, squash & stretch, breathing, shout shake & silent dim.",
-        "Twitch rewards now support PNGTuber states and temporary 3D ↔ PNGTuber swaps."
+        "Avatar eyes follow your gaze through the camera; with no camera they move naturally on their own.",
+        "Adjustable natural body motion: the torso follows the head, breathes and shifts its weight.",
+        "New animated loading screen."
       ],
       "fixed": [
-        "All trackers (camera, hands, mouse-guide & hair physics) now start off by default.",
-        "Background 60 FPS transparent OBS output works in both 3D VRM and 2D PNGTuber."
+        "Looking up and down is now tracked properly, and the head responds about 3x faster.",
+        "Steadier hair physics: less jitter and a quicker return to rest.",
+        "About half the CPU usage and smoother transparent OBS output.",
+        "The avatar window opens beside the panel and no longer covers it while you use it."
       ]
     },
     "ja": {
       "label": "🇯🇵 日本語",
-      "title": "VRM Traker v0.1.2 リリース",
+      "title": "VRM Tracker v0.1.3 リリース",
       "added": [
-        "マイク連動 2D PNGTuber モード新搭載（1〜4枚、アニメGIF/WebP、FPS・音量連動連番）。",
-        "音声モーション演出：バウンス、伸縮、呼吸、叫び振動、無音暗転。",
-        "Twitch 引き換えで PNGTuber 状態切替・3D ↔ PNG 一時切替に対応。"
+        "カメラでアバターの目が視線に追従。カメラなしでも自然に動きます。",
+        "自然な体の動き（強さ調整可）：頭に合わせて上半身が動き、呼吸や重心移動も表現。",
+        "ロード画面をアニメーション付きに一新。"
       ],
       "fixed": [
-        "カメラ・手追従・マウス追従・髪物理の全トラッカーを初期オフに変更。",
-        "ウィンドウ非表示でも止まらない透過OBS出力が PNGTuber 2D にも対応。"
+        "上下を向く動きを正しく追従し、頭の反応が約3倍速くなりました。",
+        "髪の物理演算が安定：揺れの震えを抑え、元の位置へ素早く戻ります。",
+        "CPU使用率を約半分に削減し、透過OBS出力がより滑らかに。",
+        "アバターウィンドウはパネルの横に開き、操作中のパネルを隠さなくなりました。"
       ]
     },
     "zh": {
       "label": "🇨🇳 简体中文",
-      "title": "VRM Traker v0.1.2 已发布",
+      "title": "VRM Tracker v0.1.3 已发布",
       "added": [
-        "全新纯麦克风 2D PNGTuber 模式（1/2/4 张立绘、动态 GIF/WebP 与 FPS/音量序列帧）。",
-        "2D 语音动效：开口弹跳、弹性形变、呼吸、大声震动与静音变暗。",
-        "Twitch 兑换新增 PNGTuber 状态切换与临时 3D ↔ PNG 变身。"
+        "角色眼睛可通过摄像头跟随你的视线；没有摄像头时也会自然转动。",
+        "可调节的自然身体动作：躯干随头部运动，并有呼吸与重心变化。",
+        "全新动画加载界面。"
       ],
       "fixed": [
-        "摄像头、手部、鼠标引导与头发物理等全部追踪器默认关闭。",
-        "隐藏窗口不断流的 60 FPS OBS 透明输出现已同时支持 3D 与 PNGTuber。"
+        "抬头和低头现在可以正确追踪，头部响应速度约为原来的 3 倍。",
+        "头发物理更稳定：抖动更少，回位更快。",
+        "CPU 占用约减半，OBS 透明输出更流畅。",
+        "角色窗口会在面板旁边打开，使用面板时不再遮挡。"
       ]
     }
   }

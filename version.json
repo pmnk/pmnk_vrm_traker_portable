@@ -1,9 +1,9 @@
 {
-    "version":  "0.1.2",
-    "published_at":  "2026-12-22T09:56:16-05:00",
+    "version":  "0.1.3",
+    "published_at":  "2026-12-22T16:25:07-05:00",
     "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
     "channel":  "stable",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.1.2-portable.zip",
-    "zip_file":  "VRM-Traker-v0.1.2-portable.zip",
-    "notes":  "v0.1.2: Modo PNGTuber 2D por microfono (1/2/4 PNG, GIF/WebP y secuencias por FPS/volumen), trackers apagados por defecto, salida OBS 60 FPS en 2do plano y Twitch 3D/PNGTuber."
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.1.3-portable.zip",
+    "zip_file":  "VRM-Traker-v0.1.3-portable.zip",
+    "notes":  "v0.1.3: los ojos siguen tu mirada por cámara, movimiento corporal natural, inclinación de cabeza corregida, física del pelo más estable, cerca de la mitad de uso de CPU y la ventana del avatar ya no tapa el panel."
 }

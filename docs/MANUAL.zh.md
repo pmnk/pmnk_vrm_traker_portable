@@ -1,17 +1,17 @@
-# VRM Traker — 用户手册（便携版）
+# VRM Tracker — 用户手册（便携版）
 
 > 🌐 **语言 / Language:** [Español](../README.md) · [English](MANUAL.en.md) · [日本語](MANUAL.ja.md) · **简体中文**  
 > 作者: **pmnk** • Twitch: [twitch.tv/thepmnk](https://www.twitch.tv/thepmnk)  
 > 官方网站: [pmnkvt.com](https://pmnkvt.com) • 便携版下载: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
 > 可打印版本: **[PDF 用户手册 (`VRM-Traker-Manual-zh.pdf`)](../VRM-Traker-Manual-zh.pdf)**
 
-**VRM Traker** 是一款使用 Rust 编写的 **Windows 10/11** 原生桌面软件，同时支持 **3D `.vrm` 虚拟形象**（VRM 0.x / 1.0）与 **纯麦克风驱动的 2D PNGTuber**（PNG、动态 GIF、WebP 及序列帧），**100% 绿色便携独立运行**。所有追踪器（摄像头、手部、鼠标引导、物理）默认均为 **关闭状态**，由你按需开启。
+**VRM Tracker** 是一款使用 Rust 编写的 **Windows 10/11** 原生桌面软件，同时支持 **3D `.vrm` 虚拟形象**（VRM 0.x / 1.0）与 **纯麦克风驱动的 2D PNGTuber**（PNG、动态 GIF、WebP 及序列帧），**100% 绿色便携独立运行**。所有追踪器（摄像头、手部、鼠标引导、物理）默认均为 **关闭状态**，由你按需开启。
 
 ---
 
 ## 1. 下载、便携运行与更新
 
-1. 从便携版仓库下载 **`VRM-Traker-v0.1.2-portable.zip`**。
+1. 从便携版仓库下载 **`VRM-Traker-v0.1.3-portable.zip`**。
 2. 解压到任意可写目录（例如 `C:\VRM-Traker\`），双击运行 **`vrm_traker.exe`**。
    - **单实例保护：** 如果程序已在运行，再次双击 `.exe` 会直接唤起已有窗口，不会重复打开多个实例。
    - 首次运行时若 Windows SmartScreen 提示“Windows 已保护你的电脑”，点击 **更多信息 → 仍要运行** 即可。
@@ -113,4 +113,4 @@
 
 ---
 
-*VRM Traker — 作者: **pmnk** ([twitch.tv/thepmnk](https://www.twitch.tv/thepmnk))*
+*VRM Tracker — 作者: **pmnk** ([twitch.tv/thepmnk](https://www.twitch.tv/thepmnk))*

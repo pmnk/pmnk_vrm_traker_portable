@@ -1,17 +1,17 @@
-# VRM Traker — User Manual (Portable Edition)
+# VRM Tracker — User Manual (Portable Edition)
 
 > 🌐 **Language / Idioma:** [Español](../README.md) · **English** · [日本語](MANUAL.ja.md) · [简体中文](MANUAL.zh.md)  
 > Created by **pmnk** • Twitch: [twitch.tv/thepmnk](https://www.twitch.tv/thepmnk)  
 > Official site: [pmnkvt.com](https://pmnkvt.com) • Portable downloads: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
 > Printable guide: **[User Manual PDF (`VRM-Traker-Manual-en.pdf`)](../VRM-Traker-Manual-en.pdf)**
 
-**VRM Traker** is a native **Windows 10/11** desktop app written in Rust that animates both **3D `.vrm` avatars** (VRM 0.x & 1.0) and **mic-reactive 2D PNGTuber avatars** (PNG, animated GIF, WebP, and frame sequences) — **100% standalone** (no Python, Unity, or external runtimes). All trackers (camera, hands, mouse-guide, physics) start **off by default** so you enable only what you use.
+**VRM Tracker** is a native **Windows 10/11** desktop app written in Rust that animates both **3D `.vrm` avatars** (VRM 0.x & 1.0) and **mic-reactive 2D PNGTuber avatars** (PNG, animated GIF, WebP, and frame sequences) — **100% standalone** (no Python, Unity, or external runtimes). All trackers (camera, hands, mouse-guide, physics) start **off by default** so you enable only what you use.
 
 ---
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.1.2-portable.zip`** from the portable repository.
+1. Download **`VRM-Traker-v0.1.3-portable.zip`** from the portable repository.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
@@ -69,7 +69,7 @@
   - 8 built-in choreographies (K-Pop, Hip-Hop, Salsa, Shuffle, Disco, Urban, Kawaii, Club) with BPM, energy, and loop controls.
   - **Import & rename `.vrma` dances:** adding a `.vrma` file prompts you for a custom name (defaulting to the file name instead of generic `"Animation"`), and you can click **Rename** anytime on any saved dance.
   - **Automatic dance camera position:** configure a default or per-dance camera framing (*Full Body*, *Bust*, *Face*, or **Capture current position**). When the dance ends, the camera smoothly returns to your pre-dance position.
-  - VRM Traker never starts dancing automatically on launch.
+  - VRM Tracker never starts dancing automatically on launch.
 
 ---
 
@@ -93,7 +93,7 @@ Stream **only the 3D avatar** with zero buttons or UI:
 1. Go to **Appearance → OBS Output** and choose **True transparent background (Alpha PNG)** or **MJPEG** (with optional `#00FF00` Chroma Key).
 2. Click **Start clean OBS output** and copy the URL (`http://127.0.0.1:18765/obs`).
 3. Add a **Browser Source** in **OBS Studio** and paste the URL.
-4. **Hide or minimize the avatar window freely:** VRM Traker automatically switches to offscreen GPU rendering so your OBS feed **never pauses**.
+4. **Hide or minimize the avatar window freely:** VRM Tracker automatically switches to offscreen GPU rendering so your OBS feed **never pauses**.
 5. *(Optional)* Use OBS's **Start Virtual Camera** to bring your avatar into Discord, Zoom, or Meet.
 
 ---
@@ -118,4 +118,4 @@ Switch live between **Español (`es`)**, **English (`en`)**, **日本語 (`ja`)*
 
 ---
 
-*VRM Traker — Created by **pmnk** ([twitch.tv/thepmnk](https://www.twitch.tv/thepmnk))*
+*VRM Tracker — Created by **pmnk** ([twitch.tv/thepmnk](https://www.twitch.tv/thepmnk))*

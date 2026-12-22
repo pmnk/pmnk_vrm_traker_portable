@@ -1,5 +1,5 @@
-﻿VRM Traker v0.1.2 (Edicion Portable)
-=======================================
+﻿VRM Tracker v0.1.3 (Edicion Portable)
+========================================
 
 Esta carpeta es 100% portable y no requiere instalar Visual C++ ni Python en Windows 10/11.
 
