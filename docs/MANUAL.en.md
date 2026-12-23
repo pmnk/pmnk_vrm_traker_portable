@@ -3,7 +3,7 @@
 > 🌐 **Language / Idioma:** [Español](../README.md) · **English** · [日本語](MANUAL.ja.md) · [简体中文](MANUAL.zh.md)  
 > Created by **pmnk** • Twitch: [twitch.tv/thepmnk](https://www.twitch.tv/thepmnk)  
 > Official site: [pmnkvt.com](https://pmnkvt.com) • Portable downloads: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
-> Printable guide: **[User Manual PDF (`VRM-Traker-Manual-en.pdf`)](../VRM-Traker-Manual-en.pdf)**
+> Visual guide with screenshots: **[pmnkvt.com/guide](https://pmnkvt.com/guide?lang=en)**
 
 **VRM Tracker** is a native **Windows 10/11** desktop app written in Rust that animates both **3D `.vrm` avatars** (VRM 0.x & 1.0) and **mic-reactive 2D PNGTuber avatars** (PNG, animated GIF, WebP, and frame sequences) — **100% standalone** (no Python, Unity, or external runtimes). All trackers (camera, hands, mouse-guide, physics) start **off by default** so you enable only what you use.
 
@@ -11,7 +11,7 @@
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.1.7-portable.zip`** from the portable repository.
+1. Download **`VRM-Traker-v0.1.8-portable.zip`** from the portable repository.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
@@ -39,6 +39,7 @@
 | **Pan character (X / Y)** | Right-click or middle-click drag |
 | **Zoom in / out** | Mouse wheel *(extended up to 14 m for tall models)* |
 | **Move 3D virtual keyboard** | `Shift` + left-click drag while the 3D desk is visible |
+| **Zoom the “Hand view”** | Mouse wheel over the frame *(when zoomed in, drag to choose which part you see)* |
 | **Load `.vrm` or `.vrma`** | Drag & drop onto either window |
 
 ---
@@ -62,9 +63,11 @@
 ## 5. 3D Hand Tracking & Dances (`.vrma`)
 
 - **Hand modes (`Hands & Dances → Hand Tracking`):**
-  - **Keyboard + Mouse:** 3D tilted virtual keyboard & mouse in seated poses with per-finger typing and realistic mouse button clicks. Adjust height, distance, tilt, and separate keyboard/mouse sizes. In **Camera & Voice → Phone Wi-Fi** choose whether the keyboard, mouse or an **Xbox-compatible controller** moves the hands.
+  - **Keyboard + Mouse:** shows a 3D keyboard and mouse in front of the avatar in the **Relaxed Stand**, **Seated (Desk)** and **Seated Relaxed** poses. As you type, each key is pressed by the finger it belongs to and lights up; with the mouse, the index and middle fingers press the buttons. The keyboard has 61 keys and follows the position of yours, so it works with any language layout. F1 – F12, the number pad and the arrow keys move the hands too. Adjust height, distance, tilt, and separate keyboard/mouse sizes. In **Camera & Voice → Phone Wi-Fi** choose whether the keyboard, mouse or an **Xbox-compatible controller** moves the hands.
   - **Controller:** when you connect an Xbox-compatible controller, the avatar puts the keyboard and mouse away and holds a 3D controller, moving the sticks and pressing the buttons and triggers with you. Unplug it and the keyboard and mouse come back. Adjust its size (0.8x – 1.4x), height, distance and tilt in **Hands & Dances**. It shows in the same poses as the keyboard, and not while dancing. PlayStation and Switch controllers need a program that makes them look like an Xbox one.
   - **Hand view:** a small frame in one corner shows the hands from above, with the keyboard or controller, while your character keeps facing front. It shows in OBS too. Turn it on in the avatar bar or in **Appearance → Poses & Framing**, where you choose the corner and the size (25 – 70%). It is off by default, and it hides during dances and in poses without a keyboard or controller.
+    - **Zoom in or out** (50 – 300%) with the mouse wheel over the frame. When zoomed in, drag to choose which part you see. The keyboard and the controller each keep their own zoom, and there are sliders in **Appearance → Poses & Framing** and under the **Camera** button of the avatar bar.
+  - **Colours:** at the end of **Hands & Dances → Hand Tracking** you choose those of the keyboard and mouse (body, keys and lights) and those of the controller (body, grips, sticks and lights). The A, B, X and Y buttons keep their own. **Reset colors** brings back the originals.
   - **Webcam Hands:** your avatar copies your whole arms in front of the webcam: shoulders, elbows, wrists, palm rotation and 21 points per hand. It works in every pose; while dancing, the dance takes over. If your hands leave the picture, the avatar eases back to its pose.
     - **Sit** so that your shoulders and, if possible, your elbows are in view. Your whole body does not need to be visible.
     - **Check it** in the frame on that same page or in the preview in **Camera & Voice → Camera**: both draw your arms live.

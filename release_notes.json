@@ -1,62 +1,62 @@
 {
-  "version": "0.1.7",
-  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.1.7-portable.zip",
+  "version": "0.1.8",
+  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.1.8-portable.zip",
   "banner_url": "https://pmnkvt.com/assets/screenshots/es/pngtuber.png",
   "languages": {
     "es": {
       "label": "🇪🇸 Español",
-      "title": "VRM Tracker v0.1.7 disponible",
+      "title": "VRM Tracker v0.1.8 disponible",
       "added": [
-        "La cámara ya sigue tus brazos enteros: hombros, codos, muñecas, giro de la palma y dedos. Antes solo buscaba las manos.",
-        "Funciona en todas las poses, también en «Brazos cruzados», «Pensativa» o «Saludando».",
-        "La vista previa dibuja tus brazos y muestra los FPS reales de tu webcam."
+        "Tecleo nuevo: cada tecla la pulsa el dedo que le toca y la mano se coloca sobre ella.",
+        "Teclado y ratón 3D rediseñados. El teclado pasa a 61 teclas y sigue la posición de las tuyas en cualquier idioma, con la Ñ incluida.",
+        "Elige los colores del teclado, el ratón y el mando en Manos y Bailes.",
+        "Acerca o aleja la «Vista manos» del 50 al 300 %: usa la rueda sobre el recuadro y arrastra para elegir qué parte se ve."
       ],
       "fixed": [
-        "Las manos responden mucho antes: el suavizado las retrasaba hasta 143 ms y ahora unos 15 ms.",
-        "Las manos inclinadas ya no se pierden ni se leen mal, y los dedos doblados se cierran del todo.",
-        "Si tu webcam arranca en un modo lento, el programa le pide uno más fluido."
+        "La barra del avatar ya no se sale por los lados en ventanas estrechas.",
+        "El manual pasa a la web, siempre al día: pmnkvt.com/guide. Ya no se publica en PDF."
       ]
     },
     "en": {
       "label": "🇺🇸 English",
-      "title": "VRM Tracker v0.1.7 is out",
+      "title": "VRM Tracker v0.1.8 is out",
       "added": [
-        "The camera now follows your whole arms: shoulders, elbows, wrists, palm rotation and fingers. Before, it only looked for your hands.",
-        "It works in every pose, including “Arms Crossed”, “Thinking” and “Waving Hello”.",
-        "The preview draws your arms and shows the real FPS of your webcam."
+        "New typing: each key is pressed by the finger it belongs to, and the hand moves over it.",
+        "Redesigned 3D keyboard and mouse. The keyboard now has 61 keys and follows the position of yours in any language, Ñ included.",
+        "Choose the colours of the keyboard, mouse and controller in Hands & Dances.",
+        "Zoom the “Hand view” in or out from 50 to 300%: use the wheel over the frame and drag to choose which part you see."
       ],
       "fixed": [
-        "Hands respond much sooner: smoothing used to delay them by up to 143 ms, now by about 15 ms.",
-        "Tilted hands are no longer lost or misread, and bent fingers close all the way.",
-        "If your webcam starts in a slow mode, the app asks it for a smoother one."
+        "The avatar bar no longer runs off the sides in narrow windows.",
+        "The manual moves to the website, always up to date: pmnkvt.com/guide. It is no longer published as a PDF."
       ]
     },
     "ja": {
       "label": "🇯🇵 日本語",
-      "title": "VRM Tracker v0.1.7 リリース",
+      "title": "VRM Tracker v0.1.8 リリース",
       "added": [
-        "カメラが腕全体を追従するようになりました。肩・ひじ・手首・手のひらの向き・指まで動きます（以前は手だけを検出していました）。",
-        "「腕組み」「考え中」「手を振る」を含む、すべてのポーズで使えます。",
-        "プレビューに腕の線と、ウェブカメラの実際のFPSを表示します。"
+        "タイピングの動きを一新。キーごとに決まった指が押し、手もその位置へ動きます。",
+        "3Dキーボードとマウスのデザインを刷新。キーボードは61キーになり、どの言語の配列でも実際のキーの位置に合わせて動きます。",
+        "キーボード・マウス・コントローラーの色を「手・ダンス」で選べます。",
+        "「手元」ビューを50～300%で拡大・縮小。小窓の上でホイールを回し、ドラッグで見たい部分を選べます。"
       ],
       "fixed": [
-        "手の反応が大幅に速くなりました。平滑化による遅れは最大143ミリ秒から約15ミリ秒に。",
-        "傾けた手を見失ったり、読み違えたりする問題を修正しました。曲げた指もしっかり閉じます。",
-        "ウェブカメラが低速モードで起動した場合、より滑らかなモードに切り替えます。"
+        "幅の狭いウィンドウでアバターのバーが左右にはみ出す問題を修正しました。",
+        "マニュアルはウェブに移りました（pmnkvt.com/guide）。PDF版の配布は終了します。"
       ]
     },
     "zh": {
       "label": "🇨🇳 简体中文",
-      "title": "VRM Tracker v0.1.7 已发布",
+      "title": "VRM Tracker v0.1.8 已发布",
       "added": [
-        "摄像头现在会跟随整条手臂：肩膀、手肘、手腕、手掌朝向和手指。之前只会寻找双手。",
-        "所有姿势下都能使用，包括“双臂交叉”、“思考”和“挥手打招呼”。",
-        "预览画面会画出你的手臂，并显示摄像头的实际 FPS。"
+        "全新打字动作：每个按键由对应的手指按下，手也会移动到按键上方。",
+        "3D 键盘和鼠标重新设计。键盘增至 61 键，并按实际按键位置跟随，适用于任何语言布局。",
+        "可在“手部与舞蹈”中选择键盘、鼠标和手柄的颜色。",
+        "“手部”视图可在 50% 到 300% 之间缩放：在小窗上滚动滚轮，拖动可选择要看的部分。"
       ],
       "fixed": [
-        "双手反应快得多：平滑处理带来的延迟从最高 143 毫秒降到约 15 毫秒。",
-        "修复手部倾斜时丢失或识别错误的问题，弯曲的手指也能完全握拢。",
-        "如果摄像头以低速模式启动，程序会改用更流畅的模式。"
+        "修复窗口较窄时角色工具栏超出两侧的问题。",
+        "使用手册已移至网站并保持更新：pmnkvt.com/guide，不再提供 PDF 版本。"
       ]
     }
   }

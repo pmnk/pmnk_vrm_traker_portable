@@ -3,7 +3,7 @@
 > 🌐 **Idioma / Language:** **Español** · [English](docs/MANUAL.en.md) · [日本語](docs/MANUAL.ja.md) · [简体中文](docs/MANUAL.zh.md)  
 > Creado por **pmnk** • Twitch: [twitch.tv/thepmnk](https://www.twitch.tv/thepmnk)  
 > Web oficial: [pmnkvt.com](https://pmnkvt.com) • Descargas portables: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
-> Versión imprimible: **[Manual de Usuario en PDF (`VRM-Traker-Manual.pdf`)](VRM-Traker-Manual.pdf)**
+> Guía visual con capturas: **[pmnkvt.com/guide](https://pmnkvt.com/guide?lang=es)**
 
 **VRM Tracker** es una aplicación nativa de escritorio para **Windows 10/11** escrita en Rust que te permite animar **avatares 3D `.vrm`** (VRM 0.x y VRM 1.0) y **avatares 2D PNGTuber por micrófono** (PNG, GIF, WebP y secuencias de frames), **100% autónoma** (sin instalar Python, Unity ni librerías externas). Todos los trackers (cámara, manos, seguimiento por ratón y física) inician **desactivados por defecto** para que actives únicamente lo que quieras usar.
 
@@ -28,7 +28,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.1.7-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.1.8-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -65,6 +65,7 @@ Al abrir **VRM Tracker** verás dos ventanas:
 | **Mover personaje (X / Y)** | Arrastrar con clic derecho o botón central |
 | **Acercar / Alejar (Zoom)** | Rueda del ratón *(rango ampliado hasta 14 m para modelos grandes)* |
 | **Mover teclado 3D en vivo** | `Shift` + arrastrar con clic izquierdo (cuando el teclado virtual está visible) |
+| **Acercar la «Vista manos»** | Rueda del ratón sobre el recuadro *(con la imagen acercada, arrastra para elegir qué parte se ve)* |
 | **Cargar `.vrm` o `.vrma`** | Arrastrar y soltar el archivo directamente sobre cualquiera de las dos ventanas |
 
 En la barra inferior de la ventana del avatar también tienes accesos rápidos para **Enfoque** (*Rostro / Busto / Cuerpo*), **Vista manos**, **Pose**, **Cámara** (mirar al frente, fijar cabeza, mover y girar), **Teclado 3D** y **Ocultar (OBS)**.
@@ -115,9 +116,11 @@ Ideal si usas uno o varios PNGs sin cámara ni modelo 3D:
 ## 5. Seguimiento de manos 3D y bailes (.vrma)
 
 ### Modos de manos (**Manos y Bailes → Tracking de Manos**)
-- **Teclado + Ratón:** muestra un teclado y ratón virtual 3D frente al avatar (en poses sentadas). Al escribir, cada dedo presiona su tecla; al mover o hacer clic en el ratón, el dedo índice/medio presiona el botón real. Puedes ajustar altura, distancia, inclinación y tamaño separado del teclado y del ratón. En **Cámara y Voz → Teléfono Wi-Fi** eliges si te siguen el teclado, el ratón o un **mando compatible con Xbox**.
+- **Teclado + Ratón:** muestra un teclado y un ratón 3D frente al avatar en las poses **De pie relajado**, **Sentado (escritorio)** y **Sentado descansando**. Al escribir, cada tecla la pulsa el dedo que le toca y se ilumina; con el ratón, los dedos índice y medio pulsan los botones. El teclado tiene 61 teclas y sigue la posición de las tuyas, así que vale para cualquier idioma, con la Ñ incluida. Las teclas F1 – F12, el teclado numérico y las flechas también mueven las manos. Puedes ajustar la altura, la distancia, la inclinación y, por separado, el tamaño del teclado y del ratón. En **Cámara y Voz → Teléfono Wi-Fi** eliges si te siguen el teclado, el ratón o un **mando compatible con Xbox**.
 - **Mando:** al conectar un mando compatible con Xbox, el avatar deja el teclado y el ratón y sujeta un mando 3D: mueve los sticks y pulsa los botones y gatillos contigo. Al desconectarlo, vuelven el teclado y el ratón. Ajusta su tamaño (0.8x – 1.4x), altura, distancia e inclinación en **Manos y Bailes**. Se ve en las mismas poses que el teclado, y no durante los bailes. Un mando de PlayStation o Switch necesita un programa que lo haga pasar por Xbox.
 - **Vista manos:** un recuadro en una esquina enseña las manos desde arriba, con el teclado o el mando, mientras tu personaje sigue de frente. También sale en OBS. Enciéndela en la barra del avatar o en **Apariencia → Poses y Posición**, donde eliges la esquina y el tamaño (25 – 70 %). Viene apagada, y se oculta en los bailes y en las poses sin teclado ni mando.
+  - **Acércala o aléjala** (50 – 300 %) con la rueda del ratón sobre el recuadro. Con la imagen acercada, arrastra para elegir qué parte se ve. El teclado y el mando guardan cada uno su medida, y también tienes los deslizadores en **Apariencia → Poses y Posición** y en el botón **Cámara** de la barra del avatar.
+- **Colores:** al final de **Manos y Bailes → Tracking de Manos** eliges los del teclado y el ratón (carcasa, teclas y luces) y los del mando (carcasa, empuñaduras, sticks y luces). Los botones A, B, X e Y conservan los suyos. **Restablecer colores** vuelve a los originales.
 - **Cámara (Manos):** el avatar copia tus brazos enteros frente a la webcam: hombros, codos, muñecas, giro de la palma y los 21 puntos de cada mano. Funciona en todas las poses; durante un baile manda el baile. Si tus manos salen de la imagen, el avatar vuelve poco a poco a su pose.
   - **Colócate** de forma que se vean los hombros y, si puedes, los codos. No hace falta que se vea todo el cuerpo.
   - **Compruébalo** en el recuadro de esa misma página o en la vista previa de **Cámara y Voz → Cámara**: dibujan tus brazos en vivo.

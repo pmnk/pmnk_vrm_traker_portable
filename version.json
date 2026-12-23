@@ -1,9 +1,9 @@
 {
-    "version":  "0.1.7",
-    "published_at":  "2026-12-23T11:59:15-05:00",
+    "version":  "0.1.8",
+    "published_at":  "2026-12-23T13:21:39-05:00",
     "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
     "channel":  "stable",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.1.7-portable.zip",
-    "zip_file":  "VRM-Traker-v0.1.7-portable.zip",
-    "notes":  "v0.1.7: la cámara ya sigue tus brazos enteros (hombros, codos, muñecas, palma y dedos), las manos responden mucho antes y las manos inclinadas ya no se pierden."
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.1.8-portable.zip",
+    "zip_file":  "VRM-Traker-v0.1.8-portable.zip",
+    "notes":  "Tecleo nuevo: cada tecla la pulsa el dedo que le toca. Teclado y ratón 3D rediseñados, con 61 teclas y la Ñ incluida. Elige los colores del teclado, el ratón y el mando, y acerca o aleja la «Vista manos» con la rueda. El manual está ahora en pmnkvt.com/guide."
 }

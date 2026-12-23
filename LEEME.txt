@@ -1,4 +1,4 @@
-﻿VRM Tracker v0.1.7 (Edicion Portable)
+﻿VRM Tracker v0.1.8 (Edicion Portable)
 ========================================
 
 Esta carpeta es 100% portable y no requiere instalar Visual C++ ni Python en Windows 10/11.
@@ -12,6 +12,9 @@ Estructura de carpetas:
 - data/languages/     -> Tus traducciones personalizadas (.json)
 - data/models/        -> Carpeta sugerida para tus modelos .vrm
 - data/cache/         -> Archivos temporales y descargas de actualizaciones
+
+Manual y guia visual:
+https://pmnkvt.com/guide
 
 Actualizaciones oficiales:
 https://github.com/pmnk/pmnk_vrm_traker_portable
