@@ -28,7 +28,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.1.6-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.1.7-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -39,7 +39,7 @@
 |---|---|
 | `vrm_traker.exe` | Ejecutable principal nativo de Windows. |
 | `portable.flag` | Activa el modo portable (guarda todo dentro de `data/`). |
-| `tracking_models/` | Modelos neuronales MediaPipe ONNX (rostro 468 pts + manos 21 pts) y motor ONNX Runtime. |
+| `tracking_models/` | Modelos neuronales MediaPipe ONNX (rostro 468 pts, cuerpo 33 pts y manos 21 pts) y motor ONNX Runtime. |
 | `locales/` | Idiomas oficiales integrados (`es.json`, `en.json`, `ja.json`, `zh.json`). |
 | `data/config/` | Tu configuración, biblioteca de rutas `.vrm`/`.vrma`, reglas de Twitch y posiciones (`config.json`). |
 | `data/languages/` | Tus traducciones personalizadas `.json`. |
@@ -95,6 +95,7 @@ Ideal si usas uno o varios PNGs sin cámara ni modelo 3D:
 - Ve a **Cámara y Voz → Cámara**, elige tu webcam y pulsa **Encender cámara**.
 - **Privacidad por defecto:** tu video real permanece oculto y solo se muestra la malla facial 3D de 468 puntos (puedes activar *Mostrar mi rostro real* si deseas verlo al calibrar).
 - Pulsa **Centrar mi rostro** mirando al frente para calibrar el ángulo `0°`.
+- La vista previa muestra los **FPS reales** de tu webcam. Si son menos de 25, añade luz: el seguimiento irá más fluido.
 - Si el parpadeo por cámara falla con gafas o poca luz, puedes desactivar **Seguimiento de ojos por cámara** para usar parpadeo automático natural.
 
 ### Guía por ratón cuando no hay cámara
@@ -117,7 +118,11 @@ Ideal si usas uno o varios PNGs sin cámara ni modelo 3D:
 - **Teclado + Ratón:** muestra un teclado y ratón virtual 3D frente al avatar (en poses sentadas). Al escribir, cada dedo presiona su tecla; al mover o hacer clic en el ratón, el dedo índice/medio presiona el botón real. Puedes ajustar altura, distancia, inclinación y tamaño separado del teclado y del ratón. En **Cámara y Voz → Teléfono Wi-Fi** eliges si te siguen el teclado, el ratón o un **mando compatible con Xbox**.
 - **Mando:** al conectar un mando compatible con Xbox, el avatar deja el teclado y el ratón y sujeta un mando 3D: mueve los sticks y pulsa los botones y gatillos contigo. Al desconectarlo, vuelven el teclado y el ratón. Ajusta su tamaño (0.8x – 1.4x), altura, distancia e inclinación en **Manos y Bailes**. Se ve en las mismas poses que el teclado, y no durante los bailes. Un mando de PlayStation o Switch necesita un programa que lo haga pasar por Xbox.
 - **Vista manos:** un recuadro en una esquina enseña las manos desde arriba, con el teclado o el mando, mientras tu personaje sigue de frente. También sale en OBS. Enciéndela en la barra del avatar o en **Apariencia → Poses y Posición**, donde eliges la esquina y el tamaño (25 – 70 %). Viene apagada, y se oculta en los bailes y en las poses sin teclado ni mando.
-- **Cámara (Manos):** usa MediaPipe Hands (21 articulaciones 3D por mano) para seguir tus manos y dedos reales frente a la webcam.
+- **Cámara (Manos):** el avatar copia tus brazos enteros frente a la webcam: hombros, codos, muñecas, giro de la palma y los 21 puntos de cada mano. Funciona en todas las poses; durante un baile manda el baile. Si tus manos salen de la imagen, el avatar vuelve poco a poco a su pose.
+  - **Colócate** de forma que se vean los hombros y, si puedes, los codos. No hace falta que se vea todo el cuerpo.
+  - **Compruébalo** en el recuadro de esa misma página o en la vista previa de **Cámara y Voz → Cámara**: dibujan tus brazos en vivo.
+  - **Si va lento,** mira los FPS que marca la vista previa. Con poca luz, muchas webcams bajan de 30 a 15 FPS y todo el seguimiento se nota más lento: añade luz delante de ti.
+  - **Si se pierden los dedos,** acércate: de lejos y con las manos de canto, el brazo se sigue pero los dedos no.
 - **Desactivado:** mantiene las manos relajadas según la pose elegida.
 
 ### Bailes rítmicos y animaciones `.vrma` (**Manos y Bailes → Bailes y Animaciones**)

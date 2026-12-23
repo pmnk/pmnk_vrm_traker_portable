@@ -1,9 +1,9 @@
 {
-    "version":  "0.1.6",
-    "published_at":  "2026-12-23T10:31:51-05:00",
+    "version":  "0.1.7",
+    "published_at":  "2026-12-23T11:59:15-05:00",
     "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
     "channel":  "stable",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.1.6-portable.zip",
-    "zip_file":  "VRM-Traker-v0.1.6-portable.zip",
-    "notes":  "v0.1.6: ojos que brillan y texturas a tu gusto, recuadro con las manos vistas desde arriba (también en OBS) y brazos corregidos en las poses y los bailes de algunos modelos."
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.1.7-portable.zip",
+    "zip_file":  "VRM-Traker-v0.1.7-portable.zip",
+    "notes":  "v0.1.7: la cámara ya sigue tus brazos enteros (hombros, codos, muñecas, palma y dedos), las manos responden mucho antes y las manos inclinadas ya no se pierden."
 }

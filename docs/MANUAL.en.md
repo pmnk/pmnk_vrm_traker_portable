@@ -11,7 +11,7 @@
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.1.6-portable.zip`** from the portable repository.
+1. Download **`VRM-Traker-v0.1.7-portable.zip`** from the portable repository.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
@@ -21,7 +21,7 @@
 |---|---|
 | `vrm_traker.exe` | Native Windows 64-bit executable. |
 | `portable.flag` | Keeps all user data inside `data/` next to the `.exe`. |
-| `tracking_models/` | MediaPipe ONNX models (468-pt face + 21-joint hands) and ONNX Runtime. |
+| `tracking_models/` | MediaPipe ONNX models (468-pt face, 33-pt body and 21-pt hands) and ONNX Runtime. |
 | `locales/` | Built-in languages (`es.json`, `en.json`, `ja.json`, `zh.json`). |
 | `data/config/` | Your settings, `.vrm`/`.vrma` paths, custom dance names, and Twitch rules (`config.json`). |
 | `data/languages/` | Custom `.json` translations you import. |
@@ -52,7 +52,7 @@
 
 ## 4. AI Camera, Mouse Head Guide, Wi-Fi Phone & Microphone
 
-- **AI Face Tracking (468 pts) & Privacy:** in **Camera & Voice → Camera**, your real webcam video is hidden by default (only the 3D face mesh is displayed). Click **Center my face** to calibrate `0°`. You can disable camera eye-blink tracking if you wear glasses or stream in low light.
+- **AI Face Tracking (468 pts) & Privacy:** in **Camera & Voice → Camera**, your real webcam video is hidden by default (only the 3D face mesh is displayed). Click **Center my face** to calibrate `0°`. You can disable camera eye-blink tracking if you wear glasses or stream in low light. The preview shows the **real FPS** of your webcam. Below 25, add light: tracking will be smoother.
 - **Mouse Head Guide (when camera is off):** if camera tracking is off or no face is detected, the avatar smoothly turns its head toward your mouse cursor (configurable in **Camera** and **Expressions**).
 - **Phone over Wi-Fi (VTube Studio style):** in **Phone Wi-Fi**, enter the shown PC IP & port in **Waidayo**, **MeowFace**, or **iFacialMocap** on the same Wi-Fi. Virtual webcam apps (**DroidCam**, **Iriun**, **Camo**, **OBS Virtual Camera**) appear directly in **Camera**.
 - **Microphone Lip-Sync (A/I/U/E/O):** in **Mic & Mouth**, tune volume, noise gate (yellow line), and max mouth opening for natural speech.
@@ -65,7 +65,11 @@
   - **Keyboard + Mouse:** 3D tilted virtual keyboard & mouse in seated poses with per-finger typing and realistic mouse button clicks. Adjust height, distance, tilt, and separate keyboard/mouse sizes. In **Camera & Voice → Phone Wi-Fi** choose whether the keyboard, mouse or an **Xbox-compatible controller** moves the hands.
   - **Controller:** when you connect an Xbox-compatible controller, the avatar puts the keyboard and mouse away and holds a 3D controller, moving the sticks and pressing the buttons and triggers with you. Unplug it and the keyboard and mouse come back. Adjust its size (0.8x – 1.4x), height, distance and tilt in **Hands & Dances**. It shows in the same poses as the keyboard, and not while dancing. PlayStation and Switch controllers need a program that makes them look like an Xbox one.
   - **Hand view:** a small frame in one corner shows the hands from above, with the keyboard or controller, while your character keeps facing front. It shows in OBS too. Turn it on in the avatar bar or in **Appearance → Poses & Framing**, where you choose the corner and the size (25 – 70%). It is off by default, and it hides during dances and in poses without a keyboard or controller.
-  - **Webcam Hands:** MediaPipe Hands (21 3D joints per hand) tracking your real hands and fingers.
+  - **Webcam Hands:** your avatar copies your whole arms in front of the webcam: shoulders, elbows, wrists, palm rotation and 21 points per hand. It works in every pose; while dancing, the dance takes over. If your hands leave the picture, the avatar eases back to its pose.
+    - **Sit** so that your shoulders and, if possible, your elbows are in view. Your whole body does not need to be visible.
+    - **Check it** in the frame on that same page or in the preview in **Camera & Voice → Camera**: both draw your arms live.
+    - **If it feels slow,** look at the FPS shown in the preview. In low light many webcams drop from 30 to 15 FPS and all tracking feels slower: add light in front of you.
+    - **If fingers get lost,** move closer: from far away with your hands edge-on, the arm is followed but the fingers are not.
   - **Disabled:** relaxed hands matching your selected pose.
 - **Rhythmic Dances & `.vrma` (`Dances & Animations`):**
   - 8 built-in choreographies (K-Pop, Hip-Hop, Salsa, Shuffle, Disco, Urban, Kawaii, Club) with BPM, energy, and loop controls.
