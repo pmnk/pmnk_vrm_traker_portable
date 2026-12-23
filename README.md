@@ -28,7 +28,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.1.4-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.1.5-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -114,7 +114,8 @@ Ideal si usas uno o varios PNGs sin cámara ni modelo 3D:
 ## 5. Seguimiento de manos 3D y bailes (.vrma)
 
 ### Modos de manos (**Manos y Bailes → Tracking de Manos**)
-- **Teclado + Ratón:** muestra un teclado y ratón virtual 3D frente al avatar (en poses sentadas). Al escribir, cada dedo presiona su tecla; al mover o hacer clic en el ratón, el dedo índice/medio presiona el botón real. Puedes ajustar altura, distancia, inclinación y tamaño separado del teclado y del ratón. En **Cámara y Voz → Teléfono Wi-Fi** eliges si te siguen el teclado, el ratón o un **mando compatible con Xbox** (soporte inicial): con el mando, las manos se mueven como si jugaras con teclado y ratón.
+- **Teclado + Ratón:** muestra un teclado y ratón virtual 3D frente al avatar (en poses sentadas). Al escribir, cada dedo presiona su tecla; al mover o hacer clic en el ratón, el dedo índice/medio presiona el botón real. Puedes ajustar altura, distancia, inclinación y tamaño separado del teclado y del ratón. En **Cámara y Voz → Teléfono Wi-Fi** eliges si te siguen el teclado, el ratón o un **mando compatible con Xbox**.
+- **Mando:** al conectar un mando compatible con Xbox, el avatar deja el teclado y el ratón y sujeta un mando 3D: mueve los sticks y pulsa los botones y gatillos contigo. Al desconectarlo, vuelven el teclado y el ratón. Ajusta su tamaño (0.8x – 1.4x), altura, distancia e inclinación en **Manos y Bailes**. Se ve en las mismas poses que el teclado, y no durante los bailes. Un mando de PlayStation o Switch necesita un programa que lo haga pasar por Xbox.
 - **Cámara (Manos):** usa MediaPipe Hands (21 articulaciones 3D por mano) para seguir tus manos y dedos reales frente a la webcam.
 - **Desactivado:** mantiene las manos relajadas según la pose elegida.
 

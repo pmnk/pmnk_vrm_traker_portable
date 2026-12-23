@@ -11,7 +11,7 @@
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.1.4-portable.zip`** from the portable repository.
+1. Download **`VRM-Traker-v0.1.5-portable.zip`** from the portable repository.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
@@ -62,7 +62,8 @@
 ## 5. 3D Hand Tracking & Dances (`.vrma`)
 
 - **Hand modes (`Hands & Dances → Hand Tracking`):**
-  - **Keyboard + Mouse:** 3D tilted virtual keyboard & mouse in seated poses with per-finger typing and realistic mouse button clicks. Adjust height, distance, tilt, and separate keyboard/mouse sizes. In **Camera & Voice → Phone Wi-Fi** choose whether the keyboard, mouse or an **Xbox-compatible controller** (initial support) moves the hands; with the controller they move as if you were playing with keyboard and mouse.
+  - **Keyboard + Mouse:** 3D tilted virtual keyboard & mouse in seated poses with per-finger typing and realistic mouse button clicks. Adjust height, distance, tilt, and separate keyboard/mouse sizes. In **Camera & Voice → Phone Wi-Fi** choose whether the keyboard, mouse or an **Xbox-compatible controller** moves the hands.
+  - **Controller:** when you connect an Xbox-compatible controller, the avatar puts the keyboard and mouse away and holds a 3D controller, moving the sticks and pressing the buttons and triggers with you. Unplug it and the keyboard and mouse come back. Adjust its size (0.8x – 1.4x), height, distance and tilt in **Hands & Dances**. It shows in the same poses as the keyboard, and not while dancing. PlayStation and Switch controllers need a program that makes them look like an Xbox one.
   - **Webcam Hands:** MediaPipe Hands (21 3D joints per hand) tracking your real hands and fingers.
   - **Disabled:** relaxed hands matching your selected pose.
 - **Rhythmic Dances & `.vrma` (`Dances & Animations`):**

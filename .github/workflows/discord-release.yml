@@ -59,7 +59,7 @@ jobs:
 
             const version = (notes && notes.version)
               || (verFile && verFile.version)
-              || (process.env.GITHUB_REF_NAME || "0.1.4").replace(/^v/, "");
+              || (process.env.GITHUB_REF_NAME || "0.1.5").replace(/^v/, "");
             const downloadUrl = (verFile && verFile.download_url)
               || (notes && notes.download_url)
               || `https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v${version}-portable.zip`;

@@ -1,9 +1,9 @@
 {
-    "version":  "0.1.4",
-    "published_at":  "2026-12-22T17:33:08-05:00",
+    "version":  "0.1.5",
+    "published_at":  "2026-12-22T19:24:36-05:00",
     "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
     "channel":  "stable",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.1.4-portable.zip",
-    "zip_file":  "VRM-Traker-v0.1.4-portable.zip",
-    "notes":  "v0.1.4: soporte inicial para mandos compatibles con Xbox, aviso automático de versiones nuevas al abrir, elección de teclado, ratón o mando para mover las manos y reglas de Twitch más legibles."
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.1.5-portable.zip",
+    "zip_file":  "VRM-Traker-v0.1.5-portable.zip",
+    "notes":  "Mando 3D en las manos del avatar con mandos compatibles con Xbox, ajuste de tamano del mando y mucho menos consumo de procesador con el avatar oculto y OBS encendido."
 }

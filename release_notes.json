@@ -1,58 +1,54 @@
 {
-  "version": "0.1.4",
-  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.1.4-portable.zip",
+  "version": "0.1.5",
+  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.1.5-portable.zip",
   "banner_url": "https://pmnkvt.com/assets/screenshots/es/pngtuber.png",
   "languages": {
     "es": {
       "label": "🇪🇸 Español",
-      "title": "VRM Tracker v0.1.4 disponible",
+      "title": "VRM Tracker v0.1.5 disponible",
       "added": [
-        "Soporte inicial para mandos compatibles con Xbox: las manos del avatar se mueven como si jugaras con teclado y ratón.",
-        "Al abrir, la app busca versiones nuevas en segundo plano y te avisa con un punto rojo en Ajustes."
+        "Con un mando compatible con Xbox conectado, tu avatar sujeta un mando 3D y mueve los sticks, botones y gatillos contigo.",
+        "Nuevo ajuste «Tamaño del mando» y dibujo del mando en vivo en Manos y Bailes."
       ],
       "fixed": [
-        "Ya puedes elegir si el teclado, el ratón o el mando mueven las manos del avatar.",
-        "Las reglas de Twitch se leen completas y sus botones ya no se montan sobre el texto.",
-        "Las vocales del micrófono aparecen alineadas con sus barras."
+        "El programa usa mucho menos procesador con el avatar oculto y la salida de OBS encendida.",
+        "El mando también se activa desde Manos y Bailes, sin ir a Cámara y Voz."
       ]
     },
     "en": {
       "label": "🇺🇸 English",
-      "title": "VRM Tracker v0.1.4 is out",
+      "title": "VRM Tracker v0.1.5 is out",
       "added": [
-        "Initial support for Xbox-compatible controllers: the avatar’s hands move as if you were playing with keyboard and mouse.",
-        "On startup the app looks for new versions in the background and shows a red dot on Settings."
+        "With an Xbox-compatible controller connected, your avatar holds a 3D controller and moves the sticks, buttons and triggers with you.",
+        "New “Controller size” setting and live controller view in Hands & Dances."
       ],
       "fixed": [
-        "You can now choose whether the keyboard, mouse or controller moves the avatar’s hands.",
-        "Twitch rules are fully readable and their buttons no longer cover the text.",
-        "Microphone vowels now line up with their bars."
+        "The app uses far less CPU while the avatar is hidden and the OBS output is on.",
+        "The controller can also be turned on from Hands & Dances, without going to Camera & Voice."
       ]
     },
     "ja": {
       "label": "🇯🇵 日本語",
-      "title": "VRM Tracker v0.1.4 リリース",
+      "title": "VRM Tracker v0.1.5 リリース",
       "added": [
-        "Xbox互換コントローラーに初期対応：キーボードとマウスで遊んでいるようにアバターの手が動きます。",
-        "起動時にバックグラウンドで新しいバージョンを確認し、「設定」の赤い点でお知らせします。"
+        "Xbox互換コントローラーを接続すると、アバターが3Dコントローラーを持ち、スティック・ボタン・トリガーを一緒に操作します。",
+        "「手・ダンス」に「コントローラーの大きさ」とリアルタイムのコントローラー表示を追加しました。"
       ],
       "fixed": [
-        "アバターの手を動かす機器（キーボード・マウス・コントローラー）を選べるようになりました。",
-        "Twitchルールの文字が最後まで読め、ボタンと重ならなくなりました。",
-        "マイク画面の母音表示がバーとそろいました。"
+        "アバター非表示でOBS出力がオンのときのCPU使用量を大幅に減らしました。",
+        "コントローラーは「手・ダンス」からもオンにできます。"
       ]
     },
     "zh": {
       "label": "🇨🇳 简体中文",
-      "title": "VRM Tracker v0.1.4 已发布",
+      "title": "VRM Tracker v0.1.5 已发布",
       "added": [
-        "初步支持兼容 Xbox 的手柄：角色双手会像使用键盘和鼠标玩游戏一样动作。",
-        "启动时在后台检查新版本，并在“设置”上用红点提醒。"
+        "连接兼容 Xbox 的手柄后，角色会握住 3D 手柄，并跟随你操作摇杆、按键和扳机。",
+        "“手部与舞蹈”新增“手柄尺寸”设置和手柄实时显示。"
       ],
       "fixed": [
-        "现在可以选择由键盘、鼠标或手柄驱动角色的双手。",
-        "Twitch 规则可完整显示，按钮不再遮挡文字。",
-        "麦克风页面的元音与音量条对齐。"
+        "隐藏角色并开启 OBS 输出时，处理器占用大幅降低。",
+        "现在也可以在“手部与舞蹈”中启用手柄。"
       ]
     }
   }
