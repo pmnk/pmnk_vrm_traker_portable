@@ -11,11 +11,13 @@
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.1.8-portable.zip`** from the portable repository.
+1. Download **`VRM-Traker-v0.1.9-portable.zip`** from the portable repository.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
 3. To update without losing settings, go to **Settings → Updates → Check for updates**. Your `data/` folder (models, `.vrma`, Twitch rules, and custom languages) is preserved intact. The app also checks on startup: a red dot on **Settings** means there is a new version. Nothing is installed unless you ask.
+   - The program, the languages and the tracking models are replaced. If something fails, you keep the version you had. *(Up to 0.1.8 the button only renewed the languages: it works from 0.1.9, also when updating from an earlier version.)*
+   - **If your antivirus blocks the program:** do not open it. Check that you downloaded it from pmnkvt.com or the official GitHub and tell us at [pmnkvt.com/feedback](https://pmnkvt.com/feedback). To restore it, copy the latest version over your folder: `data/` is kept.
 
 | File / Folder | Purpose |
 |---|---|

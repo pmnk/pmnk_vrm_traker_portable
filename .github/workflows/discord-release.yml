@@ -60,8 +60,7 @@ jobs:
             const version = (notes && notes.version)
               || (verFile && verFile.version)
               || (process.env.GITHUB_REF_NAME || "0.1.6").replace(/^v/, "");
-            const downloadUrl = (verFile && verFile.download_url)
-              || (notes && notes.download_url)
+            const downloadUrl = (notes && notes.download_url)
               || `https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v${version}-portable.zip`;
             const logoUrl = "https://pmnkvt.com/assets/discord_logo.png";
             const langChoice = process.env.SELECTED_LANG || "all";

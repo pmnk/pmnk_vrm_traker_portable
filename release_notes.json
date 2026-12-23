@@ -1,62 +1,54 @@
 {
-  "version": "0.1.8",
-  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.1.8-portable.zip",
+  "version": "0.1.9",
+  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.1.9-portable.zip",
   "banner_url": "https://pmnkvt.com/assets/screenshots/es/pngtuber.png",
   "languages": {
     "es": {
       "label": "🇪🇸 Español",
-      "title": "VRM Tracker v0.1.8 disponible",
+      "title": "VRM Tracker v0.1.9 disponible",
       "added": [
-        "Tecleo nuevo: cada tecla la pulsa el dedo que le toca y la mano se coloca sobre ella.",
-        "Teclado y ratón 3D rediseñados. El teclado pasa a 61 teclas y sigue la posición de las tuyas en cualquier idioma, con la Ñ incluida.",
-        "Elige los colores del teclado, el ratón y el mando en Manos y Bailes.",
-        "Acerca o aleja la «Vista manos» del 50 al 300 %: usa la rueda sobre el recuadro y arrastra para elegir qué parte se ve."
+        "Trae todo lo de la 0.1.8: tecleo dedo a dedo, colores para el teclado, el ratón y el mando, y «Vista manos» con acercamiento."
       ],
       "fixed": [
-        "La barra del avatar ya no se sale por los lados en ventanas estrechas.",
-        "El manual pasa a la web, siempre al día: pmnkvt.com/guide. Ya no se publica en PDF."
+        "Windows Defender bloqueaba la 0.1.8 con el aviso «Wacatac.H!ml». Era una falsa alarma: volvimos a compilar el programa y salió idéntico al publicado, salvo la fecha. Esta versión la sustituye.",
+        "El botón de actualizar no cambiaba el programa, solo los idiomas. Ya lo instala entero y, si algo falla, te deja la versión que tenías.",
+        "La actualización ya no usa PowerShell ni scripts, algo que suele hacer desconfiar a los antivirus."
       ]
     },
     "en": {
       "label": "🇺🇸 English",
-      "title": "VRM Tracker v0.1.8 is out",
+      "title": "VRM Tracker v0.1.9 is out",
       "added": [
-        "New typing: each key is pressed by the finger it belongs to, and the hand moves over it.",
-        "Redesigned 3D keyboard and mouse. The keyboard now has 61 keys and follows the position of yours in any language, Ñ included.",
-        "Choose the colours of the keyboard, mouse and controller in Hands & Dances.",
-        "Zoom the “Hand view” in or out from 50 to 300%: use the wheel over the frame and drag to choose which part you see."
+        "Includes everything in 0.1.8: finger-by-finger typing, colours for the keyboard, mouse and controller, and a “Hand view” you can zoom."
       ],
       "fixed": [
-        "The avatar bar no longer runs off the sides in narrow windows.",
-        "The manual moves to the website, always up to date: pmnkvt.com/guide. It is no longer published as a PDF."
+        "Windows Defender blocked 0.1.8 with the warning “Wacatac.H!ml”. It was a false alarm: we rebuilt the program and it came out identical to the published one, except for the date. This version replaces it.",
+        "The update button did not change the program, only the languages. It now installs everything and, if something fails, leaves you the version you had.",
+        "Updating no longer uses PowerShell or scripts, which often make antivirus programs suspicious."
       ]
     },
     "ja": {
       "label": "🇯🇵 日本語",
-      "title": "VRM Tracker v0.1.8 リリース",
+      "title": "VRM Tracker v0.1.9 リリース",
       "added": [
-        "タイピングの動きを一新。キーごとに決まった指が押し、手もその位置へ動きます。",
-        "3Dキーボードとマウスのデザインを刷新。キーボードは61キーになり、どの言語の配列でも実際のキーの位置に合わせて動きます。",
-        "キーボード・マウス・コントローラーの色を「手・ダンス」で選べます。",
-        "「手元」ビューを50～300%で拡大・縮小。小窓の上でホイールを回し、ドラッグで見たい部分を選べます。"
+        "0.1.8の新機能をすべて含みます：指ごとのタイピング、キーボード・マウス・コントローラーの色、拡大できる「手元」ビュー。"
       ],
       "fixed": [
-        "幅の狭いウィンドウでアバターのバーが左右にはみ出す問題を修正しました。",
-        "マニュアルはウェブに移りました（pmnkvt.com/guide）。PDF版の配布は終了します。"
+        "Windows Defenderが0.1.8を「Wacatac.H!ml」と判定してブロックしていました。プログラムをビルドし直したところ、日付以外は公開版と完全に一致し、誤検知と確認しました。本バージョンに置き換えます。",
+        "アップデートボタンで言語ファイルしか更新されない問題を修正。プログラム全体が更新され、失敗したときは元のバージョンに戻ります。",
+        "アップデート時にPowerShellやスクリプトを使わなくなりました（ウイルス対策ソフトに警戒されやすいため）。"
       ]
     },
     "zh": {
       "label": "🇨🇳 简体中文",
-      "title": "VRM Tracker v0.1.8 已发布",
+      "title": "VRM Tracker v0.1.9 已发布",
       "added": [
-        "全新打字动作：每个按键由对应的手指按下，手也会移动到按键上方。",
-        "3D 键盘和鼠标重新设计。键盘增至 61 键，并按实际按键位置跟随，适用于任何语言布局。",
-        "可在“手部与舞蹈”中选择键盘、鼠标和手柄的颜色。",
-        "“手部”视图可在 50% 到 300% 之间缩放：在小窗上滚动滚轮，拖动可选择要看的部分。"
+        "包含 0.1.8 的全部新功能：逐指打字，键盘、鼠标和手柄的自选颜色，以及可缩放的“手部”视图。"
       ],
       "fixed": [
-        "修复窗口较窄时角色工具栏超出两侧的问题。",
-        "使用手册已移至网站并保持更新：pmnkvt.com/guide，不再提供 PDF 版本。"
+        "Windows Defender 曾以“Wacatac.H!ml”拦截 0.1.8。我们重新编译了程序，结果与已发布的文件除日期外完全一致，确认是误报。本版本将其取代。",
+        "修复更新按钮只更新语言文件、不更新程序的问题。现在会完整安装；如果失败，会保留你原来的版本。",
+        "更新时不再使用 PowerShell 或脚本，这类操作容易引起杀毒软件的怀疑。"
       ]
     }
   }

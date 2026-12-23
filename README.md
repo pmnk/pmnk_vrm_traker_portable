@@ -28,7 +28,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.1.8-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.1.9-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -49,6 +49,8 @@
 ### Actualizaciones sin perder tus datos
 - Ve a **Ajustes → Actualizaciones** y pulsa **Buscar actualizaciones**.
 - Al actualizar, tu carpeta `data/` (modelos recientes, `.vrma`, ajustes e idiomas propios) **se conserva intacta**. Al abrir el programa se comprueba solo: si hay una versión nueva verás un punto rojo en **Ajustes**. No se instala nada sin que lo pidas.
+- Se cambian el programa, los idiomas y los modelos de seguimiento. Si algo falla, sigues con la versión que tenías. *(Hasta la 0.1.8 el botón solo renovaba los idiomas: con la 0.1.9 ya funciona, también al actualizar desde una versión anterior.)*
+- **Si tu antivirus bloquea el programa:** no lo abras. Comprueba que lo descargaste de pmnkvt.com o del GitHub oficial y cuéntanoslo en [pmnkvt.com/feedback](https://pmnkvt.com/feedback). Para reponerlo, copia la última versión sobre tu carpeta: `data/` se conserva.
 
 ---
 
