@@ -11,7 +11,7 @@
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.1.5-portable.zip`** from the portable repository.
+1. Download **`VRM-Traker-v0.1.6-portable.zip`** from the portable repository.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
@@ -64,6 +64,7 @@
 - **Hand modes (`Hands & Dances → Hand Tracking`):**
   - **Keyboard + Mouse:** 3D tilted virtual keyboard & mouse in seated poses with per-finger typing and realistic mouse button clicks. Adjust height, distance, tilt, and separate keyboard/mouse sizes. In **Camera & Voice → Phone Wi-Fi** choose whether the keyboard, mouse or an **Xbox-compatible controller** moves the hands.
   - **Controller:** when you connect an Xbox-compatible controller, the avatar puts the keyboard and mouse away and holds a 3D controller, moving the sticks and pressing the buttons and triggers with you. Unplug it and the keyboard and mouse come back. Adjust its size (0.8x – 1.4x), height, distance and tilt in **Hands & Dances**. It shows in the same poses as the keyboard, and not while dancing. PlayStation and Switch controllers need a program that makes them look like an Xbox one.
+  - **Hand view:** a small frame in one corner shows the hands from above, with the keyboard or controller, while your character keeps facing front. It shows in OBS too. Turn it on in the avatar bar or in **Appearance → Poses & Framing**, where you choose the corner and the size (25 – 70%). It is off by default, and it hides during dances and in poses without a keyboard or controller.
   - **Webcam Hands:** MediaPipe Hands (21 3D joints per hand) tracking your real hands and fingers.
   - **Disabled:** relaxed hands matching your selected pose.
 - **Rhythmic Dances & `.vrma` (`Dances & Animations`):**
@@ -77,6 +78,10 @@
 ## 6. Appearance, Poses & Optional Hair Physics (`SpringBone`)
 
 - **Lighting & Colors:** 4 presets (*Natural Anime*, *Warm*, *Neon Gamer*, *Soft Pastel*) plus light direction, fill light, toon shadows, rim glow, ground shadow, exposure, and saturation.
+- **Eyes & Textures:** change the eyes, face, hair, skin or clothes of your model. Changes are saved separately for each model and your `.vrm` file is never modified.
+  - **Glow** (`0 – 1.5`) turns on a light of its own with a halo, ideal for the eyes, and it can rise and fall by itself. **Brightness**, **Saturation** and **Tint** change the color.
+  - **Textures:** click **Save texture…** to export the artwork as PNG, paint it in your own program and load it with **Change image…** (PNG, JPG or WebP). Do not move that file afterwards: the app reads it from where you saved it.
+  - **Reset whole model** brings back its original look.
 - **Poses & Hair/Cloth Physics (Optional):** 7 preset poses plus native **VRM 0.x & 1.0 SpringBone physics + body colliders** (prevents hair from clipping through chest, neck, and shoulders). Toggle on/off and adjust smoothness (`0.25 – 1.80`) anytime in **Appearance → Poses & Framing**.
 - **Window & Background:** always-on-top toggle, borderless, transparent background, click-through, and green/blue Chroma backgrounds.
 
@@ -110,6 +115,8 @@ Stream **only the 3D avatar** with zero buttons or UI:
 4. Test any rule with **Test** and monitor activity in the live Twitch log.
 
 > Note: Channel Point redemptions require a Twitch Affiliate or Partner account. Chat commands (`!command`) work on any channel.
+>
+> Dances triggered by chat are ignored in 2D PNGTuber mode. If the avatar window is hidden, the dance only shows in OBS.
 
 ---
 

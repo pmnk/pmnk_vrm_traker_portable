@@ -1,54 +1,58 @@
 {
-  "version": "0.1.5",
-  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.1.5-portable.zip",
+  "version": "0.1.6",
+  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.1.6-portable.zip",
   "banner_url": "https://pmnkvt.com/assets/screenshots/es/pngtuber.png",
   "languages": {
     "es": {
       "label": "🇪🇸 Español",
-      "title": "VRM Tracker v0.1.5 disponible",
+      "title": "VRM Tracker v0.1.6 disponible",
       "added": [
-        "Con un mando compatible con Xbox conectado, tu avatar sujeta un mando 3D y mueve los sticks, botones y gatillos contigo.",
-        "Nuevo ajuste «Tamaño del mando» y dibujo del mando en vivo en Manos y Bailes."
+        "Nueva sección «Ojos y Texturas»: haz que los ojos brillen, cambia el color del pelo, la piel o la ropa y pon tus propias texturas, sin modificar tu .vrm.",
+        "«Vista manos»: un recuadro enseña las manos desde arriba, con el teclado o el mando, junto a tu personaje. También sale en OBS.",
+        "En la barra del avatar, «Enfoque» reúne Rostro, Busto y Cuerpo, y «Teclado 3D» ya ajusta el tamaño del mando."
       ],
       "fixed": [
-        "El programa usa mucho menos procesador con el avatar oculto y la salida de OBS encendida.",
-        "El mando también se activa desde Manos y Bailes, sin ir a Cámara y Voz."
+        "Los brazos ya no se van hacia atrás en las poses y los bailes de algunos modelos.",
+        "Los canjes de baile ya no abren la ventana del avatar si la tenías oculta, y se ignoran en modo PNGTuber 2D."
       ]
     },
     "en": {
       "label": "🇺🇸 English",
-      "title": "VRM Tracker v0.1.5 is out",
+      "title": "VRM Tracker v0.1.6 is out",
       "added": [
-        "With an Xbox-compatible controller connected, your avatar holds a 3D controller and moves the sticks, buttons and triggers with you.",
-        "New “Controller size” setting and live controller view in Hands & Dances."
+        "New “Eyes & Textures” section: make the eyes glow, recolor hair, skin or clothes and use your own textures, without modifying your .vrm.",
+        "“Hand view”: a small frame shows the hands from above, with the keyboard or controller, next to your character. It shows in OBS too.",
+        "In the avatar bar, “Framing” groups Face, Bust and Full Body, and “3D Desk” now adjusts the controller size."
       ],
       "fixed": [
-        "The app uses far less CPU while the avatar is hidden and the OBS output is on.",
-        "The controller can also be turned on from Hands & Dances, without going to Camera & Voice."
+        "Arms no longer bend backwards in the poses and dances of some models.",
+        "Dance redemptions no longer open the avatar window if you had it hidden, and they are ignored in 2D PNGTuber mode."
       ]
     },
     "ja": {
       "label": "🇯🇵 日本語",
-      "title": "VRM Tracker v0.1.5 リリース",
+      "title": "VRM Tracker v0.1.6 リリース",
       "added": [
-        "Xbox互換コントローラーを接続すると、アバターが3Dコントローラーを持ち、スティック・ボタン・トリガーを一緒に操作します。",
-        "「手・ダンス」に「コントローラーの大きさ」とリアルタイムのコントローラー表示を追加しました。"
+        "新機能「目とテクスチャ」：目を光らせたり、髪・肌・服の色を変えたり、自分のテクスチャに差し替えたりできます。.vrm は変更されません。",
+        "「手元」ビュー：キーボードやコントローラーを操作する手元を、上から見た小窓で表示します。OBSにも映ります。",
+        "アバターのバーに顔・バスト・全身をまとめた「アングル」を追加。「3Dキーボード」でコントローラーの大きさも調整できます。"
       ],
       "fixed": [
-        "アバター非表示でOBS出力がオンのときのCPU使用量を大幅に減らしました。",
-        "コントローラーは「手・ダンス」からもオンにできます。"
+        "一部のモデルで、ポーズやダンス中に腕が後ろへ曲がる問題を修正しました。",
+        "アバターを隠しているとき、ダンスの引き換えでウィンドウが開かなくなりました。2D PNGTuberモードではダンスの引き換えを無視します。"
       ]
     },
     "zh": {
       "label": "🇨🇳 简体中文",
-      "title": "VRM Tracker v0.1.5 已发布",
+      "title": "VRM Tracker v0.1.6 已发布",
       "added": [
-        "连接兼容 Xbox 的手柄后，角色会握住 3D 手柄，并跟随你操作摇杆、按键和扳机。",
-        "“手部与舞蹈”新增“手柄尺寸”设置和手柄实时显示。"
+        "新增“眼睛与贴图”：让眼睛发光，更改头发、皮肤或服装的颜色，还能换上自己的贴图，且不会修改 .vrm 文件。",
+        "“手部”视图：用小窗从上方显示操作键盘或手柄的双手，与角色同屏，OBS 中也会显示。",
+        "角色窗口工具栏新增“取景”，集合面部、半身和全身；“3D 键盘”现在也能调整手柄大小。"
       ],
       "fixed": [
-        "隐藏角色并开启 OBS 输出时，处理器占用大幅降低。",
-        "现在也可以在“手部与舞蹈”中启用手柄。"
+        "修复部分模型在姿势和舞蹈中手臂向后弯的问题。",
+        "隐藏角色窗口时，舞蹈兑换不再弹出窗口；在 2D PNGTuber 模式下会忽略舞蹈兑换。"
       ]
     }
   }

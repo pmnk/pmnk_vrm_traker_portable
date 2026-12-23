@@ -28,7 +28,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.1.5-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.1.6-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -67,7 +67,7 @@ Al abrir **VRM Tracker** verás dos ventanas:
 | **Mover teclado 3D en vivo** | `Shift` + arrastrar con clic izquierdo (cuando el teclado virtual está visible) |
 | **Cargar `.vrm` o `.vrma`** | Arrastrar y soltar el archivo directamente sobre cualquiera de las dos ventanas |
 
-En la barra inferior de la ventana del avatar también tienes accesos rápidos para **Poses**, **Encuadres** (*Rostro / Busto / Cuerpo*), **Mirar al frente**, **Fijar cabeza**, **Teclado 3D** y **Ocultar (OBS)**.
+En la barra inferior de la ventana del avatar también tienes accesos rápidos para **Enfoque** (*Rostro / Busto / Cuerpo*), **Vista manos**, **Pose**, **Cámara** (mirar al frente, fijar cabeza, mover y girar), **Teclado 3D** y **Ocultar (OBS)**.
 
 ---
 
@@ -116,6 +116,7 @@ Ideal si usas uno o varios PNGs sin cámara ni modelo 3D:
 ### Modos de manos (**Manos y Bailes → Tracking de Manos**)
 - **Teclado + Ratón:** muestra un teclado y ratón virtual 3D frente al avatar (en poses sentadas). Al escribir, cada dedo presiona su tecla; al mover o hacer clic en el ratón, el dedo índice/medio presiona el botón real. Puedes ajustar altura, distancia, inclinación y tamaño separado del teclado y del ratón. En **Cámara y Voz → Teléfono Wi-Fi** eliges si te siguen el teclado, el ratón o un **mando compatible con Xbox**.
 - **Mando:** al conectar un mando compatible con Xbox, el avatar deja el teclado y el ratón y sujeta un mando 3D: mueve los sticks y pulsa los botones y gatillos contigo. Al desconectarlo, vuelven el teclado y el ratón. Ajusta su tamaño (0.8x – 1.4x), altura, distancia e inclinación en **Manos y Bailes**. Se ve en las mismas poses que el teclado, y no durante los bailes. Un mando de PlayStation o Switch necesita un programa que lo haga pasar por Xbox.
+- **Vista manos:** un recuadro en una esquina enseña las manos desde arriba, con el teclado o el mando, mientras tu personaje sigue de frente. También sale en OBS. Enciéndela en la barra del avatar o en **Apariencia → Poses y Posición**, donde eliges la esquina y el tamaño (25 – 70 %). Viene apagada, y se oculta en los bailes y en las poses sin teclado ni mando.
 - **Cámara (Manos):** usa MediaPipe Hands (21 articulaciones 3D por mano) para seguir tus manos y dedos reales frente a la webcam.
 - **Desactivado:** mantiene las manos relajadas según la pose elegida.
 
@@ -129,8 +130,12 @@ Ideal si usas uno o varios PNGs sin cámara ni modelo 3D:
 
 ## 6. Apariencia, poses y física del cabello (SpringBone)
 
-En la pestaña **Apariencia** encontrarás 4 sub-secciones:
+En la pestaña **Apariencia** encontrarás 5 sub-secciones:
 - **Iluminación y Colores:** 4 estilos rápidos (*Anime Natural*, *Cálido*, *Neón Gamer*, *Suave Pastel*) más controles de luz principal, relleno, sombras toon, brillo de bordes, sombra en el suelo, exposición y saturación.
+- **Ojos y Texturas:** cambia los ojos, la cara, el pelo, la piel o la ropa de tu modelo. Se guarda por separado para cada modelo y tu archivo `.vrm` no se modifica.
+  - **Resplandor** (`0 – 1.5`) enciende una luz propia con un halo, ideal para los ojos, que también puede subir y bajar sola. **Brillo**, **Saturación** y **Teñir** cambian el color.
+  - **Texturas:** pulsa **Guardar textura…** para sacar el dibujo en PNG, píntalo en tu programa y cárgalo con **Cambiar imagen…** (PNG, JPG o WebP). No muevas después ese archivo: el programa lo lee desde donde lo guardaste.
+  - **Restablecer todo el modelo** le devuelve su aspecto original.
 - **Poses y Posición:** 7 poses predefinidas, controles finos de cámara 3D y el motor opcional de **Física del cabello y ropa (SpringBone + Colisiones)**:
   - Compatible con **VRM 0.x** (`secondaryAnimation`) y **VRM 1.0** (`VRMC_springBone`).
   - Utiliza los colisionadores del cuerpo del VRM junto con colisionadores anatómicos suaves de torso, cuello y hombros para evitar que el pelo atraviese el cuerpo.
@@ -180,6 +185,8 @@ Conecta tu canal para que tus espectadores activen bailes, `.vrma`, expresiones,
 5. Usa **Probar** en cualquier regla para verificarla antes del stream y revisa el **Registro en vivo de Twitch** abajo.
 
 > Nota: Los **Canjes de Puntos del Canal** requieren una cuenta de Twitch Afiliado o Partner. Los **Comandos de Chat (`!comando`)** funcionan en cualquier canal incluso sin iniciar sesión OAuth.
+>
+> Los bailes que lanza el chat se ignoran en modo PNGTuber 2D. Si tienes oculta la ventana del avatar, el baile sale solo por OBS.
 
 ---
 
@@ -193,7 +200,7 @@ Conecta tu canal para que tus espectadores activen bailes, `.vrma`, expresiones,
 ## 11. Solución de problemas frecuentes
 
 - **La cámara no muestra mi rostro:** por privacidad el video real viene desactivado; solo se dibuja la malla facial. Si quieres ver tu video para encuadrar, marca *Mostrar mi rostro real* en **Cámara y Voz → Cámara**.
-- **El modelo `.vrm` se ve muy grande o cortado:** usa la rueda del ratón sobre la ventana del avatar para alejarlo (hasta 14 m) o pulsa el encuadre **Cuerpo** en la barra inferior.
+- **El modelo `.vrm` se ve muy grande o cortado:** usa la rueda del ratón sobre la ventana del avatar para alejarlo (hasta 14 m) o pulsa **Enfoque → Cuerpo** en la barra inferior.
 - **El parpadeo tiembla o se queda cerrado (gafas / poca luz):** desactiva *Seguimiento de ojos por cámara* en **Cámara y Voz → Cámara** para usar parpadeo automático.
 - **El pelo atraviesa el pecho:** asegúrate de tener activada la casilla *Activar física de cabello y ropa* en **Apariencia → Poses y Posición**.
 - **No aparecen mis canjes en Twitch:** verifica que hayas iniciado sesión con el botón morado **Iniciar sesión con Twitch** y pulsa **Actualizar canjes**.

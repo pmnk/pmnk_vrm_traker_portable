@@ -1,9 +1,9 @@
 {
-    "version":  "0.1.5",
-    "published_at":  "2026-12-22T19:24:36-05:00",
+    "version":  "0.1.6",
+    "published_at":  "2026-12-23T10:31:51-05:00",
     "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
     "channel":  "stable",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.1.5-portable.zip",
-    "zip_file":  "VRM-Traker-v0.1.5-portable.zip",
-    "notes":  "v0.1.5: tu avatar sujeta un mando 3D y lo mueve contigo (mandos compatibles con Xbox), ajuste de tamaño del mando y mucho menos consumo de procesador con el avatar oculto y la salida de OBS encendida."
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.1.6-portable.zip",
+    "zip_file":  "VRM-Traker-v0.1.6-portable.zip",
+    "notes":  "v0.1.6: ojos que brillan y texturas a tu gusto, recuadro con las manos vistas desde arriba (también en OBS) y brazos corregidos en las poses y los bailes de algunos modelos."
 }
