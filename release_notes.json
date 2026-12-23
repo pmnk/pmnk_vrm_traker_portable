@@ -1,54 +1,54 @@
 {
-  "version": "0.1.9",
-  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.1.9-portable.zip",
-  "banner_url": "https://pmnkvt.com/assets/screenshots/es/pngtuber.png",
+  "version": "0.2.0",
+  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.2.0-portable.zip",
+  "banner_url": "https://pmnkvt.com/assets/screenshots/live/3d-phone.jpg",
   "languages": {
     "es": {
       "label": "🇪🇸 Español",
-      "title": "VRM Tracker v0.1.9 disponible",
+      "title": "VRM Tracker v0.2.0: tu teléfono como cámara",
       "added": [
-        "Trae todo lo de la 0.1.8: tecleo dedo a dedo, colores para el teclado, el ratón y el mando, y «Vista manos» con acercamiento."
+        "Usa tu teléfono Android como cámara: instala la app «VRM Tracker Cámara» desde pmnkvt.com/phone, escribe cuatro cifras y tu personaje sigue tu cara, tus brazos y tus manos. La app solo sirve para conectar la cámara con VRM Tracker en el PC.",
+        "En la app puedes ocultar tu imagen y ver solo la malla. El video va directo a tu PC por el Wi-Fi, sin pasar por internet.",
+        "¿Usas iPhone o no quieres instalar nada? Un código QR abre la cámara en el navegador del teléfono."
       ],
       "fixed": [
-        "Windows Defender bloqueaba la 0.1.8 con el aviso «Wacatac.H!ml». Era una falsa alarma: volvimos a compilar el programa y salió idéntico al publicado, salvo la fecha. Esta versión la sustituye.",
-        "El botón de actualizar no cambiaba el programa, solo los idiomas. Ya lo instala entero y, si algo falla, te deja la versión que tenías.",
-        "La actualización ya no usa PowerShell ni scripts, algo que suele hacer desconfiar a los antivirus."
+        "«Teléfono Wi-Fi» ahora enseña en grande las cifras y la IP de tu PC, con los pasos al lado."
       ]
     },
     "en": {
       "label": "🇺🇸 English",
-      "title": "VRM Tracker v0.1.9 is out",
+      "title": "VRM Tracker v0.2.0: your phone as the camera",
       "added": [
-        "Includes everything in 0.1.8: finger-by-finger typing, colours for the keyboard, mouse and controller, and a “Hand view” you can zoom."
+        "Use your Android phone as the camera: install the “VRM Tracker Camera” app from pmnkvt.com/phone, type four digits and your character follows your face, arms and hands. The app only connects the camera to VRM Tracker on your PC.",
+        "In the app you can hide your picture and show just the mesh. The video goes straight to your PC over Wi-Fi, never through the internet.",
+        "On iPhone, or don’t want to install anything? A QR code opens the camera in the phone’s browser."
       ],
       "fixed": [
-        "Windows Defender blocked 0.1.8 with the warning “Wacatac.H!ml”. It was a false alarm: we rebuilt the program and it came out identical to the published one, except for the date. This version replaces it.",
-        "The update button did not change the program, only the languages. It now installs everything and, if something fails, leaves you the version you had.",
-        "Updating no longer uses PowerShell or scripts, which often make antivirus programs suspicious."
+        "“Phone Wi-Fi” now shows the digits and your PC’s IP in large type, with the steps beside them."
       ]
     },
     "ja": {
       "label": "🇯🇵 日本語",
-      "title": "VRM Tracker v0.1.9 リリース",
+      "title": "VRM Tracker v0.2.0：スマホがカメラに",
       "added": [
-        "0.1.8の新機能をすべて含みます：指ごとのタイピング、キーボード・マウス・コントローラーの色、拡大できる「手元」ビュー。"
+        "Androidスマホをカメラとして使えるようになりました。pmnkvt.com/phone からアプリ「VRM Tracker カメラ」をインストールし、4桁の数字を入力すると、キャラクターが顔・腕・手の動きに追従します。アプリはPCのVRM Trackerにカメラをつなぐ専用です。",
+        "アプリでは自分の映像を隠し、メッシュだけを表示できます。映像はWi-FiでPCに直接届き、インターネットは通りません。",
+        "iPhoneの場合やアプリを入れたくない場合は、QRコードからスマホのブラウザでカメラを使えます。"
       ],
       "fixed": [
-        "Windows Defenderが0.1.8を「Wacatac.H!ml」と判定してブロックしていました。プログラムをビルドし直したところ、日付以外は公開版と完全に一致し、誤検知と確認しました。本バージョンに置き換えます。",
-        "アップデートボタンで言語ファイルしか更新されない問題を修正。プログラム全体が更新され、失敗したときは元のバージョンに戻ります。",
-        "アップデート時にPowerShellやスクリプトを使わなくなりました（ウイルス対策ソフトに警戒されやすいため）。"
+        "「スマホWi-Fi」に、数字とPCのIPを大きく表示し、手順を並べました。"
       ]
     },
     "zh": {
       "label": "🇨🇳 简体中文",
-      "title": "VRM Tracker v0.1.9 已发布",
+      "title": "VRM Tracker v0.2.0：手机就是摄像头",
       "added": [
-        "包含 0.1.8 的全部新功能：逐指打字，键盘、鼠标和手柄的自选颜色，以及可缩放的“手部”视图。"
+        "现在可以把安卓手机当作摄像头：从 pmnkvt.com/phone 安装“VRM Tracker 摄像头”应用，输入四位数字，角色就会跟随你的脸、手臂和双手。该应用只用于把摄像头连接到电脑上的 VRM Tracker。",
+        "在应用中可以隐藏自己的画面，只显示网格。画面通过 Wi-Fi 直接传到电脑，不经过互联网。",
+        "使用 iPhone 或不想安装应用？扫描二维码即可在手机浏览器中使用摄像头。"
       ],
       "fixed": [
-        "Windows Defender 曾以“Wacatac.H!ml”拦截 0.1.8。我们重新编译了程序，结果与已发布的文件除日期外完全一致，确认是误报。本版本将其取代。",
-        "修复更新按钮只更新语言文件、不更新程序的问题。现在会完整安装；如果失败，会保留你原来的版本。",
-        "更新时不再使用 PowerShell 或脚本，这类操作容易引起杀毒软件的怀疑。"
+        "“手机 Wi-Fi”页面现在用大字显示数字和电脑 IP，旁边附有步骤。"
       ]
     }
   }

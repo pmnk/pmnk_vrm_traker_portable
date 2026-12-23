@@ -1,9 +1,10 @@
 {
-    "version":  "0.1.9",
-    "published_at":  "2026-12-23T14:14:01-05:00",
-    "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
     "channel":  "stable",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.1.9-update.zip",
-    "zip_file":  "VRM-Traker-v0.1.9-portable.zip",
-    "notes":  "Sustituye a la 0.1.8, que Windows Defender bloqueaba por error. El botón de actualizar ya cambia el programa entero; antes solo renovaba los idiomas. Trae todo lo de la 0.1.8: tecleo dedo a dedo, colores para el teclado, el ratón y el mando, y «Vista manos» con acercamiento."
+    "zip_file":  "VRM-Traker-v0.2.0-portable.zip",
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.0-update.zip",
+    "published_at":  "2026-12-23T17:34:29-05:00",
+    "apk_file":  "VRM-Tracker-Camara.apk",
+    "version":  "0.2.0",
+    "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
+    "notes":  "Usa tu teléfono Android como cámara: instala la app «VRM Tracker Cámara» desde pmnkvt.com/phone, escribe cuatro cifras y tu personaje sigue tu cara, tus brazos y tus manos. En la app puedes ocultar tu imagen y ver solo la malla. En iPhone, un código QR abre la cámara en el navegador."
 }

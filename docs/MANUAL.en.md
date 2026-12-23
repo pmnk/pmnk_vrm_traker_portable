@@ -11,7 +11,7 @@
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.1.9-portable.zip`** from the portable repository.
+1. Download **`VRM-Traker-v0.2.0-portable.zip`** from the portable repository.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
@@ -57,7 +57,16 @@
 
 - **AI Face Tracking (468 pts) & Privacy:** in **Camera & Voice → Camera**, your real webcam video is hidden by default (only the 3D face mesh is displayed). Click **Center my face** to calibrate `0°`. You can disable camera eye-blink tracking if you wear glasses or stream in low light. The preview shows the **real FPS** of your webcam. Below 25, add light: tracking will be smoother.
 - **Mouse Head Guide (when camera is off):** if camera tracking is off or no face is detected, the avatar smoothly turns its head toward your mouse cursor (configurable in **Camera** and **Expressions**).
-- **Phone over Wi-Fi (VTube Studio style):** in **Phone Wi-Fi**, enter the shown PC IP & port in **Waidayo**, **MeowFace**, or **iFacialMocap** on the same Wi-Fi. Virtual webcam apps (**DroidCam**, **Iriun**, **Camo**, **OBS Virtual Camera**) appear directly in **Camera**.
+- **Your phone as the camera:** it works like a webcam and moves the character's face, arms and hands. The picture goes straight to your PC over Wi-Fi, never through the internet.
+  1. On the PC, open **Camera & Voice → Phone Wi-Fi** and click **Connect phone**. You will see four digits and your PC's IP.
+  2. On a phone with Android 8 or later, install the **VRM Tracker Camera** app from [pmnkvt.com/phone](https://pmnkvt.com/phone) or with the QR code in the program. The app only connects the camera: without VRM Tracker open on the PC it does nothing.
+  3. With both on the same Wi-Fi, open the app and type the four digits. It only asks the first time.
+  4. Stand the phone in front of you at face height and keep the app open.
+  - **App buttons:** **Mesh only** hides your picture on the phone and leaves the lines of your face, arms and hands. **Switch** changes between the front and rear cameras. **Dim** turns the screen almost black while the camera keeps going.
+  - **iPhone, or without the app:** in the program, open **iPhone, or without installing the app: use the browser** and scan that QR code. The browser will warn that the connection isn't private. That's expected: your own PC creates the certificate.
+  - **Can't find the PC?** Tap **Type the PC's IP** in the app. If Windows asks whether VRM Tracker can use the network, click **Allow**. Also check that the phone isn't on a guest network.
+  - **If you already use a face capture app** (**Waidayo** or **iFacialMocap**): type the IP and port from the second card into it and click **Start Wi-Fi connection**. It sends only facial gestures.
+  - Apps that add a camera to Windows, such as **Iriun** or **Camo**, and the OBS Virtual Camera are chosen in the **Camera** tab.
 - **Microphone Lip-Sync (A/I/U/E/O):** in **Mic & Mouth**, tune volume, noise gate (yellow line), and max mouth opening for natural speech.
 
 ---

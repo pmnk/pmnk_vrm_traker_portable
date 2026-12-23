@@ -28,7 +28,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.1.9-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.2.0-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -104,10 +104,19 @@ Ideal si usas uno o varios PNGs sin cámara ni modelo 3D:
 ### Guía por ratón cuando no hay cámara
 - Si apagas la cámara o no se detecta tu rostro y activas la opción **Seguir el ratón con la cabeza (cuando la cámara está apagada)** (desactivada por defecto en instalaciones limpias), el avatar girará suavemente la cabeza hacia donde muevas el cursor en pantalla.
 
-### Conectar teléfono por Wi-Fi (estilo VTube Studio)
-- Ve a **Cámara y Voz → Teléfono Wi-Fi**.
-- Conecta PC y teléfono al mismo Wi-Fi, copia la **IP y puerto** en tu app móvil (**Waidayo**, **MeowFace** o **iFacialMocap**) y pulsa **Activar conexión Wi-Fi**.
-- También puedes usar apps de webcam virtual (**DroidCam**, **Iriun**, **Camo** u **OBS Virtual Camera**) directamente desde la pestaña **Cámara**.
+### Usar el teléfono como cámara
+Tu teléfono puede hacer de webcam: mueve la cara, los brazos y las manos del personaje. La imagen va directa a tu PC por el Wi-Fi, sin pasar por internet.
+
+1. En el PC, ve a **Cámara y Voz → Teléfono Wi-Fi** y pulsa **Conectar teléfono**. Verás cuatro cifras y la IP de tu PC.
+2. En un teléfono con Android 8 o posterior, instala la app **VRM Tracker Cámara** desde [pmnkvt.com/phone](https://pmnkvt.com/phone) o con el código QR del programa. La app solo conecta la cámara: sin VRM Tracker abierto en el PC no hace nada.
+3. Con los dos en el mismo Wi-Fi, abre la app y escribe las cuatro cifras. Solo las pide la primera vez.
+4. Apoya el teléfono frente a ti, a la altura de la cara, y deja la app abierta.
+
+- **Botones de la app:** **Solo malla** oculta tu imagen en el teléfono y deja las líneas de la cara, los brazos y las manos. **Cambiar** pasa de la cámara frontal a la trasera. **Oscurecer** deja la pantalla casi negra mientras la cámara sigue.
+- **iPhone o sin instalar la app:** en el programa, abre **iPhone o sin instalar la app: usar el navegador** y apunta a ese código QR. El navegador avisará de que la conexión no es privada. Es normal: el certificado lo crea tu propio PC.
+- **¿No encuentra el PC?** Toca **Escribir la IP del PC** en la app. Si Windows pregunta si VRM Tracker puede usar la red, pulsa **Permitir**. Comprueba también que el teléfono no esté en una red de invitados.
+- **Si ya usas una app de captura facial** (**Waidayo** o **iFacialMocap**): escribe en ella la IP y el puerto de la segunda tarjeta y pulsa **Activar conexión Wi-Fi**. Envía solo los gestos de la cara.
+- Las apps que añaden una cámara a Windows, como **Iriun** o **Camo**, y la cámara virtual de OBS se eligen en la pestaña **Cámara**.
 
 ### Micrófono y Lip-Sync (vocales A/I/U/E/O)
 - Ve a **Cámara y Voz → Micrófono y Boca**, elige tu micrófono y activa **Activar micrófono en vivo**.
