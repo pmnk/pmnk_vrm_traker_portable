@@ -1,10 +1,10 @@
 {
     "channel":  "stable",
-    "zip_file":  "VRM-Traker-v0.2.0-portable.zip",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.0-update.zip",
-    "published_at":  "2026-12-23T17:34:29-05:00",
+    "zip_file":  "VRM-Traker-v0.2.1-portable.zip",
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.1-update.zip",
+    "published_at":  "2026-12-23T18:18:53-05:00",
     "apk_file":  "VRM-Tracker-Camara.apk",
-    "version":  "0.2.0",
+    "version":  "0.2.1",
     "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
-    "notes":  "Usa tu teléfono Android como cámara: instala la app «VRM Tracker Cámara» desde pmnkvt.com/phone, escribe cuatro cifras y tu personaje sigue tu cara, tus brazos y tus manos. En la app puedes ocultar tu imagen y ver solo la malla. En iPhone, un código QR abre la cámara en el navegador."
+    "notes":  "Nuevo botón «Ocultar IP» en Cámara y Voz → Teléfono Wi-Fi: la IP de tu PC sale como x.x.x.x en todo el panel, por si lo enseñas en un directo, y se tapa el código QR que la lleva dentro. El teléfono se conecta igual. Incluye todo lo de la 0.2.0: tu teléfono como cámara, con la app de Android de pmnkvt.com/phone."
 }

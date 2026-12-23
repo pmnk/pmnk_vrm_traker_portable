@@ -11,7 +11,7 @@
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.2.0-portable.zip`** from the portable repository.
+1. Download **`VRM-Traker-v0.2.1-portable.zip`** from the portable repository.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
@@ -64,7 +64,8 @@
   4. Stand the phone in front of you at face height and keep the app open.
   - **App buttons:** **Mesh only** hides your picture on the phone and leaves the lines of your face, arms and hands. **Switch** changes between the front and rear cameras. **Dim** turns the screen almost black while the camera keeps going.
   - **iPhone, or without the app:** in the program, open **iPhone, or without installing the app: use the browser** and scan that QR code. The browser will warn that the connection isn't private. That's expected: your own PC creates the certificate.
-  - **Can't find the PC?** Tap **Type the PC's IP** in the app. If Windows asks whether VRM Tracker can use the network, click **Allow**. Also check that the phone isn't on a guest network.
+  - **Showing the panel on stream?** Click **Hide IP**, next to the IP: it appears as `x.x.x.x` across the program, and the QR code that contains it is covered. The phone connects as usual, and **Copy** still copies the real IP.
+  - **Can't find the PC?** Tap **Type the PC's IP** in the app. If the IP is hidden, click **Show IP** first. If Windows asks whether VRM Tracker can use the network, click **Allow**. Also check that the phone isn't on a guest network.
   - **If you already use a face capture app** (**Waidayo** or **iFacialMocap**): type the IP and port from the second card into it and click **Start Wi-Fi connection**. It sends only facial gestures.
   - Apps that add a camera to Windows, such as **Iriun** or **Camo**, and the OBS Virtual Camera are chosen in the **Camera** tab.
 - **Microphone Lip-Sync (A/I/U/E/O):** in **Mic & Mouth**, tune volume, noise gate (yellow line), and max mouth opening for natural speech.

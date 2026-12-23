@@ -28,7 +28,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.2.0-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.2.1-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -114,7 +114,8 @@ Tu teléfono puede hacer de webcam: mueve la cara, los brazos y las manos del pe
 
 - **Botones de la app:** **Solo malla** oculta tu imagen en el teléfono y deja las líneas de la cara, los brazos y las manos. **Cambiar** pasa de la cámara frontal a la trasera. **Oscurecer** deja la pantalla casi negra mientras la cámara sigue.
 - **iPhone o sin instalar la app:** en el programa, abre **iPhone o sin instalar la app: usar el navegador** y apunta a ese código QR. El navegador avisará de que la conexión no es privada. Es normal: el certificado lo crea tu propio PC.
-- **¿No encuentra el PC?** Toca **Escribir la IP del PC** en la app. Si Windows pregunta si VRM Tracker puede usar la red, pulsa **Permitir**. Comprueba también que el teléfono no esté en una red de invitados.
+- **¿Vas a enseñar el panel en un directo?** Pulsa **Ocultar IP**, junto a la IP: sale como `x.x.x.x` en todo el programa y se tapa el código QR que la lleva dentro. El teléfono se conecta igual, y **Copiar** sigue copiando la IP real.
+- **¿No encuentra el PC?** Toca **Escribir la IP del PC** en la app. Si la IP está oculta, pulsa antes **Mostrar IP**. Si Windows pregunta si VRM Tracker puede usar la red, pulsa **Permitir**. Comprueba también que el teléfono no esté en una red de invitados.
 - **Si ya usas una app de captura facial** (**Waidayo** o **iFacialMocap**): escribe en ella la IP y el puerto de la segunda tarjeta y pulsa **Activar conexión Wi-Fi**. Envía solo los gestos de la cara.
 - Las apps que añaden una cámara a Windows, como **Iriun** o **Camo**, y la cámara virtual de OBS se eligen en la pestaña **Cámara**.
 

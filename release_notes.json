@@ -1,54 +1,50 @@
 {
-  "version": "0.2.0",
-  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.2.0-portable.zip",
+  "version": "0.2.1",
+  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.2.1-portable.zip",
   "banner_url": "https://pmnkvt.com/assets/screenshots/live/3d-phone.jpg",
   "languages": {
     "es": {
       "label": "🇪🇸 Español",
-      "title": "VRM Tracker v0.2.0: tu teléfono como cámara",
+      "title": "VRM Tracker v0.2.1: oculta la IP de tu PC",
       "added": [
-        "Usa tu teléfono Android como cámara: instala la app «VRM Tracker Cámara» desde pmnkvt.com/phone, escribe cuatro cifras y tu personaje sigue tu cara, tus brazos y tus manos. La app solo sirve para conectar la cámara con VRM Tracker en el PC.",
-        "En la app puedes ocultar tu imagen y ver solo la malla. El video va directo a tu PC por el Wi-Fi, sin pasar por internet.",
-        "¿Usas iPhone o no quieres instalar nada? Un código QR abre la cámara en el navegador del teléfono."
+        "Nuevo botón «Ocultar IP» en Cámara y Voz → Teléfono Wi-Fi: la IP de tu PC sale como x.x.x.x en todo el panel, por si lo enseñas en un directo. También tapa el código QR que la lleva dentro.",
+        "Trae todo lo de la 0.2.0: tu teléfono como cámara, con la app de Android de pmnkvt.com/phone o desde el navegador."
       ],
       "fixed": [
-        "«Teléfono Wi-Fi» ahora enseña en grande las cifras y la IP de tu PC, con los pasos al lado."
+        "Con la IP oculta, el teléfono se conecta igual y «Copiar» sigue copiando la real. El programa recuerda tu elección."
       ]
     },
     "en": {
       "label": "🇺🇸 English",
-      "title": "VRM Tracker v0.2.0: your phone as the camera",
+      "title": "VRM Tracker v0.2.1: hide your PC’s IP",
       "added": [
-        "Use your Android phone as the camera: install the “VRM Tracker Camera” app from pmnkvt.com/phone, type four digits and your character follows your face, arms and hands. The app only connects the camera to VRM Tracker on your PC.",
-        "In the app you can hide your picture and show just the mesh. The video goes straight to your PC over Wi-Fi, never through the internet.",
-        "On iPhone, or don’t want to install anything? A QR code opens the camera in the phone’s browser."
+        "New “Hide IP” button in Camera & Voice → Phone Wi-Fi: your PC’s IP shows as x.x.x.x across the panel, in case it appears on your stream. It also covers the QR code that contains it.",
+        "Includes everything in 0.2.0: your phone as the camera, with the Android app from pmnkvt.com/phone or from the browser."
       ],
       "fixed": [
-        "“Phone Wi-Fi” now shows the digits and your PC’s IP in large type, with the steps beside them."
+        "With the IP hidden, the phone connects as usual and “Copy” still copies the real one. The program remembers your choice."
       ]
     },
     "ja": {
       "label": "🇯🇵 日本語",
-      "title": "VRM Tracker v0.2.0：スマホがカメラに",
+      "title": "VRM Tracker v0.2.1：PCのIPを隠せるように",
       "added": [
-        "Androidスマホをカメラとして使えるようになりました。pmnkvt.com/phone からアプリ「VRM Tracker カメラ」をインストールし、4桁の数字を入力すると、キャラクターが顔・腕・手の動きに追従します。アプリはPCのVRM Trackerにカメラをつなぐ専用です。",
-        "アプリでは自分の映像を隠し、メッシュだけを表示できます。映像はWi-FiでPCに直接届き、インターネットは通りません。",
-        "iPhoneの場合やアプリを入れたくない場合は、QRコードからスマホのブラウザでカメラを使えます。"
+        "「カメラと音声 → スマホWi-Fi」に「IPを隠す」ボタンを追加しました。パネル内のPCのIPがx.x.x.xと表示されるので、配信に映っても安心です。IPを含むQRコードも隠れます。",
+        "0.2.0の内容もすべて含みます。pmnkvt.com/phone のAndroidアプリやブラウザで、スマホをカメラとして使えます。"
       ],
       "fixed": [
-        "「スマホWi-Fi」に、数字とPCのIPを大きく表示し、手順を並べました。"
+        "IPを隠していてもスマホは通常どおり接続でき、「コピー」では実際のIPがコピーされます。設定は次回も保持されます。"
       ]
     },
     "zh": {
       "label": "🇨🇳 简体中文",
-      "title": "VRM Tracker v0.2.0：手机就是摄像头",
+      "title": "VRM Tracker v0.2.1：隐藏电脑 IP",
       "added": [
-        "现在可以把安卓手机当作摄像头：从 pmnkvt.com/phone 安装“VRM Tracker 摄像头”应用，输入四位数字，角色就会跟随你的脸、手臂和双手。该应用只用于把摄像头连接到电脑上的 VRM Tracker。",
-        "在应用中可以隐藏自己的画面，只显示网格。画面通过 Wi-Fi 直接传到电脑，不经过互联网。",
-        "使用 iPhone 或不想安装应用？扫描二维码即可在手机浏览器中使用摄像头。"
+        "“摄像头与语音 → 手机 Wi-Fi”新增“隐藏 IP”按钮：整个面板中的电脑 IP 会显示为 x.x.x.x，直播时不会泄露，包含 IP 的二维码也会被遮住。",
+        "包含 0.2.0 的全部内容：把手机当作摄像头，可使用 pmnkvt.com/phone 的安卓应用或浏览器。"
       ],
       "fixed": [
-        "“手机 Wi-Fi”页面现在用大字显示数字和电脑 IP，旁边附有步骤。"
+        "隐藏 IP 后，手机照常连接，“复制”仍会复制真实 IP。程序会记住你的选择。"
       ]
     }
   }
