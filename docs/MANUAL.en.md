@@ -11,7 +11,7 @@
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.2.3-portable.zip`** from the portable repository.
+1. Download **`VRM-Traker-v0.2.4-portable.zip`** from the portable repository.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
@@ -32,8 +32,8 @@
 
 ## 2. Home Dashboard & 3D Avatar Window Controls
 
-- **Control Panel (`Home`):** 1-click controls for your avatar, camera, microphone, OBS output, Twitch, and quick poses.
-- **Avatar Window (3D):** independent window ready for your desktop or OBS capture (not forced always-on-top by default; toggleable in **Appearance → Window & Background**).
+- **Control Panel (`Home`):** opens maximized, with 1-click controls for your avatar, camera, microphone, OBS output, Twitch, and quick poses.
+- **Avatar Window (3D):** independent window ready for your desktop or OBS capture (not forced always-on-top by default; toggleable in **Appearance → Window**). With two monitors it opens on the other one, so the panel does not cover it.
 
 | Action in Avatar Window | How to do it |
 |---|---|
@@ -109,8 +109,16 @@
   - **Name:** give a texture one (for example “Streaks”) so you can pick it in Twitch redeems. Textures that share a name change together, in other models too.
   - **Remove with the “Go bald” redeem:** shown for hair textures. Untick it if that texture is a hat, ears or an ornament.
   - **Reset whole model** brings back its original look.
+- **Background:** put something behind your character. The 3D model and the 2D image each have their own.
+  - **Pick one of the 8 included** or load yours with **Add file…**, or by dragging it onto this tab. Do not move that file afterwards: the app reads it from where it is.
+  - **Formats:** PNG, JPG, WebP, BMP and HDR images; animated GIF and WebP; and MP4, MOV, MKV, WebM, WMV and AVI videos, without sound. In 3D only, also 360° photos and videos and GLB or glTF scenes.
+  - **Where it shows:** in the avatar window, in OBS or in both. With a background in OBS, the output is no longer transparent.
+  - **Settings:** fill the screen, zoom, move, blur, darken or mirror it. Each background remembers its own.
+  - **All around, 360°:** the photo or video surrounds the character and turns with the camera. In 3D scenes the floor is placed under the feet automatically; from here you turn, move or resize them.
+  - **Window color:** what you see when there is no background. Green and blue help when capturing the window in OBS.
+  - **A video does not open?** MP4 (H.264) works on every PC. Some WebM files (VP8 and VP9) need a free add-on from Microsoft: the tab shows a button to get it.
 - **Poses & Hair/Cloth Physics (Optional):** 7 preset poses plus native **VRM 0.x & 1.0 SpringBone physics + body colliders** (prevents hair from clipping through chest, neck, and shoulders). Toggle on/off and adjust smoothness (`0.25 – 1.80`) anytime in **Appearance → Poses & Framing**.
-- **Window & Background:** always-on-top toggle, borderless, transparent background, click-through, and green/blue Chroma backgrounds.
+- **Window:** always-on-top toggle, borderless, transparent background, click-through, and quick sizes.
 
 ---
 
@@ -124,6 +132,7 @@ In **Expressions**, choose **Always** (toggle) or **Temporary** (auto-reset afte
 
 Stream **only the 3D avatar** with zero buttons or UI:
 1. Go to **Appearance → OBS Output** and choose **True transparent background (Alpha PNG)** or **MJPEG** (with optional `#00FF00` Chroma Key).
+   - With a background set in **Appearance → Background**, OBS receives the character with it. Turn off **In OBS** there to get the transparency back.
 2. Click **Start clean OBS output** and copy the URL (`http://127.0.0.1:18765/obs`).
 3. Add a **Browser Source** in **OBS Studio** and paste the URL.
 4. **Hide or minimize the avatar window freely:** VRM Tracker automatically switches to offscreen GPU rendering so your OBS feed **never pauses**.

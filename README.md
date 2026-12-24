@@ -28,7 +28,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.2.3-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.2.4-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -57,8 +57,8 @@
 ## 2. Inicio rápido y controles de la ventana 3D
 
 Al abrir **VRM Tracker** verás dos ventanas:
-- **Panel de Control:** desde **Inicio** puedes activar/apagar en 1 clic tu avatar, cámara, micrófono, salida OBS, Twitch y poses rápidas.
-- **Ventana del Avatar (3D):** ventana flotante independiente lista para usar en tu escritorio o capturar en OBS *(por defecto NO se superpone sobre otras ventanas; puedes activar «Siempre encima» si lo deseas en **Apariencia → Ventana y Fondo**)*.
+- **Panel de Control:** se abre a pantalla completa; desde **Inicio** puedes activar/apagar en 1 clic tu avatar, cámara, micrófono, salida OBS, Twitch y poses rápidas.
+- **Ventana del Avatar (3D):** ventana flotante independiente lista para usar en tu escritorio o capturar en OBS *(por defecto NO se superpone sobre otras ventanas; puedes activar «Siempre encima» si lo deseas en **Apariencia → Ventana**)*. Con dos monitores se abre en el otro, para que el panel no la tape.
 
 ### Controles con el ratón sobre la ventana del avatar
 | Acción | Control |
@@ -156,7 +156,7 @@ Tu teléfono puede hacer de webcam: mueve la cara, los brazos y las manos del pe
 
 ## 6. Apariencia, poses y física del cabello (SpringBone)
 
-En la pestaña **Apariencia** encontrarás 5 sub-secciones:
+En la pestaña **Apariencia** encontrarás 6 sub-secciones:
 - **Iluminación y Colores:** 4 estilos rápidos (*Anime Natural*, *Cálido*, *Neón Gamer*, *Suave Pastel*) más controles de luz principal, relleno, sombras toon, brillo de bordes, sombra en el suelo, exposición y saturación.
 - **Ojos y Texturas:** cambia los ojos, la cara, el pelo, la piel o la ropa de tu modelo. Se guarda por separado para cada modelo y tu archivo `.vrm` no se modifica.
   - **Resplandor** (`0 – 1.5`) enciende una luz propia con un halo, ideal para los ojos, que también puede subir y bajar sola. **Brillo**, **Saturación** y **Teñir** cambian el color.
@@ -164,11 +164,18 @@ En la pestaña **Apariencia** encontrarás 5 sub-secciones:
   - **Nombre:** ponle uno a una textura (por ejemplo «Mechas») para elegirla en los canjes de Twitch. Las que se llaman igual cambian juntas, también en otros modelos.
   - **Quitar con el canje «Dejar calvo»:** aparece en las texturas del pelo. Desmárcalo si esa textura es un gorro, unas orejas o un adorno.
   - **Restablecer todo el modelo** le devuelve su aspecto original.
+- **Fondo:** pon algo detrás de tu personaje. El modelo 3D y la imagen 2D llevan cada uno el suyo.
+  - **Elige uno de los 8 incluidos** o carga el tuyo con **Añadir archivo…**, o arrastrándolo a esta pestaña. No muevas después ese archivo: el programa lo lee desde donde está.
+  - **Formatos:** imágenes PNG, JPG, WebP, BMP y HDR; GIF y WebP animados; y vídeos MP4, MOV, MKV, WebM, WMV y AVI, sin sonido. Solo en 3D, también fotos y vídeos de 360° y escenas GLB o glTF.
+  - **Dónde se ve:** en la ventana del avatar, en OBS o en los dos. Con un fondo en OBS, la salida deja de ser transparente.
+  - **Ajustes:** llena la pantalla, acércalo, muévelo, desenfócalo, oscurécelo o ponlo como en un espejo. Cada fondo recuerda los suyos.
+  - **Alrededor, 360°:** la foto o el vídeo rodea al personaje y gira con la cámara. En las escenas 3D, el suelo se pone solo bajo los pies; desde aquí las giras, las mueves o cambias su tamaño.
+  - **Color de la ventana:** lo que se ve cuando no hay fondo. El verde y el azul sirven para capturar la ventana en OBS.
 - **Poses y Posición:** 7 poses predefinidas, controles finos de cámara 3D y el motor opcional de **Física del cabello y ropa (SpringBone + Colisiones)**:
   - Compatible con **VRM 0.x** (`secondaryAnimation`) y **VRM 1.0** (`VRMC_springBone`).
   - Utiliza los colisionadores del cuerpo del VRM junto con colisionadores anatómicos suaves de torso, cuello y hombros para evitar que el pelo atraviese el cuerpo.
   - Puedes activarlo/desactivarlo cuando quieras y regular su suavidad (`0.25 – 1.80`).
-- **Ventana y Fondo:** modo siempre visible, sin bordes, fondo transparente, bloqueo de clics (*click-through*), fondos Chroma verde/azul y tamaños rápidos.
+- **Ventana:** modo siempre visible, sin bordes, fondo transparente, bloqueo de clics (*click-through*) y tamaños rápidos.
 - **Salida OBS:** transmisión limpia sin botones ni bordes (detallada en la sección 8).
 
 ---
@@ -192,6 +199,7 @@ Si quieres capturar **únicamente el avatar 3D** sin que aparezcan botones, barr
 2. Elige el modo de fondo:
    - **Fondo transparente real (PNG alfa):** ideal para superponer sobre tu juego en OBS sin usar filtro Chroma Key.
    - **MJPEG ultrarrápido:** con opción de fondo verde Chroma Key (`#00FF00`) para máxima fluidez.
+   - Si tienes un fondo puesto en **Apariencia → Fondo**, OBS recibe al personaje con él. Apaga allí **En OBS** para volver a la transparencia.
 3. Pulsa **Activar salida limpia OBS** y haz clic en **Copiar URL** (`http://127.0.0.1:18765/obs`).
 4. En **OBS Studio**, añade una **Fuente de Navegador**, pega la URL y ajusta el ancho/alto a tu gusto.
 5. **Puedes ocultar o minimizar la ventana del avatar sin pausar OBS:** VRM Tracker cambia automáticamente a renderizado GPU fuera de pantalla (FBO) para que la señal de OBS siga fluida sin interrupciones.
@@ -239,6 +247,8 @@ Conecta tu canal para que tus espectadores activen bailes, expresiones y poses, 
 - **El modelo `.vrm` se ve muy grande o cortado:** usa la rueda del ratón sobre la ventana del avatar para alejarlo (hasta 14 m) o pulsa **Enfoque → Cuerpo** en la barra inferior.
 - **El parpadeo tiembla o se queda cerrado (gafas / poca luz):** desactiva *Seguimiento de ojos por cámara* en **Cámara y Voz → Cámara** para usar parpadeo automático.
 - **El pelo atraviesa el pecho:** asegúrate de tener activada la casilla *Activar física de cabello y ropa* en **Apariencia → Poses y Posición**.
+- **Mi vídeo de fondo no se abre:** los MP4 (H.264) funcionan en todos los equipos. Algunos WebM (VP8 y VP9) necesitan un complemento gratuito de Microsoft: la pestaña **Fondo** enseña un botón para conseguirlo.
+- **OBS ya no sale transparente:** tienes un fondo puesto. Apaga **En OBS** en **Apariencia → Fondo**.
 - **No aparecen mis canjes en Twitch:** verifica que hayas iniciado sesión con el botón morado **Iniciar sesión con Twitch** y pulsa **Actualizar canjes**.
 
 ---

@@ -1,66 +1,58 @@
 {
-  "version": "0.2.3",
-  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.2.3-portable.zip",
-  "banner_url": "https://pmnkvt.com/assets/screenshots/live/3d-redeems.jpg",
+  "version": "0.2.4",
+  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.2.4-portable.zip",
+  "banner_url": "https://pmnkvt.com/assets/screenshots/live/3d-backdrops.jpg",
   "languages": {
     "es": {
       "label": "🇪🇸 Español",
-      "title": "VRM Tracker v0.2.3: canjes que transforman a tu personaje",
+      "title": "VRM Tracker v0.2.4: ponle fondo a tu personaje",
       "added": [
-        "Canjes nuevos de Twitch: cambia el color del pelo, la ropa o una sola textura, deja calvo a tu personaje, haz que saque la lengua o pon otro modelo. Con límite de tiempo, todo vuelve solo a como estaba.",
-        "Crear un canje es más fácil: eliges con casillas, colores y retratos, y lo ves en tu avatar mientras editas.",
-        "Las manos vistas desde arriba pueden salir aparte en OBS, con su propia dirección, para colocarlas donde quieras.",
-        "Ponle nombre a cada textura en Apariencia → Ojos y Texturas y úsala en los canjes."
+        "Fondos para tu personaje, en Apariencia → Fondo: elige uno de los 8 incluidos o carga el tuyo. El modelo 3D y la imagen 2D llevan cada uno el suyo.",
+        "Admite imágenes, GIF, vídeos sin sonido y, en 3D, fotos y vídeos de 360° y escenas GLB o glTF.",
+        "Tú decides si se ve en la ventana, en OBS o en los dos, y puedes moverlo, acercarlo, desenfocarlo u oscurecerlo.",
+        "El programa se abre siempre a pantalla completa."
       ],
       "fixed": [
-        "Un canje de pose con límite de tiempo ya devuelve tu pose al terminar.",
-        "A veces se perdía alguna imagen de camino a OBS.",
-        "El inicio de sesión con Twitch podía fallar si el navegador tardaba."
+        "Si abrías el programa otra vez con él ya en marcha, su ventana dejaba de estar a pantalla completa."
       ]
     },
     "en": {
       "label": "🇺🇸 English",
-      "title": "VRM Tracker v0.2.3: redeems that transform your character",
+      "title": "VRM Tracker v0.2.4: put a background behind your character",
       "added": [
-        "New Twitch redeems: change the color of the hair, the clothes or a single texture, go bald, stick out the tongue or switch to another model. With a time limit, everything goes back by itself.",
-        "Making a redeem is easier: you pick from tiles, colors and portraits, and see it on your avatar while you edit.",
-        "The hands seen from above can go to OBS separately, with their own address, so you can place them anywhere.",
-        "Name each texture in Appearance → Eyes & Textures and use it in your redeems."
+        "Backgrounds for your character, in Appearance → Background: pick one of the 8 included or load your own. The 3D model and the 2D image each have their own.",
+        "It takes images, GIFs, videos without sound and, in 3D, 360° photos and videos and GLB or glTF scenes.",
+        "You decide whether it shows in the window, in OBS or in both, and you can move, zoom, blur or darken it.",
+        "The program now always opens maximized."
       ],
       "fixed": [
-        "A pose redeem with a time limit now gives you your pose back when it ends.",
-        "Now and then an image got lost on its way to OBS.",
-        "Signing in with Twitch could fail if the browser was slow."
+        "Opening the program again while it was already running made its window stop being maximized."
       ]
     },
     "ja": {
       "label": "🇯🇵 日本語",
-      "title": "VRM Tracker v0.2.3：キャラクターが変身するポイント交換",
+      "title": "VRM Tracker v0.2.4：キャラクターに背景を",
       "added": [
-        "Twitchの交換に新しい動作を追加しました。髪・服・テクスチャ1枚の色を変える、髪をなくす、舌を出す、別のモデルに替える。時間を決めておけば、終わると自動で元に戻ります。",
-        "交換の作成が簡単になりました。タイル・色・モデルの画像から選び、編集中もアバターで確認できます。",
-        "上から見た手元を、専用アドレスでOBSに別に出せます。好きな場所に置けます。",
-        "「見た目と背景 → 目とテクスチャ」でテクスチャに名前を付け、交換で使えます。"
+        "「見た目と背景 → 背景」で、キャラクターの後ろに背景を付けられます。用意された8種類から選ぶか、自分のファイルを読み込めます。3Dモデルと2D画像で別々に設定できます。",
+        "画像、GIF、音声なしの動画に対応。3Dでは360°の写真・動画と、GLB・glTFのシーンも使えます。",
+        "ウィンドウ、OBS、または両方に表示でき、移動・拡大・ぼかし・暗さも調整できます。",
+        "起動すると、いつも最大化された状態で開きます。"
       ],
       "fixed": [
-        "時間制限付きのポーズの交換が終わると、元のポーズに戻るようになりました。",
-        "OBSに送る映像が、ときどき1枚欠けることがある問題を修正しました。",
-        "ブラウザの反応が遅いと、Twitchのログインに失敗することがある問題を修正しました。"
+        "起動中にもう一度開くと、ウィンドウの最大化が解除される問題を修正しました。"
       ]
     },
     "zh": {
       "label": "🇨🇳 简体中文",
-      "title": "VRM Tracker v0.2.3：让角色变身的积分兑换",
+      "title": "VRM Tracker v0.2.4：给角色加上背景",
       "added": [
-        "新增 Twitch 兑换动作：更改头发、服装或单张贴图的颜色，变光头，吐舌头，或换成另一个模型。设置时间限制后，结束时会自动恢复原样。",
-        "创建兑换更简单：用图块、颜色和头像来选择，编辑时就能在虚拟形象上看到效果。",
-        "从上方看到的双手可以用单独的地址输出到 OBS，放在任意位置。",
-        "在“外观与场景 → 眼睛与贴图”中给每张贴图命名，然后在兑换中使用。"
+        "在“外观与场景 → 背景”中为角色添加背景：可选 8 种内置背景，也可加载自己的文件。3D 模型和 2D 图片各用各的背景。",
+        "支持图片、GIF、无声视频；3D 模式下还支持 360° 照片和视频，以及 GLB 或 glTF 场景。",
+        "可选择显示在窗口、OBS 或两者中，并可移动、缩放、模糊或调暗。",
+        "程序现在始终以最大化窗口打开。"
       ],
       "fixed": [
-        "带时间限制的姿势兑换结束后，现在会恢复你原来的姿势。",
-        "修复输出到 OBS 的画面偶尔会丢失一帧的问题。",
-        "修复浏览器响应较慢时 Twitch 登录可能失败的问题。"
+        "修复程序运行时再次打开会取消窗口最大化的问题。"
       ]
     }
   }

@@ -1,10 +1,10 @@
 {
     "channel":  "stable",
-    "zip_file":  "VRM-Traker-v0.2.3-portable.zip",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.3-update.zip",
-    "published_at":  "2026-12-24T02:58:27-05:00",
+    "zip_file":  "VRM-Traker-v0.2.4-portable.zip",
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.4-update.zip",
+    "published_at":  "2026-12-24T18:12:18-05:00",
     "apk_file":  "VRM-Tracker-Camara.apk",
-    "version":  "0.2.3",
+    "version":  "0.2.4",
     "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
-    "notes":  "Canjes nuevos de Twitch: cambia el color del pelo, la ropa o una sola textura, deja calvo a tu personaje, haz que saque la lengua o pon otro modelo; al acabar el tiempo, todo vuelve solo. Crearlos es más fácil, con casillas, colores y vista previa en tu avatar. Las manos vistas desde arriba pueden salir aparte en OBS, y puedes poner nombre a cada textura en Apariencia → Ojos y Texturas."
+    "notes":  "Ponle fondo a tu personaje, en 3D y en 2D: elige uno de los 8 incluidos o carga tu foto, GIF, vídeo, imagen de 360° o escena 3D, en Apariencia → Fondo. Se ve en la ventana, en OBS o en los dos, y puedes moverlo, acercarlo, desenfocarlo u oscurecerlo. El programa se abre siempre a pantalla completa."
 }
