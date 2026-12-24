@@ -28,7 +28,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.2.2-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.2.3-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -135,8 +135,9 @@ Tu teléfono puede hacer de webcam: mueve la cara, los brazos y las manos del pe
 ### Modos de manos (**Manos y Bailes → Tracking de Manos**)
 - **Teclado + Ratón:** muestra un teclado y un ratón 3D frente al avatar en las poses **De pie relajado**, **Sentado (escritorio)** y **Sentado descansando**. Al escribir, cada tecla la pulsa el dedo que le toca y se ilumina; con el ratón, los dedos índice y medio pulsan los botones. El teclado tiene 61 teclas y sigue la posición de las tuyas, así que vale para cualquier idioma, con la Ñ incluida. Las teclas F1 – F12, el teclado numérico y las flechas también mueven las manos. Puedes ajustar la altura, la distancia, la inclinación y, por separado, el tamaño del teclado y del ratón. En **Cámara y Voz → Teléfono Wi-Fi** eliges si te siguen el teclado, el ratón o un **mando compatible con Xbox**.
 - **Mando:** al conectar un mando compatible con Xbox, el avatar deja el teclado y el ratón y sujeta un mando 3D: mueve los sticks y pulsa los botones y gatillos contigo. Al desconectarlo, vuelven el teclado y el ratón. Ajusta su tamaño (0.8x – 1.4x), altura, distancia e inclinación en **Manos y Bailes**. Se ve en las mismas poses que el teclado, y no durante los bailes. Un mando de PlayStation o Switch necesita un programa que lo haga pasar por Xbox.
-- **Vista manos:** un recuadro en una esquina enseña las manos desde arriba, con el teclado o el mando, mientras tu personaje sigue de frente. También sale en OBS. Enciéndela en la barra del avatar o en **Apariencia → Poses y Posición**, donde eliges la esquina y el tamaño (25 – 70 %). Viene apagada, y se oculta en los bailes y en las poses sin teclado ni mando.
+- **Vista manos:** un recuadro en una esquina enseña las manos desde arriba, con el teclado o el mando, mientras tu personaje sigue de frente. También sale en OBS. Enciéndela en la barra del avatar o en **Apariencia → Poses y Posición → Manos vistas desde arriba → Encima del personaje**, donde eliges la esquina y el tamaño (25 – 70 %). Viene apagada, y se oculta en los bailes y en las poses sin teclado ni mando.
   - **Acércala o aléjala** (50 – 300 %) con la rueda del ratón sobre el recuadro. Con la imagen acercada, arrastra para elegir qué parte se ve. El teclado y el mando guardan cada uno su medida, y también tienes los deslizadores en **Apariencia → Poses y Posición** y en el botón **Cámara** de la barra del avatar.
+  - **Aparte, en OBS:** las manos salen por su propia dirección y las colocas donde quieras de tu escena. Pasos en el apartado 8.
 - **Colores:** al final de **Manos y Bailes → Tracking de Manos** eliges los del teclado y el ratón (carcasa, teclas y luces) y los del mando (carcasa, empuñaduras, sticks y luces). Los botones A, B, X e Y conservan los suyos. **Restablecer colores** vuelve a los originales.
 - **Cámara (Manos):** el avatar copia tus brazos enteros frente a la webcam: hombros, codos, muñecas, giro de la palma y los 21 puntos de cada mano. Funciona en todas las poses; durante un baile manda el baile. Si tus manos salen de la imagen, el avatar vuelve poco a poco a su pose.
   - **Colócate** de forma que se vean los hombros y, si puedes, los codos. No hace falta que se vea todo el cuerpo.
@@ -160,6 +161,8 @@ En la pestaña **Apariencia** encontrarás 5 sub-secciones:
 - **Ojos y Texturas:** cambia los ojos, la cara, el pelo, la piel o la ropa de tu modelo. Se guarda por separado para cada modelo y tu archivo `.vrm` no se modifica.
   - **Resplandor** (`0 – 1.5`) enciende una luz propia con un halo, ideal para los ojos, que también puede subir y bajar sola. **Brillo**, **Saturación** y **Teñir** cambian el color.
   - **Texturas:** pulsa **Guardar textura…** para sacar el dibujo en PNG, píntalo en tu programa y cárgalo con **Cambiar imagen…** (PNG, JPG o WebP). No muevas después ese archivo: el programa lo lee desde donde lo guardaste.
+  - **Nombre:** ponle uno a una textura (por ejemplo «Mechas») para elegirla en los canjes de Twitch. Las que se llaman igual cambian juntas, también en otros modelos.
+  - **Quitar con el canje «Dejar calvo»:** aparece en las texturas del pelo. Desmárcalo si esa textura es un gorro, unas orejas o un adorno.
   - **Restablecer todo el modelo** le devuelve su aspecto original.
 - **Poses y Posición:** 7 poses predefinidas, controles finos de cámara 3D y el motor opcional de **Física del cabello y ropa (SpringBone + Colisiones)**:
   - Compatible con **VRM 0.x** (`secondaryAnimation`) y **VRM 1.0** (`VRMC_springBone`).
@@ -192,22 +195,30 @@ Si quieres capturar **únicamente el avatar 3D** sin que aparezcan botones, barr
 3. Pulsa **Activar salida limpia OBS** y haz clic en **Copiar URL** (`http://127.0.0.1:18765/obs`).
 4. En **OBS Studio**, añade una **Fuente de Navegador**, pega la URL y ajusta el ancho/alto a tu gusto.
 5. **Puedes ocultar o minimizar la ventana del avatar sin pausar OBS:** VRM Tracker cambia automáticamente a renderizado GPU fuera de pantalla (FBO) para que la señal de OBS siga fluida sin interrupciones.
-6. *(Opcional)* Para usarlo en **Discord, Zoom o Meet**, pulsa **Iniciar cámara virtual** dentro de OBS.
+6. *(Opcional)* **Las manos en otra fuente:** en **Manos vistas desde arriba** elige **Aparte, en OBS**, copia su dirección (`http://127.0.0.1:18765/hands`) y añade otra **Fuente de Navegador** de 800 × 600. El personaje sigue saliendo por la suya, ya sin el recuadro. Quita **Con fondo y marco** si quieres solo las manos y el teclado o el mando, sin nada detrás. Para acercarlas, abre **Cámara** en la barra del avatar: aparece un recuadro que solo ves tú. Durante los bailes y en modo 2D no se ven.
+7. *(Opcional)* Para usarlo en **Discord, Zoom o Meet**, pulsa **Iniciar cámara virtual** dentro de OBS.
 
 ---
 
 ## 9. Integración con Twitch (Canjes de Puntos + Chat)
 
-Conecta tu canal para que tus espectadores activen bailes, `.vrma`, expresiones, poses o cambios de avatar en vivo:
+Conecta tu canal para que tus espectadores activen bailes, expresiones y poses, o transformen a tu personaje en vivo:
 
 1. Ve a la pestaña **Twitch**.
 2. Pulsa **Iniciar sesión con Twitch**: se abrirá tu navegador para autorizar **VRM Tracker** en 1 clic (no necesitas crear apps ni configurar Client ID manualmente).
 3. Al autorizar, VRM Tracker se conecta automáticamente a **EventSub** (canjes de Puntos del Canal) y al **Chat**, y carga la lista de tus recompensas activas.
 4. Pulsa **`+ Nueva regla de Twitch`** para abrir el **Asistente paso a paso**:
-   - **Paso 1 (Disparador):** elige un **Canje de Puntos del Canal** desde el desplegable de tus canjes activos (pulsa *Actualizar canjes* si creaste uno nuevo) o un **Comando de Chat** (ej. `!kpop`).
-   - **Paso 2 (Acción):** elige *Bailar* (integrados o tus `.vrma` con `★`), *Expresión facial*, *Cambiar pose*, *Cambiar modelo .vrm* o *Detener baile*. Para bailes puedes elegir la posición de cámara (*Usar la posición del baile*, *Cuerpo completo*, *Personalizada*, etc.) con regreso automático al terminar.
-   - **Paso 3 (Tiempo y Cooldown):** define si la acción tiene duración límite (en segundos) y enfriamiento (*cooldown*) anti-spam.
-5. Usa **Probar** en cualquier regla para verificarla antes del stream y revisa el **Registro en vivo de Twitch** abajo.
+   - **1. ¿Cómo se activa?** Con un **Canje de Puntos del Canal** (elígelo de la lista y pulsa *Actualizar canjes* si creaste uno nuevo) o con un **Comando de Chat** (ej. `!kpop`).
+   - **2. ¿Qué hará el avatar?** Toca una casilla:
+     - **Bailar** o **Animación .vrma:** elige también dónde se pone la cámara mientras dura.
+     - **Expresión facial**, **Cambiar pose**, **Cambiar a PNGTuber / estado** y **Detener baile**.
+     - **Cambiar color o textura:** toca una parte entera (pelo, ropa, ojos…) o una sola textura, que se ilumina en el avatar al señalarla. Después elige el color, cuánto tiñe y el resplandor.
+     - **Dejar calvo:** quita todo el pelo. Si con él se va un gorro o unas orejas, tócalos para que se queden.
+     - **Sacar la lengua:** funciona con los modelos de VRoid Studio y con los que traen su propio gesto de lengua.
+     - **Cambiar modelo .vrm:** elige otro de tus modelos por su retrato.
+   - **3. Tiempo y enfriamiento:** cuánto dura y cuánto hay que esperar para repetirlo. Al acabar vuelven tu color, tu pelo, tu pose o tu modelo. Con **Sin límite**, el cambio se queda hasta que lo quites.
+   - **Ver en el avatar mientras edito** enseña cada cambio al momento, también en OBS. Apágalo si estás en directo.
+5. Usa **Probar** en cualquier regla para verificarla antes del stream. Mientras un cambio está puesto, su tarjeta enseña el tiempo que queda y el botón **Quitar**. Revisa el **Registro en vivo de Twitch** abajo.
 
 > Nota: Los **Canjes de Puntos del Canal** requieren una cuenta de Twitch Afiliado o Partner. Los **Comandos de Chat (`!comando`)** funcionan en cualquier canal incluso sin iniciar sesión OAuth.
 >

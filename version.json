@@ -1,10 +1,10 @@
 {
     "channel":  "stable",
-    "zip_file":  "VRM-Traker-v0.2.2-portable.zip",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.2-update.zip",
-    "published_at":  "2026-12-24T01:07:06-05:00",
+    "zip_file":  "VRM-Traker-v0.2.3-portable.zip",
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.3-update.zip",
+    "published_at":  "2026-12-24T02:58:27-05:00",
     "apk_file":  "VRM-Tracker-Camara.apk",
-    "version":  "0.2.2",
+    "version":  "0.2.3",
     "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
-    "notes":  "Tu personaje copia tus expresiones con la webcam o el teléfono como cámara: sonrisa, enfado, tristeza, sorpresa y la forma de la boca. Se ajusta o se apaga en Cámara y Voz → Cámara. iFacialMocap ya mueve al personaje, y si algo falla el panel explica por qué. La app de Android 1.2 está en 4 idiomas: descárgala de nuevo en pmnkvt.com/phone."
+    "notes":  "Canjes nuevos de Twitch: cambia el color del pelo, la ropa o una sola textura, deja calvo a tu personaje, haz que saque la lengua o pon otro modelo; al acabar el tiempo, todo vuelve solo. Crearlos es más fácil, con casillas, colores y vista previa en tu avatar. Las manos vistas desde arriba pueden salir aparte en OBS, y puedes poner nombre a cada textura en Apariencia → Ojos y Texturas."
 }

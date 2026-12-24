@@ -11,7 +11,7 @@
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.2.2-portable.zip`** from the portable repository.
+1. Download **`VRM-Traker-v0.2.3-portable.zip`** from the portable repository.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
@@ -82,8 +82,9 @@
 - **Hand modes (`Hands & Dances → Hand Tracking`):**
   - **Keyboard + Mouse:** shows a 3D keyboard and mouse in front of the avatar in the **Relaxed Stand**, **Seated (Desk)** and **Seated Relaxed** poses. As you type, each key is pressed by the finger it belongs to and lights up; with the mouse, the index and middle fingers press the buttons. The keyboard has 61 keys and follows the position of yours, so it works with any language layout. F1 – F12, the number pad and the arrow keys move the hands too. Adjust height, distance, tilt, and separate keyboard/mouse sizes. In **Camera & Voice → Phone Wi-Fi** choose whether the keyboard, mouse or an **Xbox-compatible controller** moves the hands.
   - **Controller:** when you connect an Xbox-compatible controller, the avatar puts the keyboard and mouse away and holds a 3D controller, moving the sticks and pressing the buttons and triggers with you. Unplug it and the keyboard and mouse come back. Adjust its size (0.8x – 1.4x), height, distance and tilt in **Hands & Dances**. It shows in the same poses as the keyboard, and not while dancing. PlayStation and Switch controllers need a program that makes them look like an Xbox one.
-  - **Hand view:** a small frame in one corner shows the hands from above, with the keyboard or controller, while your character keeps facing front. It shows in OBS too. Turn it on in the avatar bar or in **Appearance → Poses & Framing**, where you choose the corner and the size (25 – 70%). It is off by default, and it hides during dances and in poses without a keyboard or controller.
+  - **Hand view:** a small frame in one corner shows the hands from above, with the keyboard or controller, while your character keeps facing front. It shows in OBS too. Turn it on in the avatar bar or in **Appearance → Poses & Framing → Hands seen from above → Over the character**, where you choose the corner and the size (25 – 70%). It is off by default, and it hides during dances and in poses without a keyboard or controller.
     - **Zoom in or out** (50 – 300%) with the mouse wheel over the frame. When zoomed in, drag to choose which part you see. The keyboard and the controller each keep their own zoom, and there are sliders in **Appearance → Poses & Framing** and under the **Camera** button of the avatar bar.
+    - **Separate, in OBS:** the hands get their own address, so you can place them anywhere in your scene. Steps in section 8.
   - **Colours:** at the end of **Hands & Dances → Hand Tracking** you choose those of the keyboard and mouse (body, keys and lights) and those of the controller (body, grips, sticks and lights). The A, B, X and Y buttons keep their own. **Reset colors** brings back the originals.
   - **Webcam Hands:** your avatar copies your whole arms in front of the webcam: shoulders, elbows, wrists, palm rotation and 21 points per hand. It works in every pose; while dancing, the dance takes over. If your hands leave the picture, the avatar eases back to its pose.
     - **Sit** so that your shoulders and, if possible, your elbows are in view. Your whole body does not need to be visible.
@@ -105,6 +106,8 @@
 - **Eyes & Textures:** change the eyes, face, hair, skin or clothes of your model. Changes are saved separately for each model and your `.vrm` file is never modified.
   - **Glow** (`0 – 1.5`) turns on a light of its own with a halo, ideal for the eyes, and it can rise and fall by itself. **Brightness**, **Saturation** and **Tint** change the color.
   - **Textures:** click **Save texture…** to export the artwork as PNG, paint it in your own program and load it with **Change image…** (PNG, JPG or WebP). Do not move that file afterwards: the app reads it from where you saved it.
+  - **Name:** give a texture one (for example “Streaks”) so you can pick it in Twitch redeems. Textures that share a name change together, in other models too.
+  - **Remove with the “Go bald” redeem:** shown for hair textures. Untick it if that texture is a hat, ears or an ornament.
   - **Reset whole model** brings back its original look.
 - **Poses & Hair/Cloth Physics (Optional):** 7 preset poses plus native **VRM 0.x & 1.0 SpringBone physics + body colliders** (prevents hair from clipping through chest, neck, and shoulders). Toggle on/off and adjust smoothness (`0.25 – 1.80`) anytime in **Appearance → Poses & Framing**.
 - **Window & Background:** always-on-top toggle, borderless, transparent background, click-through, and green/blue Chroma backgrounds.
@@ -124,7 +127,8 @@ Stream **only the 3D avatar** with zero buttons or UI:
 2. Click **Start clean OBS output** and copy the URL (`http://127.0.0.1:18765/obs`).
 3. Add a **Browser Source** in **OBS Studio** and paste the URL.
 4. **Hide or minimize the avatar window freely:** VRM Tracker automatically switches to offscreen GPU rendering so your OBS feed **never pauses**.
-5. *(Optional)* Use OBS's **Start Virtual Camera** to bring your avatar into Discord, Zoom, or Meet.
+5. *(Optional)* **Hands in another source:** under **Hands seen from above** choose **Separate, in OBS**, copy its address (`http://127.0.0.1:18765/hands`) and add another **Browser Source** of 800 × 600. The character keeps coming through its own address, now without the box. Turn off **With background and frame** if you want just the hands and the keyboard or controller, with nothing behind them. To zoom in, open **Camera** in the avatar bar: a box appears that only you can see. They do not show during dances or in 2D mode.
+6. *(Optional)* Use OBS's **Start Virtual Camera** to bring your avatar into Discord, Zoom, or Meet.
 
 ---
 
@@ -133,10 +137,17 @@ Stream **only the 3D avatar** with zero buttons or UI:
 1. Open **Twitch** and click **Sign in with Twitch** (1-click OAuth — no manual Client ID setup needed).
 2. EventSub (Channel Point redemptions) and Chat connect automatically and load your active rewards.
 3. Click **`+ Add Twitch rule`** to launch the step-by-step wizard:
-   - **Step 1:** pick an active **Channel Point Reward** from the dropdown or enter a **Chat Command** (e.g. `!kpop`).
-   - **Step 2:** pick a dance (built-in or saved `.vrma`), expression, pose, `.vrm` model swap, or stop dance, plus optional camera position during dances.
-   - **Step 3:** configure optional duration limit and anti-spam cooldown.
-4. Test any rule with **Test** and monitor activity in the live Twitch log.
+   - **1. How is it triggered?** By a **Channel Point Reward** (pick it from the list) or a **Chat Command** (e.g. `!kpop`).
+   - **2. What should the avatar do?** Tap a tile:
+     - **Dance** or **.vrma animation:** you also choose where the camera goes meanwhile.
+     - **Facial expression**, **Change pose**, **Switch to PNGTuber / state** and **Stop dance**.
+     - **Change color or texture:** tap a whole part (hair, clothes, eyes…) or a single texture, which lights up on the avatar when you point at it. Then choose the color, how much it tints and the glow.
+     - **Go bald:** removes all the hair. If a hat or a pair of ears goes with it, tap them to keep them.
+     - **Stick out the tongue:** works with VRoid Studio models and with models that include their own tongue gesture.
+     - **Switch .vrm model:** pick another of your models by its portrait.
+   - **3. Duration & cooldown:** how long it lasts and how long before it can run again. When it ends, your color, hair, pose or model comes back. With **No limit**, the change stays until you remove it.
+   - **Show it on the avatar while I edit** shows each change right away, in OBS too. Turn it off if you are live.
+4. Test any rule with **Test**. While a change is on, its card shows the time left and a **Remove** button. Monitor activity in the live Twitch log.
 
 > Note: Channel Point redemptions require a Twitch Affiliate or Partner account. Chat commands (`!command`) work on any channel.
 >
