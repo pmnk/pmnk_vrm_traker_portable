@@ -1,10 +1,10 @@
 {
     "channel":  "stable",
-    "zip_file":  "VRM-Traker-v0.2.1-portable.zip",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.1-update.zip",
-    "published_at":  "2026-12-23T18:18:53-05:00",
+    "zip_file":  "VRM-Traker-v0.2.2-portable.zip",
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.2-update.zip",
+    "published_at":  "2026-12-24T01:07:06-05:00",
     "apk_file":  "VRM-Tracker-Camara.apk",
-    "version":  "0.2.1",
+    "version":  "0.2.2",
     "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
-    "notes":  "Nuevo botón «Ocultar IP» en Cámara y Voz → Teléfono Wi-Fi: la IP de tu PC sale como x.x.x.x en todo el panel, por si lo enseñas en un directo, y se tapa el código QR que la lleva dentro. El teléfono se conecta igual. Incluye todo lo de la 0.2.0: tu teléfono como cámara, con la app de Android de pmnkvt.com/phone."
+    "notes":  "Tu personaje copia tus expresiones con la webcam o el teléfono como cámara: sonrisa, enfado, tristeza, sorpresa y la forma de la boca. Se ajusta o se apaga en Cámara y Voz → Cámara. iFacialMocap ya mueve al personaje, y si algo falla el panel explica por qué. La app de Android 1.2 está en 4 idiomas: descárgala de nuevo en pmnkvt.com/phone."
 }

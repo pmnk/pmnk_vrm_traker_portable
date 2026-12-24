@@ -1,4 +1,4 @@
-﻿VRM Tracker v0.2.1 (Edicion Portable)
+﻿VRM Tracker v0.2.2 (Edicion Portable)
 ========================================
 
 Esta carpeta es 100% portable y no requiere instalar Visual C++ ni Python en Windows 10/11.
@@ -7,7 +7,7 @@ Estructura de carpetas:
 - vrm_traker.exe      -> Ejecutable principal
 - portable.flag       -> Indica a la app que guarde sus datos aqui mismo en data/
 - locales/            -> Plantillas oficiales de idioma (es.json, en.json, ja.json, zh.json)
-- tracking_models/    -> Modelos neuronales MediaPipe ONNX (rostro 468pt, cuerpo 33pt y manos 21pt) y motor ONNX Runtime
+- tracking_models/    -> Modelos neuronales MediaPipe ONNX (rostro 478pt y expresiones, cuerpo 33pt y manos 21pt) y motor ONNX Runtime
 - data/config/        -> Tu configuracion, lista de modelos y animaciones (config.json)
 - data/languages/     -> Tus traducciones personalizadas (.json)
 - data/models/        -> Carpeta sugerida para tus modelos .vrm

@@ -11,7 +11,7 @@
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.2.1-portable.zip`** from the portable repository.
+1. Download **`VRM-Traker-v0.2.2-portable.zip`** from the portable repository.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
@@ -23,7 +23,7 @@
 |---|---|
 | `vrm_traker.exe` | Native Windows 64-bit executable. |
 | `portable.flag` | Keeps all user data inside `data/` next to the `.exe`. |
-| `tracking_models/` | MediaPipe ONNX models (468-pt face, 33-pt body and 21-pt hands) and ONNX Runtime. |
+| `tracking_models/` | MediaPipe ONNX models (478-pt face, expressions, 33-pt body and 21-pt hands) and ONNX Runtime. |
 | `locales/` | Built-in languages (`es.json`, `en.json`, `ja.json`, `zh.json`). |
 | `data/config/` | Your settings, `.vrm`/`.vrma` paths, custom dance names, and Twitch rules (`config.json`). |
 | `data/languages/` | Custom `.json` translations you import. |
@@ -55,18 +55,23 @@
 
 ## 4. AI Camera, Mouse Head Guide, Wi-Fi Phone & Microphone
 
-- **AI Face Tracking (468 pts) & Privacy:** in **Camera & Voice → Camera**, your real webcam video is hidden by default (only the 3D face mesh is displayed). Click **Center my face** to calibrate `0°`. You can disable camera eye-blink tracking if you wear glasses or stream in low light. The preview shows the **real FPS** of your webcam. Below 25, add light: tracking will be smoother.
+- **AI Face Tracking (478 pts) & Privacy:** in **Camera & Voice → Camera**, your real webcam video is hidden by default (only the 3D face mesh is displayed). Look straight ahead with a relaxed face and click **Center my face** to calibrate `0°` and your expressions. You can disable camera eye-blink tracking if you wear glasses or stream in low light. The preview shows the **real FPS** of your webcam. Below 25, add light: tracking will be smoother.
+- **Your facial expressions** (on by default): the character smiles, gets angry, looks sad or acts surprised along with you, and its mouth copies the shape of yours. It also works with your phone as the camera.
+  - **Strength:** raise it if the character barely reacts; lower it if it overdoes it.
+  - **If it makes a face you are not making**, relax your face for a second and click **Center my face**: that is how the program learns what your resting face looks like.
+  - **Check it** in **Advanced options & telemetry**: there is one bar per expression.
+  - Your `.vrm` model must include those expressions. If one is missing, that part does not change.
 - **Mouse Head Guide (when camera is off):** if camera tracking is off or no face is detected, the avatar smoothly turns its head toward your mouse cursor (configurable in **Camera** and **Expressions**).
 - **Your phone as the camera:** it works like a webcam and moves the character's face, arms and hands. The picture goes straight to your PC over Wi-Fi, never through the internet.
   1. On the PC, open **Camera & Voice → Phone Wi-Fi** and click **Connect phone**. You will see four digits and your PC's IP.
   2. On a phone with Android 8 or later, install the **VRM Tracker Camera** app from [pmnkvt.com/phone](https://pmnkvt.com/phone) or with the QR code in the program. The app only connects the camera: without VRM Tracker open on the PC it does nothing.
   3. With both on the same Wi-Fi, open the app and type the four digits. It only asks the first time.
   4. Stand the phone in front of you at face height and keep the app open.
-  - **App buttons:** **Mesh only** hides your picture on the phone and leaves the lines of your face, arms and hands. **Switch** changes between the front and rear cameras. **Dim** turns the screen almost black while the camera keeps going.
+  - **App buttons:** **Mesh only** hides your picture on the phone and leaves the lines of your face, arms and hands. **Switch** changes between the front and rear cameras. **Dim** turns the screen almost black while the camera keeps going. The **globe** button changes the app’s language: English, Spanish, Japanese or Chinese.
   - **iPhone, or without the app:** in the program, open **iPhone, or without installing the app: use the browser** and scan that QR code. The browser will warn that the connection isn't private. That's expected: your own PC creates the certificate.
   - **Showing the panel on stream?** Click **Hide IP**, next to the IP: it appears as `x.x.x.x` across the program, and the QR code that contains it is covered. The phone connects as usual, and **Copy** still copies the real IP.
   - **Can't find the PC?** Tap **Type the PC's IP** in the app. If the IP is hidden, click **Show IP** first. If Windows asks whether VRM Tracker can use the network, click **Allow**. Also check that the phone isn't on a guest network.
-  - **If you already use a face capture app** (**Waidayo** or **iFacialMocap**): type the IP and port from the second card into it and click **Start Wi-Fi connection**. It sends only facial gestures.
+  - **If you already use a face capture app** (**iFacialMocap** or **Waidayo**): choose it in **App / Protocol** on the second card, click **Start Wi-Fi connection** and type the IP shown there into the app. In iFacialMocap it goes in **Destination IP address**, without the port; you can also type the phone's IP in the panel. The app sends only facial gestures. If something fails, the panel says why.
   - Apps that add a camera to Windows, such as **Iriun** or **Camo**, and the OBS Virtual Camera are chosen in the **Camera** tab.
 - **Microphone Lip-Sync (A/I/U/E/O):** in **Mic & Mouth**, tune volume, noise gate (yellow line), and max mouth opening for natural speech.
 

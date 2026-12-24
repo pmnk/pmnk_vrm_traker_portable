@@ -1,50 +1,70 @@
 {
-  "version": "0.2.1",
-  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.2.1-portable.zip",
-  "banner_url": "https://pmnkvt.com/assets/screenshots/live/3d-phone.jpg",
+  "version": "0.2.2",
+  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.2.2-portable.zip",
+  "banner_url": "https://pmnkvt.com/assets/screenshots/live/3d-expressions.jpg",
   "languages": {
     "es": {
       "label": "🇪🇸 Español",
-      "title": "VRM Tracker v0.2.1: oculta la IP de tu PC",
+      "title": "VRM Tracker v0.2.2: tu personaje copia tus expresiones",
       "added": [
-        "Nuevo botón «Ocultar IP» en Cámara y Voz → Teléfono Wi-Fi: la IP de tu PC sale como x.x.x.x en todo el panel, por si lo enseñas en un directo. También tapa el código QR que la lleva dentro.",
-        "Trae todo lo de la 0.2.0: tu teléfono como cámara, con la app de Android de pmnkvt.com/phone o desde el navegador."
+        "Con tu webcam o tu teléfono como cámara, el personaje sonríe, se enfada, se pone triste o se sorprende contigo, y su boca copia la forma de la tuya. Ajusta la intensidad o apágalo en Cámara y Voz → Cámara.",
+        "La app de Android «VRM Tracker Cámara» 1.2 te deja elegir idioma: español, inglés, japonés o chino. Descárgala de nuevo en pmnkvt.com/phone.",
+        "Si una app de captura facial no conecta, el panel explica por qué."
       ],
       "fixed": [
-        "Con la IP oculta, el teléfono se conecta igual y «Copiar» sigue copiando la real. El programa recuerda tu elección."
+        "iFacialMocap salía como «conectado», pero el personaje no se movía. Ahora copia la cabeza, los ojos, la boca y las expresiones.",
+        "Al guiñar un ojo ante la cámara, el personaje guiñaba el contrario.",
+        "El seguimiento de la cara y los brazos usa menos procesador.",
+        "Con Waidayo y otras apps VMC, la cabeza se movía al revés.",
+        "La IP del PC sale sin el puerto, lista para escribirla en la app."
       ]
     },
     "en": {
       "label": "🇺🇸 English",
-      "title": "VRM Tracker v0.2.1: hide your PC’s IP",
+      "title": "VRM Tracker v0.2.2: your character copies your expressions",
       "added": [
-        "New “Hide IP” button in Camera & Voice → Phone Wi-Fi: your PC’s IP shows as x.x.x.x across the panel, in case it appears on your stream. It also covers the QR code that contains it.",
-        "Includes everything in 0.2.0: your phone as the camera, with the Android app from pmnkvt.com/phone or from the browser."
+        "With your webcam or your phone as the camera, your character smiles, gets angry, looks sad or acts surprised along with you, and its mouth copies the shape of yours. Adjust the strength or turn it off in Camera & Voice → Camera.",
+        "The Android app “VRM Tracker Camera” 1.2 lets you choose the language: English, Spanish, Japanese or Chinese. Download it again at pmnkvt.com/phone.",
+        "If a face capture app won’t connect, the panel explains why."
       ],
       "fixed": [
-        "With the IP hidden, the phone connects as usual and “Copy” still copies the real one. The program remembers your choice."
+        "iFacialMocap showed as “connected”, but the character didn’t move. It now copies your head, eyes, mouth and expressions.",
+        "When you winked at the camera, the character winked the other eye.",
+        "Face and arm tracking uses less CPU.",
+        "With Waidayo and other VMC apps, the head moved the wrong way.",
+        "Your PC’s IP is shown without the port, ready to type into the app."
       ]
     },
     "ja": {
       "label": "🇯🇵 日本語",
-      "title": "VRM Tracker v0.2.1：PCのIPを隠せるように",
+      "title": "VRM Tracker v0.2.2：キャラクターがあなたの表情をまねします",
       "added": [
-        "「カメラと音声 → スマホWi-Fi」に「IPを隠す」ボタンを追加しました。パネル内のPCのIPがx.x.x.xと表示されるので、配信に映っても安心です。IPを含むQRコードも隠れます。",
-        "0.2.0の内容もすべて含みます。pmnkvt.com/phone のAndroidアプリやブラウザで、スマホをカメラとして使えます。"
+        "ウェブカメラやスマホのカメラで、笑顔・怒り・悲しみ・驚きと口の形をキャラクターに反映します。強さの調整やオフの切り替えは「カメラと音声 → カメラ」で行えます。",
+        "Androidアプリ「VRM Tracker カメラ」1.2で、言語を選べるようになりました（日本語・英語・スペイン語・中国語）。pmnkvt.com/phone からもう一度ダウンロードしてください。",
+        "フェイスキャプチャアプリが接続できないとき、原因をパネルに表示します。"
       ],
       "fixed": [
-        "IPを隠していてもスマホは通常どおり接続でき、「コピー」では実際のIPがコピーされます。設定は次回も保持されます。"
+        "iFacialMocapが「接続済み」と表示されてもキャラクターが動かない問題を修正しました。頭・目・口・表情を反映します。",
+        "カメラの前でウインクすると、反対の目を閉じる問題を修正しました。",
+        "顔と腕のトラッキングのCPU使用量を減らしました。",
+        "WaidayoなどVMC対応アプリで、頭が逆向きに動く問題を修正しました。",
+        "PCのIPをポートなしで表示し、そのままアプリに入力できるようにしました。"
       ]
     },
     "zh": {
       "label": "🇨🇳 简体中文",
-      "title": "VRM Tracker v0.2.1：隐藏电脑 IP",
+      "title": "VRM Tracker v0.2.2：角色会模仿你的表情",
       "added": [
-        "“摄像头与语音 → 手机 Wi-Fi”新增“隐藏 IP”按钮：整个面板中的电脑 IP 会显示为 x.x.x.x，直播时不会泄露，包含 IP 的二维码也会被遮住。",
-        "包含 0.2.0 的全部内容：把手机当作摄像头，可使用 pmnkvt.com/phone 的安卓应用或浏览器。"
+        "使用摄像头或把手机当作摄像头时，角色会跟着你微笑、生气、难过或惊讶，嘴型也会与你同步。可在“摄像头与语音 → 摄像头”中调整强度或关闭。",
+        "安卓应用“VRM Tracker 摄像头”1.2 可以选择语言：中文、英语、西班牙语或日语。请在 pmnkvt.com/phone 重新下载。",
+        "面捕应用无法连接时，面板会说明原因。"
       ],
       "fixed": [
-        "隐藏 IP 后，手机照常连接，“复制”仍会复制真实 IP。程序会记住你的选择。"
+        "修复 iFacialMocap 显示“已连接”但角色不动的问题。现在会跟随你的头部、眼睛、嘴型和表情。",
+        "修复对着摄像头眨单眼时，角色眨另一只眼的问题。",
+        "面部和手臂追踪占用的 CPU 更少。",
+        "修复使用 Waidayo 等 VMC 应用时头部动作方向相反的问题。",
+        "电脑 IP 不再带端口，可直接填入应用。"
       ]
     }
   }

@@ -28,7 +28,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.2.1-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.2.2-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -39,7 +39,7 @@
 |---|---|
 | `vrm_traker.exe` | Ejecutable principal nativo de Windows. |
 | `portable.flag` | Activa el modo portable (guarda todo dentro de `data/`). |
-| `tracking_models/` | Modelos neuronales MediaPipe ONNX (rostro 468 pts, cuerpo 33 pts y manos 21 pts) y motor ONNX Runtime. |
+| `tracking_models/` | Modelos neuronales MediaPipe ONNX (rostro 478 pts y expresiones, cuerpo 33 pts y manos 21 pts) y motor ONNX Runtime. |
 | `locales/` | Idiomas oficiales integrados (`es.json`, `en.json`, `ja.json`, `zh.json`). |
 | `data/config/` | Tu configuración, biblioteca de rutas `.vrm`/`.vrma`, reglas de Twitch y posiciones (`config.json`). |
 | `data/languages/` | Tus traducciones personalizadas `.json`. |
@@ -94,10 +94,15 @@ Ideal si usas uno o varios PNGs sin cámara ni modelo 3D:
 
 ## 4. Cámara IA, guía por ratón, teléfono Wi-Fi y micrófono
 
-### Cámara y seguimiento facial (IA 468 puntos)
+### Cámara y seguimiento facial (IA 478 puntos)
 - Ve a **Cámara y Voz → Cámara**, elige tu webcam y pulsa **Encender cámara**.
-- **Privacidad por defecto:** tu video real permanece oculto y solo se muestra la malla facial 3D de 468 puntos (puedes activar *Mostrar mi rostro real* si deseas verlo al calibrar).
-- Pulsa **Centrar mi rostro** mirando al frente para calibrar el ángulo `0°`.
+- **Privacidad por defecto:** tu video real permanece oculto y solo se muestra la malla facial 3D (puedes activar *Mostrar mi rostro real* si deseas verlo al calibrar).
+- Pulsa **Centrar mi rostro** mirando al frente, con la cara tranquila, para calibrar el ángulo `0°` y tus expresiones.
+- **Expresiones de tu cara** (activado de serie): el personaje sonríe, se enfada, se pone triste o se sorprende contigo, y su boca copia la forma de la tuya. También funciona con el teléfono como cámara.
+  - **Intensidad:** súbela si te cuesta que reaccione; bájala si exagera.
+  - **Si pone una cara que no es la tuya**, quédate un segundo con la cara tranquila y pulsa **Centrar mi rostro**: el programa aprende así cómo es tu cara en reposo.
+  - **Compruébalo** en **Opciones avanzadas y telemetría**: hay una barra por cada expresión.
+  - Tu modelo `.vrm` tiene que incluir esas expresiones. Si no las trae, esa parte no cambia.
 - La vista previa muestra los **FPS reales** de tu webcam. Si son menos de 25, añade luz: el seguimiento irá más fluido.
 - Si el parpadeo por cámara falla con gafas o poca luz, puedes desactivar **Seguimiento de ojos por cámara** para usar parpadeo automático natural.
 
@@ -112,11 +117,11 @@ Tu teléfono puede hacer de webcam: mueve la cara, los brazos y las manos del pe
 3. Con los dos en el mismo Wi-Fi, abre la app y escribe las cuatro cifras. Solo las pide la primera vez.
 4. Apoya el teléfono frente a ti, a la altura de la cara, y deja la app abierta.
 
-- **Botones de la app:** **Solo malla** oculta tu imagen en el teléfono y deja las líneas de la cara, los brazos y las manos. **Cambiar** pasa de la cámara frontal a la trasera. **Oscurecer** deja la pantalla casi negra mientras la cámara sigue.
+- **Botones de la app:** **Solo malla** oculta tu imagen en el teléfono y deja las líneas de la cara, los brazos y las manos. **Cambiar** pasa de la cámara frontal a la trasera. **Oscurecer** deja la pantalla casi negra mientras la cámara sigue. El botón del **globo** cambia el idioma de la app: español, inglés, japonés o chino.
 - **iPhone o sin instalar la app:** en el programa, abre **iPhone o sin instalar la app: usar el navegador** y apunta a ese código QR. El navegador avisará de que la conexión no es privada. Es normal: el certificado lo crea tu propio PC.
 - **¿Vas a enseñar el panel en un directo?** Pulsa **Ocultar IP**, junto a la IP: sale como `x.x.x.x` en todo el programa y se tapa el código QR que la lleva dentro. El teléfono se conecta igual, y **Copiar** sigue copiando la IP real.
 - **¿No encuentra el PC?** Toca **Escribir la IP del PC** en la app. Si la IP está oculta, pulsa antes **Mostrar IP**. Si Windows pregunta si VRM Tracker puede usar la red, pulsa **Permitir**. Comprueba también que el teléfono no esté en una red de invitados.
-- **Si ya usas una app de captura facial** (**Waidayo** o **iFacialMocap**): escribe en ella la IP y el puerto de la segunda tarjeta y pulsa **Activar conexión Wi-Fi**. Envía solo los gestos de la cara.
+- **Si ya usas una app de captura facial** (**iFacialMocap** o **Waidayo**): elígela en **App / Protocolo**, en la segunda tarjeta, pulsa **Activar conexión Wi-Fi** y escribe en la app la IP que sale ahí. En iFacialMocap va en **Destination IP address**, sin el puerto; también puedes escribir en el panel la IP del teléfono. La app envía solo los gestos de la cara. Si algo falla, el panel dice por qué.
 - Las apps que añaden una cámara a Windows, como **Iriun** o **Camo**, y la cámara virtual de OBS se eligen en la pestaña **Cámara**.
 
 ### Micrófono y Lip-Sync (vocales A/I/U/E/O)
