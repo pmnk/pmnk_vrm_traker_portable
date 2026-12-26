@@ -5,7 +5,7 @@
 > Web oficial: [pmnkvt.com](https://pmnkvt.com) • Descargas portables: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
 > Guía visual con capturas: **[pmnkvt.com/guide](https://pmnkvt.com/guide?lang=es)**
 
-**VRM Tracker** es una aplicación nativa de escritorio para **Windows 10/11** escrita en Rust que te permite animar **avatares 3D `.vrm`** (VRM 0.x y VRM 1.0) y **avatares 2D PNGTuber por micrófono** (PNG, GIF, WebP y secuencias de frames), **100% autónoma** (sin instalar Python, Unity ni librerías externas). Todos los trackers (cámara, manos, seguimiento por ratón y física) inician **desactivados por defecto** para que actives únicamente lo que quieras usar.
+**VRM Tracker** es una aplicación nativa de escritorio para **Windows 10/11** escrita en Rust que te permite animar **avatares 3D `.vrm`** (VRM 0.x y VRM 1.0), **avatares 2D por capas `.pmnk`** hechos con PIM RIG2D y **PNGTubers por micrófono** (PNG, GIF, WebP y secuencias de frames), **100% autónoma** (sin instalar Python, Unity ni librerías externas). Todos los trackers (cámara, manos, seguimiento por ratón y física) inician **desactivados por defecto** para que actives únicamente lo que quieras usar.
 
 ---
 
@@ -13,7 +13,7 @@
 
 1. [Descarga, instalación y actualizaciones](#1-descarga-instalación-y-actualizaciones)
 2. [Inicio rápido y controles de la ventana 3D](#2-inicio-rápido-y-controles-de-la-ventana-3d)
-3. [Biblioteca de avatares (.vrm)](#3-biblioteca-de-avatares-vrm)
+3. [Avatares: 3D (.vrm), 2D (.pmnk) y PNGTuber](#3-avatares-3d-vrm-2d-pmnk-y-pngtuber)
 4. [Cámara IA, guía por ratón, teléfono Wi-Fi y micrófono](#4-cámara-ia-guía-por-ratón-teléfono-wi-fi-y-micrófono)
 5. [Seguimiento de manos 3D y bailes (.vrma)](#5-seguimiento-de-manos-3d-y-bailes-vrma)
 6. [Apariencia, poses y física del cabello (SpringBone)](#6-apariencia-poses-y-física-del-cabello-springbone)
@@ -28,7 +28,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.2.5-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.2.6-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -58,6 +58,7 @@
 
 Al abrir **VRM Tracker** verás dos ventanas:
 - **Panel de Control:** se abre a pantalla completa; desde **Inicio** puedes activar/apagar en 1 clic tu avatar, cámara, micrófono, salida OBS, Twitch y poses rápidas.
+- **Barra de arriba:** arrástrala para mover la ventana. A la derecha se cambia el idioma, junto a los botones de minimizar, maximizar y cerrar.
 - **Ventana del Avatar (3D):** ventana flotante independiente lista para usar en tu escritorio o capturar en OBS *(por defecto NO se superpone sobre otras ventanas; puedes activar «Siempre encima» si lo deseas en **Apariencia → Ventana**)*. Con dos monitores se abre en el otro, para que el panel no la tape.
 
 ### Controles con el ratón sobre la ventana del avatar
@@ -74,7 +75,9 @@ En la barra inferior de la ventana del avatar también tienes accesos rápidos p
 
 ---
 
-## 3. Biblioteca de avatares (.vrm) y Modo PNGTuber 2D
+## 3. Avatares: 3D (.vrm), 2D (.pmnk) y PNGTuber
+
+Cada tipo tiene su pestaña y recuerda lo que usabas. Mirar una pestaña no cambia el personaje: cambia cuando pulsas **Usar** o abres un archivo. También puedes pasar de uno a otro desde **Inicio**.
 
 ### Avatares 3D (`.vrm`)
 1. Abre **Avatares → 3D (.vrm)**.
@@ -82,9 +85,17 @@ En la barra inferior de la ventana del avatar también tienes accesos rápidos p
 3. **Sin duplicar archivos:** VRM Tracker guarda únicamente la ruta original de cada archivo y extrae su miniatura automáticamente.
 4. Cambia entre vista **Tarjetas** o **Lista**, busca por nombre o creador y haz clic en **Usar** para cambiar de personaje al instante.
 
-### Modo PNGTuber 2D (Reactivo por micrófono)
+### Avatares 2D por capas (`.pmnk`)
+Son dibujos con movimiento, hechos con **PIM RIG2D**, mi otro programa gratuito: [pmnkvt.com/rig2d](https://pmnkvt.com/rig2d).
+1. Abre **Avatares → 2D (.pmnk)** y pulsa **Abrir modelo .pmnk…**, o arrastra el archivo a la ventana.
+2. **Se mueve con** la **Cámara**, con el **Ratón** o con los dos: manda la cámara mientras vea tu cara. La boca sigue también al micrófono.
+3. **Expresiones:** Normal, Feliz, Enfado, Triste y Sorpresa. Ponlas con un clic, con una tecla o con un canje de Twitch. Con la cámara, también tus gestos mueven la cara.
+4. **Tamaño y movimiento:** ajusta el tamaño, céntralo y elige si respira o se oscurece en silencio.
+5. **Datos del modelo** enseña quién lo dibujó y qué permite hacer con él. Si lo guardas otra vez en PIM RIG2D, aquí se actualiza solo.
+
+### Modo PNGTuber (reactivo por micrófono)
 Ideal si usas uno o varios PNGs sin cámara ni modelo 3D:
-1. Abre **Avatares → PNGTuber 2D** y pulsa **Activar modo PNGTuber 2D** (también puedes alternar `3D ↔ PNG` desde **Inicio** o la barra inferior del avatar).
+1. Abre **Avatares → PNGTuber (PNG)** y pulsa **Activar modo PNGTuber**.
 2. Enciende tu micrófono y carga por estado **1, 2 o 4 imágenes** (`Callado`, `Hablando`, `Parpadeando callado`, `Parpadeando hablando`) en formato **PNG, JPG, GIF animado o WebP animado** (sincronizados).
 3. **Secuencias de PNGs al hablar:** agrega 2 o más imágenes ordenadas (o arrastra 3+ imágenes a la ventana) y elige entre **Ciclo animado (FPS)** o **Por volumen del micrófono** (silencio → suave → fuerte / gritando).
 4. **Física 2D por voz:** rebote vertical al empezar a hablar, *Squash & Stretch*, respiración suave, temblor al gritar, atenuación en silencio (estilo Discord Reactive) e inclinación opcional hacia el ratón.
@@ -266,13 +277,13 @@ En **Twitch → Lanzador** pones en marcha cualquier regla con un clic, estés o
 
 > Nota: Los **Canjes de Puntos del Canal** requieren una cuenta de Twitch Afiliado o Partner. Los **Comandos de Chat (`!comando`)** funcionan en cualquier canal incluso sin iniciar sesión, y el **Lanzador** no necesita ni canal.
 >
-> Los bailes que lanza el chat se ignoran en modo PNGTuber 2D. Si tienes oculta la ventana del avatar, el baile sale solo por OBS.
+> Los bailes que lanza el chat se ignoran con el 2D y con el PNGTuber. Si tienes oculta la ventana del avatar, el baile sale solo por OBS.
 
 ---
 
 ## 10. Idiomas y traducciones personalizadas
 
-- Ve a **Ajustes → Idioma** y selecciona entre los 4 idiomas integrados: **Español (`es`)**, **English (`en`)**, **日本語 (`ja`)** y **简体中文 (`zh`)**.
+- Usa el menú de arriba a la derecha, o ve a **Ajustes → Idioma**, y selecciona entre los 4 idiomas integrados: **Español (`es`)**, **English (`en`)**, **日本語 (`ja`)** y **简体中文 (`zh`)**.
 - **Crea tu propia traducción:** despliega *Crear o gestionar traducciones personalizadas (.json)*, descarga cualquiera de las plantillas oficiales, edita los textos en un editor de texto y cárgala con **Importar traducción (.json)...**. Se guardará en `data/languages/` y no se perderá al actualizar.
 
 ---

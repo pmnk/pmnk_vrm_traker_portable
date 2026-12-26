@@ -5,13 +5,13 @@
 > Official site: [pmnkvt.com](https://pmnkvt.com) • Portable downloads: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
 > Visual guide with screenshots: **[pmnkvt.com/guide](https://pmnkvt.com/guide?lang=en)**
 
-**VRM Tracker** is a native **Windows 10/11** desktop app written in Rust that animates both **3D `.vrm` avatars** (VRM 0.x & 1.0) and **mic-reactive 2D PNGTuber avatars** (PNG, animated GIF, WebP, and frame sequences) — **100% standalone** (no Python, Unity, or external runtimes). All trackers (camera, hands, mouse-guide, physics) start **off by default** so you enable only what you use.
+**VRM Tracker** is a native **Windows 10/11** desktop app written in Rust that animates **3D `.vrm` avatars** (VRM 0.x & 1.0), **layered 2D `.pmnk` avatars** made with PIM RIG2D, and **mic-reactive PNGTubers** (PNG, animated GIF, WebP, and frame sequences) — **100% standalone** (no Python, Unity, or external runtimes). All trackers (camera, hands, mouse-guide, physics) start **off by default** so you enable only what you use.
 
 ---
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.2.5-portable.zip`** from the portable repository.
+1. Download **`VRM-Traker-v0.2.6-portable.zip`** from the portable repository.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
@@ -33,6 +33,7 @@
 ## 2. Home Dashboard & 3D Avatar Window Controls
 
 - **Control Panel (`Home`):** opens maximized, with 1-click controls for your avatar, camera, microphone, OBS output, Twitch, and quick poses.
+- **Top bar:** drag it to move the window. The language menu is on the right, next to the minimize, maximize and close buttons.
 - **Avatar Window (3D):** independent window ready for your desktop or OBS capture (not forced always-on-top by default; toggleable in **Appearance → Window**). With two monitors it opens on the other one, so the panel does not cover it.
 
 | Action in Avatar Window | How to do it |
@@ -46,10 +47,17 @@
 
 ---
 
-## 3. Avatar Library (`.vrm`) & 2D PNGTuber Mode
+## 3. Avatars: 3D (`.vrm`), 2D (`.pmnk`) & PNGTuber
+
+Each kind has its own tab and remembers what you were using. Looking at a tab does not change your character: it changes when you click **Use** or open a file. You can also switch from **Home**.
 
 - **3D Avatars (`Avatars → 3D .vrm`):** click **`+ Add .vrm avatars...`** or drag & drop. Zero file duplication (only original paths are saved) with automatic thumbnails and **Cards / List** views.
-- **2D PNGTuber Mode (`Avatars → PNGTuber 2D`):** built for mic-only streamers — load **1, 2, or 4 images** (*Silent*, *Talking*, *Blink Silent*, *Blink Talking*) in **PNG, JPG, animated GIF, or animated WebP**, or drop a **multi-frame PNG sequence** driven by **FPS loop** or **microphone volume levels**. Includes hop bounce, squash & stretch, breathing, shout shake, silent dimming, optional mouse tilt, custom states with global hotkeys, 60 FPS transparent background OBS output, and 1-click Twitch triggers (even temporary `3D ↔ PNG` switches).
+- **Layered 2D Avatars (`Avatars → 2D (.pmnk)`):** drawings in motion made with **PIM RIG2D**, my other free app: [pmnkvt.com/rig2d](https://pmnkvt.com/rig2d). Click **Open .pmnk model…** or drop the file on the window.
+  - **Moves with** the **Camera**, the **Mouse** or both: the camera leads while it can see your face. The mouth also follows the microphone.
+  - **Expressions:** Normal, Happy, Angry, Sad and Surprised, with a click, a key or a Twitch redeem. With the camera on, your own expressions move the face too.
+  - **Size and movement:** set the size, center it and choose whether it breathes or dims when you are quiet.
+  - **Model details** shows who drew it and what you may do with it. If you save it again in PIM RIG2D, it updates here by itself.
+- **PNGTuber Mode (`Avatars → PNGTuber (PNG)`):** built for mic-only streamers — load **1, 2, or 4 images** (*Silent*, *Talking*, *Blink Silent*, *Blink Talking*) in **PNG, JPG, animated GIF, or animated WebP**, or drop a **multi-frame PNG sequence** driven by **FPS loop** or **microphone volume levels**. Includes hop bounce, squash & stretch, breathing, shout shake, silent dimming, optional mouse tilt, custom states with global hotkeys, 60 FPS transparent background OBS output, and 1-click Twitch triggers (even temporary `3D ↔ PNG` switches).
 
 ---
 
@@ -199,13 +207,13 @@ Viewers can trigger dances, expressions, effects and poses, or transform your ch
 
 > Note: Channel Point redemptions require a Twitch Affiliate or Partner account. Chat commands (`!command`) and the **Launcher** work on any channel.
 >
-> Dances triggered by chat are ignored in 2D PNGTuber mode. If the avatar window is hidden, the dance only shows in OBS.
+> Dances triggered by chat are ignored with 2D and PNGTuber avatars. If the avatar window is hidden, the dance only shows in OBS.
 
 ---
 
 ## 10. Languages & Custom Translations
 
-Switch live between **Español (`es`)**, **English (`en`)**, **日本語 (`ja`)**, and **简体中文 (`zh`)** in **Settings → Language**, or export a `.json` template to create and import your own translation into `data/languages/`.
+Switch live between **Español (`es`)**, **English (`en`)**, **日本語 (`ja`)**, and **简体中文 (`zh`)** from the menu at the top right or in **Settings → Language**, or export a `.json` template to create and import your own translation into `data/languages/`.
 
 ---
 

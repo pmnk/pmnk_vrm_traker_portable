@@ -1,10 +1,10 @@
 {
     "channel":  "stable",
-    "zip_file":  "VRM-Traker-v0.2.5-portable.zip",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.5-update.zip",
-    "published_at":  "2026-12-25T19:56:06-05:00",
+    "zip_file":  "VRM-Traker-v0.2.6-portable.zip",
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.6-update.zip",
+    "published_at":  "2026-12-26T05:54:12-05:00",
     "apk_file":  "VRM-Tracker-Camara.apk",
-    "version":  "0.2.5",
+    "version":  "0.2.6",
     "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
-    "notes":  "12 efectos de cámara (ojo de pez, VHS, cómic…), 8 bailes nuevos grabados a personas reales y tus canjes de Twitch creados desde el programa: leer mensajes en voz alta, mostrar imágenes o vídeos en OBS y lanzarlos con una tecla. La cámara ya no se enciende sola al abrir. Para crear canjes, Twitch te pedirá un permiso nuevo."
+    "notes":  "Abre modelos 2D .pmnk hechos con PIM RIG2D: siguen tu cara o el ratón, y la boca se mueve con tu voz. 3D, 2D y PNGTuber tienen cada uno su pestaña. La ventana para elegir archivos ya no se queda parada y nada se congela mientras carga. Y el idioma se cambia arriba a la derecha."
 }

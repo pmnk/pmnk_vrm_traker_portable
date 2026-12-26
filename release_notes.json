@@ -1,70 +1,66 @@
 {
-  "version": "0.2.5",
-  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.2.5-portable.zip",
-  "banner_url": "https://pmnkvt.com/assets/screenshots/live/3d-effects.jpg",
+  "version": "0.2.6",
+  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.2.6-portable.zip",
+  "banner_url": "https://pmnkvt.com/assets/screenshots/live/2d-rig.jpg",
   "languages": {
     "es": {
       "label": "🇪🇸 Español",
-      "title": "VRM Tracker v0.2.5: efectos de cámara, bailes nuevos y canjes desde el programa",
+      "title": "VRM Tracker v0.2.6: abre modelos 2D .pmnk",
       "added": [
-        "12 efectos de cámara, en Apariencia → Efectos: ojo de pez, VHS, cómic, bajo el agua… Se ven en la ventana y en OBS.",
-        "8 bailes nuevos, grabados a personas reales: Macarena, Salsa, Twist, Charlestón… Sustituyen a los de antes.",
-        "Crea, edita y apaga tus canjes de Twitch desde el programa, y elige si cada uno sirve en 3D, en 2D o en los dos.",
-        "Canjes nuevos: leer el mensaje en voz alta, poner un efecto, o mostrar una imagen, un vídeo o un sonido en OBS.",
-        "Lanzador: pon en marcha cualquier canje con un clic o una tecla, sin Twitch.",
-        "Saca la lengua con un botón o una tecla, y elige cómo se mueve y cuánto asoma."
+        "Abre modelos 2D .pmnk, hechos con PIM RIG2D (gratis en pmnkvt.com/rig2d). Siguen tu cara o el ratón, y la boca se mueve con tu voz.",
+        "Cambia la expresión de tu modelo 2D con un clic, una tecla o un canje de Twitch.",
+        "«Avatares» tiene tres pestañas: 3D, 2D y PNGTuber. Cada una recuerda lo que usabas.",
+        "La ventana ya no lleva la barra de Windows, y el idioma se cambia desde arriba."
       ],
       "fixed": [
-        "La cámara ya no se enciende sola al abrir el programa.",
-        "Quitamos las poses «Pensativa» y «Brazos cruzados», que apenas se movían."
+        "La ventana para elegir archivos muestra tus carpetas al momento. Antes podía quedarse en «Estamos trabajando en ello…».",
+        "El personaje no se congela mientras eliges un archivo o se carga una imagen grande.",
+        "Arrastrar la ventana a otra pantalla va más fluido."
       ]
     },
     "en": {
       "label": "🇺🇸 English",
-      "title": "VRM Tracker v0.2.5: camera effects, new dances and rewards from the app",
+      "title": "VRM Tracker v0.2.6: open 2D .pmnk models",
       "added": [
-        "12 camera effects, in Appearance → Effects: fisheye, VHS, comic, underwater… They show in the window and in OBS.",
-        "8 new dances recorded from real people: Macarena, Salsa, Twist, Charleston… They replace the old ones.",
-        "Create, edit and turn off your Twitch rewards from the app, and choose whether each one works in 3D, in 2D or in both.",
-        "New redeems: read the message aloud, apply an effect, or show an image, a video or a sound in OBS.",
-        "Launcher: start any redeem with a click or a key, without Twitch.",
-        "Stick the tongue out with a button or a key, and choose how it moves and how far it comes out."
+        "Open 2D .pmnk models made with PIM RIG2D (free at pmnkvt.com/rig2d). They follow your face or the mouse, and the mouth moves with your voice.",
+        "Change your 2D model’s expression with a click, a key or a Twitch redeem.",
+        "“Avatars” now has three tabs: 3D, 2D and PNGTuber. Each one remembers what you were using.",
+        "The window no longer has the Windows title bar, and you can change the language from the top."
       ],
       "fixed": [
-        "The camera no longer turns on by itself when you open the app.",
-        "The “Thinking” and “Arms Crossed” poses are gone: they barely moved."
+        "The file picker shows your folders right away. Before, it could stay stuck on “Working on it…”.",
+        "The character no longer freezes while you pick a file or a large image loads.",
+        "Dragging the window to another screen is smoother."
       ]
     },
     "ja": {
       "label": "🇯🇵 日本語",
-      "title": "VRM Tracker v0.2.5：カメラエフェクト、新しいダンス、アプリからの引き換え作成",
+      "title": "VRM Tracker v0.2.6：2Dモデル .pmnk に対応",
       "added": [
-        "カメラエフェクト12種類（見た目と背景 → エフェクト）。魚眼・VHS・コミック・水の中など。ウィンドウとOBSの両方に表示されます。",
-        "実際の人の動きを収録したダンス8種類。マカレナ、サルサ、ツイスト、チャールストンなど。以前のダンスと入れ替わります。",
-        "Twitchの引き換えを、アプリから作成・編集・オフにできます。3D・2D・両方のどれで使うかも選べます。",
-        "新しい引き換え：メッセージの読み上げ、エフェクト、OBSへの画像・動画・音声の表示。",
-        "ランチャー：Twitchなしでも、クリックやキー1つで発動できます。",
-        "ボタンやキーで舌を出せます。動きと長さも選べます。"
+        "PIM RIG2D（pmnkvt.com/rig2d で無料）で作った2Dモデル .pmnk を開けます。顔やマウスに追従し、口は声に合わせて動きます。",
+        "2Dモデルの表情を、クリック・キー・Twitchの引き換えで切り替えられます。",
+        "「アバター」が3D・2D・PNGTuberの3つのタブになりました。それぞれ使っていた内容を覚えています。",
+        "Windowsのタイトルバーをなくし、言語はウィンドウ上部で切り替えられます。"
       ],
       "fixed": [
-        "アプリを開いたときに、カメラが自動でオンにならなくなりました。",
-        "ほとんど動きのなかったポーズ「考え中」と「腕組み」を削除しました。"
+        "ファイル選択ウィンドウにフォルダーがすぐ表示されます。以前は「処理中です」のまま止まることがありました。",
+        "ファイルを選んでいる間や大きな画像の読み込み中に、キャラクターが止まらなくなりました。",
+        "ウィンドウを別の画面へ移動するときの動きがなめらかになりました。"
       ]
     },
     "zh": {
       "label": "🇨🇳 简体中文",
-      "title": "VRM Tracker v0.2.5：镜头特效、新舞蹈，以及在程序中管理兑换",
+      "title": "VRM Tracker v0.2.6：支持 2D 模型 .pmnk",
       "added": [
-        "12 种镜头特效（外观与场景 → 特效）：鱼眼、VHS、漫画、水下等，窗口和 OBS 中都能看到。",
-        "8 支由真人动作录制的新舞蹈：玛卡雷娜、萨尔萨、扭扭舞、查尔斯顿舞等，取代之前的舞蹈。",
-        "在程序中创建、编辑、关闭 Twitch 兑换，并选择每个兑换适用于 3D、2D 或两者。",
-        "新的兑换效果：朗读留言、镜头特效，或在 OBS 中显示图片、视频、声音。",
-        "启动器：无需 Twitch，点击或按键即可触发。",
-        "用按钮或按键吐舌头，并可选择动作和伸出的长度。"
+        "可以打开用 PIM RIG2D（在 pmnkvt.com/rig2d 免费下载）制作的 2D 模型 .pmnk。它会跟随你的脸或鼠标，嘴巴随声音开合。",
+        "用点击、按键或 Twitch 兑换切换 2D 模型的表情。",
+        "“虚拟形象”现在有三个标签页：3D、2D 和 PNGTuber，各自记住你使用的内容。",
+        "窗口不再显示 Windows 标题栏，语言可在顶部切换。"
       ],
       "fixed": [
-        "打开程序时，摄像头不再自动开启。",
-        "移除了几乎没有动作的“思考”和“双臂交叉”姿势。"
+        "选择文件的窗口会立即显示文件夹。之前可能一直停在“正在处理”。",
+        "选择文件或加载大图片时，角色不再卡住。",
+        "把窗口拖到另一块屏幕时更流畅。"
       ]
     }
   }
