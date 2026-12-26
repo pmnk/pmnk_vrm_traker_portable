@@ -28,7 +28,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.2.4-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.2.5-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -96,6 +96,7 @@ Ideal si usas uno o varios PNGs sin cámara ni modelo 3D:
 
 ### Cámara y seguimiento facial (IA 478 puntos)
 - Ve a **Cámara y Voz → Cámara**, elige tu webcam y pulsa **Encender cámara**.
+- **La cámara no se enciende sola** al abrir el programa. Si quieres que lo haga, marca **Encender cámara al abrir el programa**.
 - **Privacidad por defecto:** tu video real permanece oculto y solo se muestra la malla facial 3D (puedes activar *Mostrar mi rostro real* si deseas verlo al calibrar).
 - Pulsa **Centrar mi rostro** mirando al frente, con la cara tranquila, para calibrar el ángulo `0°` y tus expresiones.
 - **Expresiones de tu cara** (activado de serie): el personaje sonríe, se enfada, se pone triste o se sorprende contigo, y su boca copia la forma de la tuya. También funciona con el teléfono como cámara.
@@ -147,7 +148,8 @@ Tu teléfono puede hacer de webcam: mueve la cara, los brazos y las manos del pe
 - **Desactivado:** mantiene las manos relajadas según la pose elegida.
 
 ### Bailes rítmicos y animaciones `.vrma` (**Manos y Bailes → Bailes y Animaciones**)
-- Incluye **8 coreografías rítmicas** (K-Pop, Hip-Hop, Salsa, Electro Shuffle, Disco, Urbano, Anime Kawaii y Club) con control de **BPM**, **Energía** y **Bucle**.
+- Incluye **8 bailes grabados a personas reales:** Macarena, Salsa, Twist, Cabbage Patch, Charlestón, Baile de los pajaritos, Danza india y Danza libre. Ajusta su **Velocidad** (0.5× – 1.5×), su **Energía del baile** y si se repiten en bucle.
+- Si tenías reglas de Twitch con los bailes de la 0.2.4 o anteriores, siguen funcionando: cada una lanza ahora uno de estos.
 - **Biblioteca `.vrma` y renombrado:** pulsa **`+ Añadir animaciones .vrma...`** (o arrastra un `.vrma` a la ventana). Al importar, VRM Tracker te pide un **nombre personalizado** (proponiendo el nombre del archivo en lugar del genérico `"Animation"`) y además puedes pulsar **Renombrar** en cualquier baile guardado. Tus bailes aparecen directamente en la cuadrícula **Tus bailes personalizados (.vrma)** y en el selector **Bailar** de Twitch.
 - **Posición de cámara al bailar:** configura una posición por defecto para todos los bailes o una específica por cada baile (*Cuerpo completo*, *Plano medio*, *Rostro* o *Posición personalizada* con **Capturar posición actual**). Al iniciar el baile, la cámara se mueve suavemente y al terminar **regresa a tu posición original**.
 - Al abrir el programa **nunca arranca bailando** aunque hayas dejado un baile activo al cerrar.
@@ -156,7 +158,7 @@ Tu teléfono puede hacer de webcam: mueve la cara, los brazos y las manos del pe
 
 ## 6. Apariencia, poses y física del cabello (SpringBone)
 
-En la pestaña **Apariencia** encontrarás 6 sub-secciones:
+En la pestaña **Apariencia** encontrarás 7 sub-secciones:
 - **Iluminación y Colores:** 4 estilos rápidos (*Anime Natural*, *Cálido*, *Neón Gamer*, *Suave Pastel*) más controles de luz principal, relleno, sombras toon, brillo de bordes, sombra en el suelo, exposición y saturación.
 - **Ojos y Texturas:** cambia los ojos, la cara, el pelo, la piel o la ropa de tu modelo. Se guarda por separado para cada modelo y tu archivo `.vrm` no se modifica.
   - **Resplandor** (`0 – 1.5`) enciende una luz propia con un halo, ideal para los ojos, que también puede subir y bajar sola. **Brillo**, **Saturación** y **Teñir** cambian el color.
@@ -171,7 +173,12 @@ En la pestaña **Apariencia** encontrarás 6 sub-secciones:
   - **Ajustes:** llena la pantalla, acércalo, muévelo, desenfócalo, oscurécelo o ponlo como en un espejo. Cada fondo recuerda los suyos.
   - **Alrededor, 360°:** la foto o el vídeo rodea al personaje y gira con la cámara. En las escenas 3D, el suelo se pone solo bajo los pies; desde aquí las giras, las mueves o cambias su tamaño.
   - **Color de la ventana:** lo que se ve cuando no hay fondo. El verde y el azul sirven para capturar la ventana en OBS.
-- **Poses y Posición:** 7 poses predefinidas, controles finos de cámara 3D y el motor opcional de **Física del cabello y ropa (SpringBone + Colisiones)**:
+- **Efectos:** 12 efectos de cámara. Se ven en la ventana del avatar y en OBS, con el modelo 3D y con la imagen 2D.
+  - **Toca uno para ponerlo** y otra vez para quitarlo. Puedes juntar varios, y cada uno tiene su deslizador de fuerza. **Quitar todos** los apaga de una vez.
+  - **Ojo de pez** tiene tres formas: redondo con fondo negro, redondo solo con el aro, o toda la ventana. En OBS, el fondo negro tapa lo que haya detrás; con **Redondo, solo el aro** se sigue viendo.
+  - Los demás: **Cámara en mano**, **Bordes oscuros**, **Colores separados**, **Ensueño**, **Bajo el agua**, **Cinta VHS**, **Interferencias**, **Píxeles**, **Cómic**, **Blanco y negro** y **Cine antiguo**.
+  - También puedes ponerlos como canje de Twitch, para que duren solo un rato.
+- **Poses y Posición:** 5 poses predefinidas, controles finos de cámara 3D y el motor opcional de **Física del cabello y ropa (SpringBone + Colisiones)**:
   - Compatible con **VRM 0.x** (`secondaryAnimation`) y **VRM 1.0** (`VRMC_springBone`).
   - Utiliza los colisionadores del cuerpo del VRM junto con colisionadores anatómicos suaves de torso, cuello y hombros para evitar que el pelo atraviese el cuerpo.
   - Puedes activarlo/desactivarlo cuando quieras y regular su suavidad (`0.25 – 1.80`).
@@ -186,8 +193,9 @@ En la pestaña **Expresiones**:
 1. Elige la **Duración del gesto**:
    - **Siempre:** queda fija hasta que la vuelvas a pulsar o elijas *Volver a cara neutra*.
    - **Temporal:** regresa sola a cara neutra después de los segundos configurados.
-2. Asigna una **tecla rápida** a cada expresión (*Feliz*, *Enojado*, *Triste*, *Sorprendido*, *Neutral*). Los atajos funcionan en segundo plano incluso mientras juegas o usas otra aplicación.
-3. En **Animaciones automáticas** puedes activar/desactivar Lip-Sync, seguimiento de ojos, seguimiento de cabeza por ratón, parpadeo automático, respiración y física de cabello.
+2. Asigna una **tecla rápida** a cada expresión (*Feliz*, *Enojado*, *Triste*, *Sorprendido*, *Neutral*) y a **Lengua fuera**. Los atajos funcionan en segundo plano incluso mientras juegas o usas otra aplicación.
+3. En **Lengua** eliges cómo se mueve (*Quieta*, *De lado a lado*, *Arriba y abajo*, *Relamerse*, *Jadeo de perrito* u *Ondas*) y cuánto asoma (`50 – 300 %`). Funciona con los modelos de VRoid Studio. Si tu modelo trae su propio gesto de lengua, solo entra y sale.
+4. En **Animaciones automáticas** puedes activar/desactivar Lip-Sync, seguimiento de ojos, seguimiento de cabeza por ratón, parpadeo automático, respiración y física de cabello.
 
 ---
 
@@ -204,31 +212,59 @@ Si quieres capturar **únicamente el avatar 3D** sin que aparezcan botones, barr
 4. En **OBS Studio**, añade una **Fuente de Navegador**, pega la URL y ajusta el ancho/alto a tu gusto.
 5. **Puedes ocultar o minimizar la ventana del avatar sin pausar OBS:** VRM Tracker cambia automáticamente a renderizado GPU fuera de pantalla (FBO) para que la señal de OBS siga fluida sin interrupciones.
 6. *(Opcional)* **Las manos en otra fuente:** en **Manos vistas desde arriba** elige **Aparte, en OBS**, copia su dirección (`http://127.0.0.1:18765/hands`) y añade otra **Fuente de Navegador** de 800 × 600. El personaje sigue saliendo por la suya, ya sin el recuadro. Quita **Con fondo y marco** si quieres solo las manos y el teclado o el mando, sin nada detrás. Para acercarlas, abre **Cámara** en la barra del avatar: aparece un recuadro que solo ves tú. Durante los bailes y en modo 2D no se ven.
-7. *(Opcional)* Para usarlo en **Discord, Zoom o Meet**, pulsa **Iniciar cámara virtual** dentro de OBS.
+7. *(Opcional)* **Imágenes, vídeos y sonidos de tus canjes:** en **Twitch → Lanzador**, copia la dirección de la **Pantalla de canjes** (`http://127.0.0.1:18765/screen`) y añade otra **Fuente de Navegador** con el tamaño de tu escena (por ejemplo, 1920 × 1080), encima de todo. Para oír los sonidos por OBS, marca **Controlar audio vía OBS**.
+8. *(Opcional)* Para usarlo en **Discord, Zoom o Meet**, pulsa **Iniciar cámara virtual** dentro de OBS.
 
 ---
 
 ## 9. Integración con Twitch (Canjes de Puntos + Chat)
 
-Conecta tu canal para que tus espectadores activen bailes, expresiones y poses, o transformen a tu personaje en vivo:
+Conecta tu canal para que tus espectadores activen bailes, expresiones, efectos y poses, o transformen a tu personaje en vivo. La sección **Twitch** tiene tres pestañas: **Reglas**, **Canjes** y **Lanzador**.
 
-1. Ve a la pestaña **Twitch**.
+### Reglas: qué hace cada canje o comando
+
+1. Ve a **Twitch → Reglas**.
 2. Pulsa **Iniciar sesión con Twitch**: se abrirá tu navegador para autorizar **VRM Tracker** en 1 clic (no necesitas crear apps ni configurar Client ID manualmente).
 3. Al autorizar, VRM Tracker se conecta automáticamente a **EventSub** (canjes de Puntos del Canal) y al **Chat**, y carga la lista de tus recompensas activas.
 4. Pulsa **`+ Nueva regla de Twitch`** para abrir el **Asistente paso a paso**:
-   - **1. ¿Cómo se activa?** Con un **Canje de Puntos del Canal** (elígelo de la lista y pulsa *Actualizar canjes* si creaste uno nuevo) o con un **Comando de Chat** (ej. `!kpop`).
+   - **1. ¿Cómo se activa?** Con un **Canje de Puntos del Canal** (elígelo de la lista), con un **Comando de Chat** (ej. `!macarena`) o con un **Botón o tecla**, sin Twitch. Cualquiera de ellos puede tener además su propia tecla.
    - **2. ¿Qué hará el avatar?** Toca una casilla:
      - **Bailar** o **Animación .vrma:** elige también dónde se pone la cámara mientras dura.
      - **Expresión facial**, **Cambiar pose**, **Cambiar a PNGTuber / estado** y **Detener baile**.
      - **Cambiar color o textura:** toca una parte entera (pelo, ropa, ojos…) o una sola textura, que se ilumina en el avatar al señalarla. Después elige el color, cuánto tiñe y el resplandor.
      - **Dejar calvo:** quita todo el pelo. Si con él se va un gorro o unas orejas, tócalos para que se queden.
-     - **Sacar la lengua:** funciona con los modelos de VRoid Studio y con los que traen su propio gesto de lengua.
+     - **Sacar la lengua:** elige cómo se mueve y cuánto asoma. Funciona con los modelos de VRoid Studio y con los que traen su propio gesto de lengua.
+     - **Efecto de cámara:** cualquiera de los 12, con su fuerza.
+     - **Leer el mensaje en voz alta:** una voz de Windows lee lo que escribe el espectador, sin internet ni coste, y el personaje mueve la boca. Eliges la voz, el volumen, la velocidad, el tono, el máximo de letras y las palabras que no se leen. Los enlaces no se leen. El canje tiene que pedir un texto; con un comando, lee lo que va detrás.
+     - **Mostrar en pantalla:** una imagen, un GIF, un vídeo o un sonido encima de tu escena de OBS. Eliges un sitio fijo o al azar, el tamaño, cuántas salen y cómo entran. Necesita la **Pantalla de canjes** (apartado 8).
      - **Cambiar modelo .vrm:** elige otro de tus modelos por su retrato.
-   - **3. Tiempo y enfriamiento:** cuánto dura y cuánto hay que esperar para repetirlo. Al acabar vuelven tu color, tu pelo, tu pose o tu modelo. Con **Sin límite**, el cambio se queda hasta que lo quites.
+   - **3. ¿Con qué avatar funciona?** Con el modelo 3D, con la imagen 2D o con los dos. Si el canje lo creaste desde el programa, se apaga solo en Twitch cuando no sirve y se enciende al volver.
+   - **4. Tiempo y enfriamiento:** cuánto dura y cuánto hay que esperar para repetirlo. Al acabar vuelven tu color, tu pelo, tu pose o tu modelo. Con **Sin límite**, el cambio se queda hasta que lo quites.
    - **Ver en el avatar mientras edito** enseña cada cambio al momento, también en OBS. Apágalo si estás en directo.
 5. Usa **Probar** en cualquier regla para verificarla antes del stream. Mientras un cambio está puesto, su tarjeta enseña el tiempo que queda y el botón **Quitar**. Revisa el **Registro en vivo de Twitch** abajo.
 
-> Nota: Los **Canjes de Puntos del Canal** requieren una cuenta de Twitch Afiliado o Partner. Los **Comandos de Chat (`!comando`)** funcionan en cualquier canal incluso sin iniciar sesión OAuth.
+### Canjes: créalos y cámbialos sin abrir Twitch
+
+En **Twitch → Canjes** ves todos los canjes de tu canal.
+
+- **`+ Nuevo canje`:** ponle nombre, precio, color, descripción y límites. Al crearlo, eliges qué hace.
+- **Interruptor:** lo enciende o lo apaga en Twitch. Apagado, tus espectadores no lo ven.
+- **Cambiar qué hace**, **Editar** y **Eliminar** están en cada canje.
+- **Busca, filtra y ordena:** los activos, los desactivados, los que no hacen nada, los que sirven en 3D o en 2D, por nombre o por precio.
+- **Apagar los que no sirven según uses 3D o 2D** viene activado. Los que apagas tú se quedan apagados.
+- **Los que tienen 🔒** los creaste en la página de Twitch, y Twitch no deja que otro programa los cambie. Con **Editar** o **Eliminar** puedes abrirlos en Twitch o **Pasarlo a VRM Tracker**: eliminas el de Twitch y el programa crea uno igual al momento, que sigue haciendo lo mismo.
+- **Permiso:** si ya habías iniciado sesión con una versión anterior, pulsa **Dar permiso en Twitch** la primera vez. Hace falta para crear y cambiar canjes.
+- La imagen de un canje solo se puede poner en la página de Twitch.
+
+### Lanzador: sin Twitch ni internet
+
+En **Twitch → Lanzador** pones en marcha cualquier regla con un clic, estés o no en directo.
+
+- **`+ Nuevo botón`** crea uno solo para ti, por ejemplo un sonido o una lluvia de imágenes.
+- Con **✏** cambias lo que hace y le pones una tecla. Funciona también con un juego delante.
+- Abajo está la dirección de la **Pantalla de canjes** para OBS.
+
+> Nota: Los **Canjes de Puntos del Canal** requieren una cuenta de Twitch Afiliado o Partner. Los **Comandos de Chat (`!comando`)** funcionan en cualquier canal incluso sin iniciar sesión, y el **Lanzador** no necesita ni canal.
 >
 > Los bailes que lanza el chat se ignoran en modo PNGTuber 2D. Si tienes oculta la ventana del avatar, el baile sale solo por OBS.
 
@@ -249,6 +285,9 @@ Conecta tu canal para que tus espectadores activen bailes, expresiones y poses, 
 - **El pelo atraviesa el pecho:** asegúrate de tener activada la casilla *Activar física de cabello y ropa* en **Apariencia → Poses y Posición**.
 - **Mi vídeo de fondo no se abre:** los MP4 (H.264) funcionan en todos los equipos. Algunos WebM (VP8 y VP9) necesitan un complemento gratuito de Microsoft: la pestaña **Fondo** enseña un botón para conseguirlo.
 - **OBS ya no sale transparente:** tienes un fondo puesto. Apaga **En OBS** en **Apariencia → Fondo**.
+- **No puedo crear canjes:** Twitch solo da puntos del canal a afiliados y socios; mientras tanto, usa comandos de chat o el **Lanzador**. Si ya tienes puntos, pulsa **Dar permiso en Twitch** en **Twitch → Canjes**.
+- **La imagen o el sonido de un canje no sale en OBS:** añade la **Pantalla de canjes** como fuente de navegador (apartado 8) y comprueba que la salida OBS está activa.
+- **No lee los mensajes en voz alta:** el canje tiene que pedir un texto al espectador. Se activa en **Twitch → Canjes → Editar → El espectador tiene que escribir algo**.
 - **No aparecen mis canjes en Twitch:** verifica que hayas iniciado sesión con el botón morado **Iniciar sesión con Twitch** y pulsa **Actualizar canjes**.
 
 ---
