@@ -81,13 +81,13 @@ jobs:
             ].join("\n");
 
             const fields = [];
-            let embedTitle = `🚀 VRM Tracker v${version}`;
+            let embedTitle = `🚀 PIM Tracker v${version}`;
 
             if (notes && notes.languages) {
               const order = langChoice === "all" ? ["es", "en", "ja", "zh"] : [langChoice];
               if (order.length === 1 && notes.languages[order[0]]) {
                 const d = notes.languages[order[0]];
-                embedTitle = `🚀 ${d.title || `VRM Tracker v${version}`}`;
+                embedTitle = `🚀 ${d.title || `PIM Tracker v${version}`}`;
                 if (d.added && d.added.length) {
                   fields.push({ name: "✨ Nuevo / Added", value: d.added.map(x => `• ${x}`).join("\n").slice(0, 1020), inline: false });
                 }
@@ -114,14 +114,14 @@ jobs:
               thumbnail: { url: logoUrl },
               fields,
               footer: {
-                text: `VRM Tracker v${version} • Windows 10/11 Portable • by pmnk`,
+                text: `PIM Tracker v${version} • Windows 10/11 Portable • by pmnk`,
                 icon_url: logoUrl
               },
               timestamp: new Date().toISOString()
             };
 
             const payload = {
-              username: "VRM Tracker",
+              username: "PIM Tracker",
               avatar_url: logoUrl,
               allowed_mentions: { parse: [] },
               embeds: [embed]

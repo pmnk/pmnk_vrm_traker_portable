@@ -1,11 +1,13 @@
-# VRM Tracker — Manual de Usuario (Edición Portable)
+# PIM Tracker — Manual de Usuario (Edición Portable)
+
+> **PIM Tracker es el nuevo nombre de VRM Tracker** desde la versión 0.2.7. Es el mismo programa, y conserva tus ajustes. El archivo todavía se llama `vrm_traker.exe`.
 
 > 🌐 **Idioma / Language:** **Español** · [English](docs/MANUAL.en.md) · [日本語](docs/MANUAL.ja.md) · [简体中文](docs/MANUAL.zh.md)  
 > Creado por **pmnk** • Twitch: [twitch.tv/thepmnk](https://www.twitch.tv/thepmnk)  
 > Web oficial: [pmnkvt.com](https://pmnkvt.com) • Descargas portables: [github.com/pmnk/pmnk_vrm_traker_portable](https://github.com/pmnk/pmnk_vrm_traker_portable)  
 > Guía visual con capturas: **[pmnkvt.com/guide](https://pmnkvt.com/guide?lang=es)**
 
-**VRM Tracker** es una aplicación nativa de escritorio para **Windows 10/11** escrita en Rust que te permite animar **avatares 3D `.vrm`** (VRM 0.x y VRM 1.0), **avatares 2D por capas `.pmnk`** hechos con PIM RIG2D y **PNGTubers por micrófono** (PNG, GIF, WebP y secuencias de frames), **100% autónoma** (sin instalar Python, Unity ni librerías externas). Todos los trackers (cámara, manos, seguimiento por ratón y física) inician **desactivados por defecto** para que actives únicamente lo que quieras usar.
+**PIM Tracker** es una aplicación nativa de escritorio para **Windows 10/11** escrita en Rust que te permite animar **avatares 3D `.vrm`** (VRM 0.x y VRM 1.0), **avatares 2D por capas `.pmnk`** hechos con PIM RIG2D y **PNGTubers por micrófono** (PNG, GIF, WebP y secuencias de frames), **100% autónoma** (sin instalar Python, Unity ni librerías externas). Todos los trackers (cámara, manos, seguimiento por ratón y física) inician **desactivados por defecto** para que actives únicamente lo que quieras usar.
 
 ---
 
@@ -14,7 +16,7 @@
 1. [Descarga, instalación y actualizaciones](#1-descarga-instalación-y-actualizaciones)
 2. [Inicio rápido y controles de la ventana 3D](#2-inicio-rápido-y-controles-de-la-ventana-3d)
 3. [Avatares: 3D (.vrm), 2D (.pmnk) y PNGTuber](#3-avatares-3d-vrm-2d-pmnk-y-pngtuber)
-4. [Cámara IA, guía por ratón, teléfono Wi-Fi y micrófono](#4-cámara-ia-guía-por-ratón-teléfono-wi-fi-y-micrófono)
+4. [Cámara IA, guía por ratón, teléfono y micrófono](#4-cámara-ia-guía-por-ratón-teléfono-y-micrófono)
 5. [Seguimiento de manos 3D y bailes (.vrma)](#5-seguimiento-de-manos-3d-y-bailes-vrma)
 6. [Apariencia, poses y física del cabello (SpringBone)](#6-apariencia-poses-y-física-del-cabello-springbone)
 7. [Expresiones faciales y atajos globales](#7-expresiones-faciales-y-atajos-globales)
@@ -28,7 +30,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.2.6-portable.zip`** desde el repositorio portable.
+1. Descarga **`VRM-Traker-v0.2.7-portable.zip`** desde el repositorio portable.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -56,9 +58,11 @@
 
 ## 2. Inicio rápido y controles de la ventana 3D
 
-Al abrir **VRM Tracker** verás dos ventanas:
+Al abrir **PIM Tracker** verás dos ventanas:
 - **Panel de Control:** se abre a pantalla completa; desde **Inicio** puedes activar/apagar en 1 clic tu avatar, cámara, micrófono, salida OBS, Twitch y poses rápidas.
 - **Barra de arriba:** arrástrala para mover la ventana. A la derecha se cambia el idioma, junto a los botones de minimizar, maximizar y cerrar.
+- **Cómo funciona:** cada parte del menú tiene este botón arriba, al lado del idioma. Enseña tres pasos cortos para usarla y un enlace a la [guía completa](https://pmnkvt.com/guide). Al principio sale abierto; ciérralo y no vuelve a salir hasta que lo pulses.
+- **Tema:** en **Ajustes → Tema** eliges los colores del panel y de la barra del avatar: Neón, Negro puro, Menta, Atardecer, Sakura o Claro. En **Mi tema** pones dos colores y un fondo claro u oscuro, y el programa ajusta los demás para que todo se lea. **Copiar código** guarda tu tema en un texto corto: quien lo pegue tendrá tus colores. Tu personaje y OBS no cambian.
 - **Ventana del Avatar (3D):** ventana flotante independiente lista para usar en tu escritorio o capturar en OBS *(por defecto NO se superpone sobre otras ventanas; puedes activar «Siempre encima» si lo deseas en **Apariencia → Ventana**)*. Con dos monitores se abre en el otro, para que el panel no la tape.
 
 ### Controles con el ratón sobre la ventana del avatar
@@ -82,8 +86,10 @@ Cada tipo tiene su pestaña y recuerda lo que usabas. Mirar una pestaña no camb
 ### Avatares 3D (`.vrm`)
 1. Abre **Avatares → 3D (.vrm)**.
 2. Pulsa **`+ Añadir avatares .vrm...`** o arrastra uno o varios archivos `.vrm` a la ventana.
-3. **Sin duplicar archivos:** VRM Tracker guarda únicamente la ruta original de cada archivo y extrae su miniatura automáticamente.
+3. **Sin duplicar archivos:** PIM Tracker guarda únicamente la ruta original de cada archivo y extrae su miniatura automáticamente.
 4. Cambia entre vista **Tarjetas** o **Lista**, busca por nombre o creador y haz clic en **Usar** para cambiar de personaje al instante.
+
+> **El programa enseña lo que sirve con tu avatar.** Con un 2D o un PNGTuber no salen las manos, los bailes, las poses, la física del pelo ni la iluminación 3D: una nota pequeña dice qué es solo de 3D. Todo vuelve al poner un `.vrm`, y tus ajustes se conservan.
 
 ### Avatares 2D por capas (`.pmnk`)
 Son dibujos con movimiento, hechos con **PIM RIG2D**, mi otro programa gratuito: [pmnkvt.com/rig2d](https://pmnkvt.com/rig2d).
@@ -91,7 +97,9 @@ Son dibujos con movimiento, hechos con **PIM RIG2D**, mi otro programa gratuito:
 2. **Se mueve con** la **Cámara**, con el **Ratón** o con los dos: manda la cámara mientras vea tu cara. La boca sigue también al micrófono.
 3. **Expresiones:** Normal, Feliz, Enfado, Triste y Sorpresa. Ponlas con un clic, con una tecla o con un canje de Twitch. Con la cámara, también tus gestos mueven la cara.
 4. **Tamaño y movimiento:** ajusta el tamaño, céntralo y elige si respira o se oscurece en silencio.
-5. **Datos del modelo** enseña quién lo dibujó y qué permite hacer con él. Si lo guardas otra vez en PIM RIG2D, aquí se actualiza solo.
+5. **Acciones de este modelo:** si quien lo hizo añadió las suyas en el modo Avanzado de PIM RIG2D, salen con su nombre. Púlsalas para ponerlas o quitarlas, o déjalas a medias con el deslizador.
+6. **Colores:** en **Apariencia → Colores** cambias el pelo, los ojos, la piel, la cara o la ropa, cada uno por su lado, o todo a la vez. Se guarda para ese modelo y su archivo no se modifica.
+7. **Datos del modelo** enseña quién lo dibujó y qué permite hacer con él. Si lo guardas otra vez en PIM RIG2D, aquí se actualiza solo.
 
 ### Modo PNGTuber (reactivo por micrófono)
 Ideal si usas uno o varios PNGs sin cámara ni modelo 3D:
@@ -100,10 +108,11 @@ Ideal si usas uno o varios PNGs sin cámara ni modelo 3D:
 3. **Secuencias de PNGs al hablar:** agrega 2 o más imágenes ordenadas (o arrastra 3+ imágenes a la ventana) y elige entre **Ciclo animado (FPS)** o **Por volumen del micrófono** (silencio → suave → fuerte / gritando).
 4. **Física 2D por voz:** rebote vertical al empezar a hablar, *Squash & Stretch*, respiración suave, temblor al gritar, atenuación en silencio (estilo Discord Reactive) e inclinación opcional hacia el ratón.
 5. **Estados, atajos y Twitch:** crea perfiles y estados ilimitados con teclas globales propias, salida transparente OBS a 60 FPS en 2do plano y canjes de Twitch (incluso para cambiar temporalmente de 3D a un PNGTuber meme y volver solo).
+6. **Colores:** en **Apariencia → Colores** cambias el brillo, la saturación o el tono de todas las imágenes del perfil. Tus archivos no se modifican.
 
 ---
 
-## 4. Cámara IA, guía por ratón, teléfono Wi-Fi y micrófono
+## 4. Cámara IA, guía por ratón, teléfono y micrófono
 
 ### Cámara y seguimiento facial (IA 478 puntos)
 - Ve a **Cámara y Voz → Cámara**, elige tu webcam y pulsa **Encender cámara**.
@@ -122,18 +131,19 @@ Ideal si usas uno o varios PNGs sin cámara ni modelo 3D:
 - Si apagas la cámara o no se detecta tu rostro y activas la opción **Seguir el ratón con la cabeza (cuando la cámara está apagada)** (desactivada por defecto en instalaciones limpias), el avatar girará suavemente la cabeza hacia donde muevas el cursor en pantalla.
 
 ### Usar el teléfono como cámara
-Tu teléfono puede hacer de webcam: mueve la cara, los brazos y las manos del personaje. La imagen va directa a tu PC por el Wi-Fi, sin pasar por internet.
+Tu teléfono puede hacer de webcam: mueve la cara, los brazos y las manos del personaje. La imagen va directa a tu PC, por tu red o por el cable USB, sin pasar por internet.
 
-1. En el PC, ve a **Cámara y Voz → Teléfono Wi-Fi** y pulsa **Conectar teléfono**. Verás cuatro cifras y la IP de tu PC.
-2. En un teléfono con Android 8 o posterior, instala la app **VRM Tracker Cámara** desde [pmnkvt.com/phone](https://pmnkvt.com/phone) o con el código QR del programa. La app solo conecta la cámara: sin VRM Tracker abierto en el PC no hace nada.
-3. Con los dos en el mismo Wi-Fi, abre la app y escribe las cuatro cifras. Solo las pide la primera vez.
+1. En el PC, ve a **Cámara y Voz → Teléfono** y pulsa **Conectar teléfono**. Verás cuatro cifras y la IP de tu PC.
+2. En un teléfono con Android 8 o posterior, instala la app **PIM Tracker Cámara** desde [pmnkvt.com/phone](https://pmnkvt.com/phone) o con el código QR del programa. La app solo conecta la cámara: sin PIM Tracker abierto en el PC no hace nada.
+3. Conecta el teléfono al Wi-Fi del mismo router que tu PC. El PC puede ir por cable de red. Abre la app y escribe las cuatro cifras: solo las pide la primera vez.
 4. Apoya el teléfono frente a ti, a la altura de la cara, y deja la app abierta.
 
 - **Botones de la app:** **Solo malla** oculta tu imagen en el teléfono y deja las líneas de la cara, los brazos y las manos. **Cambiar** pasa de la cámara frontal a la trasera. **Oscurecer** deja la pantalla casi negra mientras la cámara sigue. El botón del **globo** cambia el idioma de la app: español, inglés, japonés o chino.
+- **Por cable USB, sin Wi-Fi:** toca **Usar el cable USB** en la app y sigue los pasos. El teléfono comparte su Internet con el PC por el cable, y la app encuentra el PC por ahí. Si lo enchufas con la cámara en marcha, se pasa sola al cable. Con el Wi-Fi del teléfono apagado, el PC puede gastar tus datos móviles.
 - **iPhone o sin instalar la app:** en el programa, abre **iPhone o sin instalar la app: usar el navegador** y apunta a ese código QR. El navegador avisará de que la conexión no es privada. Es normal: el certificado lo crea tu propio PC.
 - **¿Vas a enseñar el panel en un directo?** Pulsa **Ocultar IP**, junto a la IP: sale como `x.x.x.x` en todo el programa y se tapa el código QR que la lleva dentro. El teléfono se conecta igual, y **Copiar** sigue copiando la IP real.
-- **¿No encuentra el PC?** Toca **Escribir la IP del PC** en la app. Si la IP está oculta, pulsa antes **Mostrar IP**. Si Windows pregunta si VRM Tracker puede usar la red, pulsa **Permitir**. Comprueba también que el teléfono no esté en una red de invitados.
-- **Si ya usas una app de captura facial** (**iFacialMocap** o **Waidayo**): elígela en **App / Protocolo**, en la segunda tarjeta, pulsa **Activar conexión Wi-Fi** y escribe en la app la IP que sale ahí. En iFacialMocap va en **Destination IP address**, sin el puerto; también puedes escribir en el panel la IP del teléfono. La app envía solo los gestos de la cara. Si algo falla, el panel dice por qué.
+- **¿No encuentra el PC?** Si Windows pregunta si PIM Tracker puede usar la red, pulsa **Permitir**. Si en el panel sale un aviso rojo, Windows está bloqueando la conexión: el botón del aviso abre la lista donde se marca el permiso. Comprueba que el teléfono no esté en una red de invitados. Si sigue igual, toca **Escribir la IP del PC** en la app; el panel enseña una IP por cada conexión del PC (cable, Wi-Fi o USB). Si están ocultas, pulsa antes **Mostrar IP**.
+- **Si ya usas una app de captura facial** (**iFacialMocap** o **Waidayo**): elígela en **App / Protocolo**, en la segunda tarjeta, pulsa **Activar conexión** y escribe en la app la IP que sale ahí. En iFacialMocap va en **Destination IP address**, sin el puerto; también puedes escribir en el panel la IP del teléfono. La app envía solo los gestos de la cara. Si algo falla, el panel dice por qué.
 - Las apps que añaden una cámara a Windows, como **Iriun** o **Camo**, y la cámara virtual de OBS se eligen en la pestaña **Cámara**.
 
 ### Micrófono y Lip-Sync (vocales A/I/U/E/O)
@@ -145,7 +155,7 @@ Tu teléfono puede hacer de webcam: mueve la cara, los brazos y las manos del pe
 ## 5. Seguimiento de manos 3D y bailes (.vrma)
 
 ### Modos de manos (**Manos y Bailes → Tracking de Manos**)
-- **Teclado + Ratón:** muestra un teclado y un ratón 3D frente al avatar en las poses **De pie relajado**, **Sentado (escritorio)** y **Sentado descansando**. Al escribir, cada tecla la pulsa el dedo que le toca y se ilumina; con el ratón, los dedos índice y medio pulsan los botones. El teclado tiene 61 teclas y sigue la posición de las tuyas, así que vale para cualquier idioma, con la Ñ incluida. Las teclas F1 – F12, el teclado numérico y las flechas también mueven las manos. Puedes ajustar la altura, la distancia, la inclinación y, por separado, el tamaño del teclado y del ratón. En **Cámara y Voz → Teléfono Wi-Fi** eliges si te siguen el teclado, el ratón o un **mando compatible con Xbox**.
+- **Teclado + Ratón:** muestra un teclado y un ratón 3D frente al avatar en las poses **De pie relajado**, **Sentado (escritorio)** y **Sentado descansando**. Al escribir, cada tecla la pulsa el dedo que le toca y se ilumina; con el ratón, los dedos índice y medio pulsan los botones. El teclado tiene 61 teclas y sigue la posición de las tuyas, así que vale para cualquier idioma, con la Ñ incluida. Las teclas F1 – F12, el teclado numérico y las flechas también mueven las manos. Puedes ajustar la altura, la distancia, la inclinación y, por separado, el tamaño del teclado y del ratón. En **Cámara y Voz → Teléfono** eliges si te siguen el teclado, el ratón o un **mando compatible con Xbox**.
 - **Mando:** al conectar un mando compatible con Xbox, el avatar deja el teclado y el ratón y sujeta un mando 3D: mueve los sticks y pulsa los botones y gatillos contigo. Al desconectarlo, vuelven el teclado y el ratón. Ajusta su tamaño (0.8x – 1.4x), altura, distancia e inclinación en **Manos y Bailes**. Se ve en las mismas poses que el teclado, y no durante los bailes. Un mando de PlayStation o Switch necesita un programa que lo haga pasar por Xbox.
 - **Vista manos:** un recuadro en una esquina enseña las manos desde arriba, con el teclado o el mando, mientras tu personaje sigue de frente. También sale en OBS. Enciéndela en la barra del avatar o en **Apariencia → Poses y Posición → Manos vistas desde arriba → Encima del personaje**, donde eliges la esquina y el tamaño (25 – 70 %). Viene apagada, y se oculta en los bailes y en las poses sin teclado ni mando.
   - **Acércala o aléjala** (50 – 300 %) con la rueda del ratón sobre el recuadro. Con la imagen acercada, arrastra para elegir qué parte se ve. El teclado y el mando guardan cada uno su medida, y también tienes los deslizadores en **Apariencia → Poses y Posición** y en el botón **Cámara** de la barra del avatar.
@@ -161,7 +171,7 @@ Tu teléfono puede hacer de webcam: mueve la cara, los brazos y las manos del pe
 ### Bailes rítmicos y animaciones `.vrma` (**Manos y Bailes → Bailes y Animaciones**)
 - Incluye **8 bailes grabados a personas reales:** Macarena, Salsa, Twist, Cabbage Patch, Charlestón, Baile de los pajaritos, Danza india y Danza libre. Ajusta su **Velocidad** (0.5× – 1.5×), su **Energía del baile** y si se repiten en bucle.
 - Si tenías reglas de Twitch con los bailes de la 0.2.4 o anteriores, siguen funcionando: cada una lanza ahora uno de estos.
-- **Biblioteca `.vrma` y renombrado:** pulsa **`+ Añadir animaciones .vrma...`** (o arrastra un `.vrma` a la ventana). Al importar, VRM Tracker te pide un **nombre personalizado** (proponiendo el nombre del archivo en lugar del genérico `"Animation"`) y además puedes pulsar **Renombrar** en cualquier baile guardado. Tus bailes aparecen directamente en la cuadrícula **Tus bailes personalizados (.vrma)** y en el selector **Bailar** de Twitch.
+- **Biblioteca `.vrma` y renombrado:** pulsa **`+ Añadir animaciones .vrma...`** (o arrastra un `.vrma` a la ventana). Al importar, PIM Tracker te pide un **nombre personalizado** (proponiendo el nombre del archivo en lugar del genérico `"Animation"`) y además puedes pulsar **Renombrar** en cualquier baile guardado. Tus bailes aparecen directamente en la cuadrícula **Tus bailes personalizados (.vrma)** y en el selector **Bailar** de Twitch.
 - **Posición de cámara al bailar:** configura una posición por defecto para todos los bailes o una específica por cada baile (*Cuerpo completo*, *Plano medio*, *Rostro* o *Posición personalizada* con **Capturar posición actual**). Al iniciar el baile, la cámara se mueve suavemente y al terminar **regresa a tu posición original**.
 - Al abrir el programa **nunca arranca bailando** aunque hayas dejado un baile activo al cerrar.
 
@@ -169,14 +179,15 @@ Tu teléfono puede hacer de webcam: mueve la cara, los brazos y las manos del pe
 
 ## 6. Apariencia, poses y física del cabello (SpringBone)
 
-En la pestaña **Apariencia** encontrarás 7 sub-secciones:
-- **Iluminación y Colores:** 4 estilos rápidos (*Anime Natural*, *Cálido*, *Neón Gamer*, *Suave Pastel*) más controles de luz principal, relleno, sombras toon, brillo de bordes, sombra en el suelo, exposición y saturación.
-- **Ojos y Texturas:** cambia los ojos, la cara, el pelo, la piel o la ropa de tu modelo. Se guarda por separado para cada modelo y tu archivo `.vrm` no se modifica.
+La sección **Apariencia** enseña las pestañas que sirven con tu avatar:
+- **Iluminación** (solo 3D): 4 estilos rápidos (*Anime Natural*, *Cálido*, *Neón Gamer*, *Suave Pastel*) más controles de luz principal, relleno, sombras toon, brillo de bordes, sombra en el suelo, exposición y saturación.
+- **Ojos y Texturas** (solo 3D): cambia los ojos, la cara, el pelo, la piel o la ropa de tu modelo. Se guarda por separado para cada modelo y tu archivo `.vrm` no se modifica.
   - **Resplandor** (`0 – 1.5`) enciende una luz propia con un halo, ideal para los ojos, que también puede subir y bajar sola. **Brillo**, **Saturación** y **Teñir** cambian el color.
   - **Texturas:** pulsa **Guardar textura…** para sacar el dibujo en PNG, píntalo en tu programa y cárgalo con **Cambiar imagen…** (PNG, JPG o WebP). No muevas después ese archivo: el programa lo lee desde donde lo guardaste.
   - **Nombre:** ponle uno a una textura (por ejemplo «Mechas») para elegirla en los canjes de Twitch. Las que se llaman igual cambian juntas, también en otros modelos.
   - **Quitar con el canje «Dejar calvo»:** aparece en las texturas del pelo. Desmárcalo si esa textura es un gorro, unas orejas o un adorno.
   - **Restablecer todo el modelo** le devuelve su aspecto original.
+- **Colores** (2D y PNGTuber): brillo, saturación y tinte del dibujo, como se explica en el apartado 3.
 - **Fondo:** pon algo detrás de tu personaje. El modelo 3D y la imagen 2D llevan cada uno el suyo.
   - **Elige uno de los 8 incluidos** o carga el tuyo con **Añadir archivo…**, o arrastrándolo a esta pestaña. No muevas después ese archivo: el programa lo lee desde donde está.
   - **Formatos:** imágenes PNG, JPG, WebP, BMP y HDR; GIF y WebP animados; y vídeos MP4, MOV, MKV, WebM, WMV y AVI, sin sonido. Solo en 3D, también fotos y vídeos de 360° y escenas GLB o glTF.
@@ -189,12 +200,13 @@ En la pestaña **Apariencia** encontrarás 7 sub-secciones:
   - **Ojo de pez** tiene tres formas: redondo con fondo negro, redondo solo con el aro, o toda la ventana. En OBS, el fondo negro tapa lo que haya detrás; con **Redondo, solo el aro** se sigue viendo.
   - Los demás: **Cámara en mano**, **Bordes oscuros**, **Colores separados**, **Ensueño**, **Bajo el agua**, **Cinta VHS**, **Interferencias**, **Píxeles**, **Cómic**, **Blanco y negro** y **Cine antiguo**.
   - También puedes ponerlos como canje de Twitch, para que duren solo un rato.
-- **Poses y Posición:** 5 poses predefinidas, controles finos de cámara 3D y el motor opcional de **Física del cabello y ropa (SpringBone + Colisiones)**:
+- **Posición** (2D y PNGTuber): tamaño y sitio del dibujo en la ventana y en OBS.
+- **Poses y Posición** (solo 3D): 5 poses predefinidas, controles finos de cámara 3D y el motor opcional de **Física del cabello y ropa (SpringBone + Colisiones)**:
   - Compatible con **VRM 0.x** (`secondaryAnimation`) y **VRM 1.0** (`VRMC_springBone`).
   - Utiliza los colisionadores del cuerpo del VRM junto con colisionadores anatómicos suaves de torso, cuello y hombros para evitar que el pelo atraviese el cuerpo.
   - Puedes activarlo/desactivarlo cuando quieras y regular su suavidad (`0.25 – 1.80`).
 - **Ventana:** modo siempre visible, sin bordes, fondo transparente, bloqueo de clics (*click-through*) y tamaños rápidos.
-- **Salida OBS:** transmisión limpia sin botones ni bordes (detallada en la sección 8).
+- La salida a OBS tiene ahora su propia sección en el menú: **OBS** (apartado 8).
 
 ---
 
@@ -212,19 +224,20 @@ En la pestaña **Expresiones**:
 
 ## 8. Salida limpia para OBS Studio y Discord
 
-Si quieres capturar **únicamente el avatar 3D** sin que aparezcan botones, barras ni el panel de control:
+Si quieres capturar **únicamente el avatar**, sea 3D, 2D o PNGTuber, sin que aparezcan botones, barras ni el panel de control:
 
-1. Ve a **Apariencia → Salida OBS**.
+1. Abre **OBS** en el menú. Ahí están las tres direcciones: el personaje, la pantalla de canjes y las manos.
 2. Elige el modo de fondo:
    - **Fondo transparente real (PNG alfa):** ideal para superponer sobre tu juego en OBS sin usar filtro Chroma Key.
    - **MJPEG ultrarrápido:** con opción de fondo verde Chroma Key (`#00FF00`) para máxima fluidez.
    - Si tienes un fondo puesto en **Apariencia → Fondo**, OBS recibe al personaje con él. Apaga allí **En OBS** para volver a la transparencia.
 3. Pulsa **Activar salida limpia OBS** y haz clic en **Copiar URL** (`http://127.0.0.1:18765/obs`).
 4. En **OBS Studio**, añade una **Fuente de Navegador**, pega la URL y ajusta el ancho/alto a tu gusto.
-5. **Puedes ocultar o minimizar la ventana del avatar sin pausar OBS:** VRM Tracker cambia automáticamente a renderizado GPU fuera de pantalla (FBO) para que la señal de OBS siga fluida sin interrupciones.
+5. **Puedes ocultar o minimizar la ventana del avatar sin pausar OBS:** PIM Tracker cambia automáticamente a renderizado GPU fuera de pantalla (FBO) para que la señal de OBS siga fluida sin interrupciones.
 6. *(Opcional)* **Las manos en otra fuente:** en **Manos vistas desde arriba** elige **Aparte, en OBS**, copia su dirección (`http://127.0.0.1:18765/hands`) y añade otra **Fuente de Navegador** de 800 × 600. El personaje sigue saliendo por la suya, ya sin el recuadro. Quita **Con fondo y marco** si quieres solo las manos y el teclado o el mando, sin nada detrás. Para acercarlas, abre **Cámara** en la barra del avatar: aparece un recuadro que solo ves tú. Durante los bailes y en modo 2D no se ven.
-7. *(Opcional)* **Imágenes, vídeos y sonidos de tus canjes:** en **Twitch → Lanzador**, copia la dirección de la **Pantalla de canjes** (`http://127.0.0.1:18765/screen`) y añade otra **Fuente de Navegador** con el tamaño de tu escena (por ejemplo, 1920 × 1080), encima de todo. Para oír los sonidos por OBS, marca **Controlar audio vía OBS**.
-8. *(Opcional)* Para usarlo en **Discord, Zoom o Meet**, pulsa **Iniciar cámara virtual** dentro de OBS.
+7. *(Opcional)* **Imágenes, vídeos y sonidos de tus canjes:** en **OBS → Pantalla de canjes**, copia la dirección de la **Pantalla de canjes** (`http://127.0.0.1:18765/screen`) y añade otra **Fuente de Navegador** con el tamaño de tu escena (por ejemplo, 1920 × 1080), encima de todo. Para oír los sonidos por OBS, marca **Controlar audio vía OBS**.
+8. **¿Capturabas la ventana del avatar por su título?** Se llama «PIM Tracker» desde la 0.2.7: vuelve a elegirla una vez en OBS.
+9. *(Opcional)* Para usarlo en **Discord, Zoom o Meet**, pulsa **Iniciar cámara virtual** dentro de OBS.
 
 ---
 
@@ -235,8 +248,8 @@ Conecta tu canal para que tus espectadores activen bailes, expresiones, efectos 
 ### Reglas: qué hace cada canje o comando
 
 1. Ve a **Twitch → Reglas**.
-2. Pulsa **Iniciar sesión con Twitch**: se abrirá tu navegador para autorizar **VRM Tracker** en 1 clic (no necesitas crear apps ni configurar Client ID manualmente).
-3. Al autorizar, VRM Tracker se conecta automáticamente a **EventSub** (canjes de Puntos del Canal) y al **Chat**, y carga la lista de tus recompensas activas.
+2. Pulsa **Iniciar sesión con Twitch**: se abrirá tu navegador para autorizar **PIM Tracker** en 1 clic (no necesitas crear apps ni configurar Client ID manualmente).
+3. Al autorizar, PIM Tracker se conecta automáticamente a **EventSub** (canjes de Puntos del Canal) y al **Chat**, y carga la lista de tus recompensas activas.
 4. Pulsa **`+ Nueva regla de Twitch`** para abrir el **Asistente paso a paso**:
    - **1. ¿Cómo se activa?** Con un **Canje de Puntos del Canal** (elígelo de la lista), con un **Comando de Chat** (ej. `!macarena`) o con un **Botón o tecla**, sin Twitch. Cualquiera de ellos puede tener además su propia tecla.
    - **2. ¿Qué hará el avatar?** Toca una casilla:
@@ -263,7 +276,7 @@ En **Twitch → Canjes** ves todos los canjes de tu canal.
 - **Cambiar qué hace**, **Editar** y **Eliminar** están en cada canje.
 - **Busca, filtra y ordena:** los activos, los desactivados, los que no hacen nada, los que sirven en 3D o en 2D, por nombre o por precio.
 - **Apagar los que no sirven según uses 3D o 2D** viene activado. Los que apagas tú se quedan apagados.
-- **Los que tienen 🔒** los creaste en la página de Twitch, y Twitch no deja que otro programa los cambie. Con **Editar** o **Eliminar** puedes abrirlos en Twitch o **Pasarlo a VRM Tracker**: eliminas el de Twitch y el programa crea uno igual al momento, que sigue haciendo lo mismo.
+- **Los que tienen 🔒** los creaste en la página de Twitch, y Twitch no deja que otro programa los cambie. Con **Editar** o **Eliminar** puedes abrirlos en Twitch o **Pasarlo a PIM Tracker**: eliminas el de Twitch y el programa crea uno igual al momento, que sigue haciendo lo mismo.
 - **Permiso:** si ya habías iniciado sesión con una versión anterior, pulsa **Dar permiso en Twitch** la primera vez. Hace falta para crear y cambiar canjes.
 - La imagen de un canje solo se puede poner en la página de Twitch.
 
@@ -295,6 +308,7 @@ En **Twitch → Lanzador** pones en marcha cualquier regla con un clic, estés o
 - **El parpadeo tiembla o se queda cerrado (gafas / poca luz):** desactiva *Seguimiento de ojos por cámara* en **Cámara y Voz → Cámara** para usar parpadeo automático.
 - **El pelo atraviesa el pecho:** asegúrate de tener activada la casilla *Activar física de cabello y ropa* en **Apariencia → Poses y Posición**.
 - **Mi vídeo de fondo no se abre:** los MP4 (H.264) funcionan en todos los equipos. Algunos WebM (VP8 y VP9) necesitan un complemento gratuito de Microsoft: la pestaña **Fondo** enseña un botón para conseguirlo.
+- **No encuentro las manos, los bailes o la iluminación:** son solo para avatares 3D. Vuelven al poner un `.vrm`.
 - **OBS ya no sale transparente:** tienes un fondo puesto. Apaga **En OBS** en **Apariencia → Fondo**.
 - **No puedo crear canjes:** Twitch solo da puntos del canal a afiliados y socios; mientras tanto, usa comandos de chat o el **Lanzador**. Si ya tienes puntos, pulsa **Dar permiso en Twitch** en **Twitch → Canjes**.
 - **La imagen o el sonido de un canje no sale en OBS:** añade la **Pantalla de canjes** como fuente de navegador (apartado 8) y comprueba que la salida OBS está activa.
@@ -303,4 +317,4 @@ En **Twitch → Lanzador** pones en marcha cualquier regla con un clic, estés o
 
 ---
 
-*VRM Tracker — Desarrollado por **pmnk** ([twitch.tv/thepmnk](https://www.twitch.tv/thepmnk))*
+*PIM Tracker — Desarrollado por **pmnk** ([twitch.tv/thepmnk](https://www.twitch.tv/thepmnk))*
