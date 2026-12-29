@@ -1,10 +1,10 @@
 {
     "channel":  "stable",
-    "zip_file":  "VRM-Traker-v0.2.7-con-clave.zip",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.7-update.zip",
-    "published_at":  "2026-12-28T18:19:38-05:00",
+    "zip_file":  "VRM-Traker-v0.2.8-con-clave.zip",
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.8-update.zip",
+    "published_at":  "2026-12-28T21:16:23-05:00",
     "apk_file":  "VRM-Tracker-Camara.apk",
-    "version":  "0.2.7",
+    "version":  "0.2.8",
     "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
-    "notes":  "VRM Tracker ahora se llama PIM Tracker y conserva tus ajustes. El menú enseña solo lo que sirve con tu avatar (3D, 2D o PNGTuber), con un botón «Cómo funciona» en cada parte. Colores para el 2D, seis temas para el panel o el tuyo propio, OBS en su propia sección y teléfono también por cable USB. Si capturas la ventana del avatar por su título en OBS, vuelve a elegirla una vez."
+    "notes":  "Tu chat puede lanzarle cosas a tu avatar: tomates, tartas, slime, confeti… 22 a elegir o tu propia imagen, en 3D, 2D y PNG. Un contorno para que tu personaje resalte y 11 efectos nuevos; un canje puede juntar varios. El cuerpo se atraviesa menos, los dedos se quedan quietos si ocultas el teclado y el baile para al salir de su pestaña."
 }

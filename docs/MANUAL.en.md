@@ -13,7 +13,7 @@
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.2.7-portable.zip`** from the portable repository.
+1. Download **`VRM-Traker-v0.2.8-con-clave.zip`** from [pmnkvt.com](https://pmnkvt.com) or the portable repository. It has a password so antivirus does not block the download: **`pmnk123`**.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
@@ -112,6 +112,7 @@ Each kind has its own tab and remembers what you were using. Looking at a tab do
   - **Disabled:** relaxed hands matching your selected pose.
 - **Rhythmic Dances & `.vrma` (`Dances & Animations`):**
   - **8 built-in dances recorded from real people:** Macarena, Salsa, Twist, Cabbage Patch, Charleston, Chicken Dance, Indian Dance and Free Dance. Adjust their **Speed** (0.5× – 1.5×), their **Dance energy** and whether they loop.
+  - **A dance you start here stops when you leave the tab.** To keep it going while you use other parts of the app, start it from **Twitch → Launcher** or with a redeem.
   - Twitch rules that used the dances from 0.2.4 or earlier keep working: each one now starts one of these.
   - **Import & rename `.vrma` dances:** adding a `.vrma` file prompts you for a custom name (defaulting to the file name instead of generic `"Animation"`), and you can click **Rename** anytime on any saved dance.
   - **Automatic dance camera position:** configure a default or per-dance camera framing (*Full Body*, *Bust*, *Face*, or **Capture current position**). When the dance ends, the camera smoothly returns to your pre-dance position.
@@ -139,13 +140,14 @@ The **Appearance** section shows the tabs that work with your avatar:
   - **All around, 360°:** the photo or video surrounds the character and turns with the camera. In 3D scenes the floor is placed under the feet automatically; from here you turn, move or resize them.
   - **Window color:** what you see when there is no background. Green and blue help when capturing the window in OBS.
   - **A video does not open?** MP4 (H.264) works on every PC. Some WebM files (VP8 and VP9) need a free add-on from Microsoft: the tab shows a button to get it.
-- **Effects:** 12 camera effects. They show in the avatar window and in OBS, with the 3D model and with the 2D image.
+- **Effects:** the outline and 23 camera effects. They show in the avatar window and in OBS, with the 3D model and with the 2D image.
   - **Tap one to turn it on** and again to turn it off. You can combine several, and each has its own strength slider. **Remove all** turns them all off at once.
+  - **Outline** puts an edge around your character so it stands out. Choose its color or **Rainbow**, its **Thickness** and its **Glow**.
   - **Fisheye** has three shapes: round with black around it, round with just the ring, or the whole window. In OBS, the black covers whatever is behind; with **Round, ring only** it stays visible.
-  - The others: **Handheld camera**, **Dark edges**, **Split colors**, **Dreamy**, **Underwater**, **VHS tape**, **Glitch**, **Pixels**, **Comic**, **Black and white** and **Old film**.
+  - The others: **Handheld camera**, **Dark edges**, **Split colors**, **Dreamy**, **Underwater**, **VHS tape**, **Glitch**, **Pixels**, **Comic**, **Black and white**, **Old film**, **Rainbow**, **Neon**, **Pencil sketch**, **Thermal camera**, **Hologram**, **Rain on glass**, **Heartbeat**, **Swirl**, **Mirror**, **Kaleidoscope** and **Upside down**.
   - You can also use them as Twitch redeems, so they only last a while.
 - **Position** (2D and PNGTuber): size and place of the drawing in the window and in OBS.
-- **Poses & Hair/Cloth Physics (Optional, 3D only):** 5 preset poses plus native **VRM 0.x & 1.0 SpringBone physics + body colliders** (prevents hair from clipping through chest, neck, and shoulders). Toggle on/off and adjust smoothness (`0.25 – 1.80`) anytime in **Appearance → Poses & Framing**.
+- **Poses & Hair/Cloth Physics (Optional, 3D only):** 5 preset poses plus native **VRM 0.x & 1.0 SpringBone physics + body colliders** (when you open a model, the app measures the shape of its body so hair, clothes and arms go through it less). Toggle on/off and adjust smoothness (`0.25 – 1.80`) anytime in **Appearance → Poses & Framing**.
 - **Window:** always-on-top toggle, borderless, transparent background, click-through, and quick sizes.
 
 ---
@@ -189,7 +191,12 @@ Viewers can trigger dances, expressions, effects and poses, or transform your ch
      - **Change color or texture:** tap a whole part (hair, clothes, eyes…) or a single texture, which lights up on the avatar when you point at it. Then choose the color, how much it tints and the glow.
      - **Go bald:** removes all the hair. If a hat or a pair of ears goes with it, tap them to keep them.
      - **Stick out the tongue:** choose how it moves and how far it comes out. Works with VRoid Studio models and with models that include their own tongue gesture.
-     - **Camera effect:** any of the 12, with its strength.
+     - **Camera effect:** any of them, or several at once, with their strength.
+     - **Throw something:** your avatar takes the hit and looks surprised. Works with 3D, 2D and PNG.
+       - **22 to choose from:** the messy ones (tomato, egg, cream pie, snowball, water balloon), liquids in any color (water, slime, paint), the ones that bounce (rubber duck, flip-flop, toy hammer, ball, fish, paper ball, bone, coins, hearts, roses, stars), kisses, which stick, and confetti and heart rain.
+       - **Your own image:** use yours, ideally a PNG with a transparent background.
+       - You set how many, the size, how hard they hit, where they go, the volume and how long stains last.
+       - In OBS it shows inside your avatar’s source. The sound plays through your PC speakers.
      - **Read the message aloud:** a Windows voice reads what the viewer writes, with no internet and no cost, and the character moves its mouth. You choose the voice, volume, speed, pitch, maximum length and the words that are not read. Links are not read. The reward must ask for a text; with a command, it reads what comes after it.
      - **Show on screen:** an image, a GIF, a video or a sound on top of your OBS scene. You choose a fixed or random spot, the size, how many appear and how they come in. It needs the **Redeem screen** (section 8).
      - **Switch .vrm model:** pick another of your models by its portrait.

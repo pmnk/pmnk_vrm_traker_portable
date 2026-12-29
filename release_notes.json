@@ -1,78 +1,75 @@
 {
-  "version": "0.2.7",
-  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.2.7-portable.zip",
-  "banner_url": "https://pmnkvt.com/assets/screenshots/live/2d-colors.jpg",
+  "version": "0.2.8",
+  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.2.8-con-clave.zip",
+  "zip_password": "pmnk123",
+  "banner_url": "https://pmnkvt.com/assets/screenshots/live/throw.jpg",
   "languages": {
     "es": {
       "label": "🇪🇸 Español",
-      "title": "PIM Tracker v0.2.7: VRM Tracker cambia de nombre",
+      "title": "PIM Tracker v0.2.8: tu chat te lanza cosas",
       "added": [
-        "VRM Tracker ahora se llama PIM Tracker, porque ya no es solo para .vrm. Conserva tus ajustes.",
-        "El menú enseña solo lo que sirve con tu avatar: 3D, 2D o PNGTuber.",
-        "Colores para el 2D: pelo, ojos, piel y ropa de tu modelo .pmnk. En PNGTuber, el tono de todo.",
-        "OBS tiene su propia sección en el menú.",
-        "Botón «Cómo funciona» en cada parte del menú: tres pasos cortos para usarla.",
-        "Seis temas para el panel, o haz el tuyo con dos colores y compártelo con un código.",
-        "Abre los .pmnk del modo Avanzado de PIM RIG2D, con sus acciones propias.",
-        "Teléfono por cable USB, además de por Wi-Fi (app 1.3)."
+        "Lanza cosas a tu avatar con un canje, un comando o una tecla: tomates, tartas, globos de agua, slime, patos de goma, besos, confeti… Hay 22, o usa tu propia imagen.",
+        "Recibe el golpe, pone cara de sorpresa y se queda manchado un rato. Con 3D, 2D y PNG.",
+        "Contorno: un borde con resplandor para que tu personaje resalte. Del color que quieras o arcoíris.",
+        "11 efectos de cámara nuevos: neón, holograma, lluvia, cámara térmica, dibujo a lápiz, caleidoscopio y más.",
+        "Un canje puede juntar varios efectos."
       ],
       "fixed": [
-        "El teléfono encuentra el PC aunque vaya por cable de red. Si Windows lo bloquea, el programa te avisa.",
-        "Si capturas la ventana del avatar por su título, vuelve a elegirla una vez en OBS."
+        "El pelo, la ropa y los brazos atraviesan menos el cuerpo: el programa mide la forma de cada modelo.",
+        "Con el teclado y el ratón ocultos, los dedos ya no se mueven al escribir.",
+        "El baile que pones a mano para al salir de su pestaña, y el botón del bucle se ve mejor.",
+        "En OBS, los bordes medio transparentes y la sombra del suelo ya no salen con un tono oscuro."
       ]
     },
     "en": {
       "label": "🇺🇸 English",
-      "title": "PIM Tracker v0.2.7: VRM Tracker has a new name",
+      "title": "PIM Tracker v0.2.8: your chat throws things at you",
       "added": [
-        "VRM Tracker is now PIM Tracker, because it is no longer just for .vrm. It keeps your settings.",
-        "The menu shows only what works with your avatar: 3D, 2D or PNGTuber.",
-        "Colors for 2D: hair, eyes, skin and clothes of your .pmnk model. With PNGTuber, the tone of everything.",
-        "OBS has its own section in the menu.",
-        "A “How it works” button in every part of the menu: three short steps to use it.",
-        "Six themes for the panel, or make your own with two colors and share it with a code.",
-        "Opens .pmnk files from PIM RIG2D’s Advanced mode, with their own actions.",
-        "Phone over USB cable, as well as Wi-Fi (app 1.3)."
+        "Throw things at your avatar with a redeem, a command or a key: tomatoes, pies, water balloons, slime, rubber ducks, kisses, confetti… There are 22, or use your own image.",
+        "It takes the hit, looks surprised and stays stained for a while. With 3D, 2D and PNG.",
+        "Outline: a glowing edge that makes your character stand out. Any color, or rainbow.",
+        "11 new camera effects: neon, hologram, rain, thermal camera, pencil sketch, kaleidoscope and more.",
+        "One redeem can combine several effects."
       ],
       "fixed": [
-        "The phone finds the PC even when the PC is on a network cable. If Windows blocks it, the app tells you.",
-        "If you capture the avatar window by its title, pick it again once in OBS."
+        "Hair, clothes and arms go through the body less: the app measures the shape of each model.",
+        "With the keyboard and mouse hidden, the fingers no longer move when you type.",
+        "A dance you start by hand stops when you leave its tab, and the loop button is easier to see.",
+        "In OBS, half-transparent edges and the floor shadow no longer look darker than they should."
       ]
     },
     "ja": {
       "label": "🇯🇵 日本語",
-      "title": "PIM Tracker v0.2.7：VRM Tracker の名前が変わりました",
+      "title": "PIM Tracker v0.2.8：チャットから物が飛んでくる",
       "added": [
-        "VRM Tracker は PIM Tracker になりました。.vrm 専用ではなくなったためです。設定はそのまま残ります。",
-        "メニューには、使っているアバター（3D・2D・PNGTuber）で使える機能だけが表示されます。",
-        "2Dの色変更：.pmnk モデルの髪・目・肌・服。PNGTuberでは全体の色調を変えられます。",
-        "OBSがメニューの独立した項目になりました。",
-        "メニューの各項目に「使い方」ボタン：短い3つの手順で説明します。",
-        "パネルのテーマは6種類。2色で自分のテーマを作り、コードで共有もできます。",
-        "PIM RIG2D の詳細モードで作った .pmnk を、独自のアクション付きで開けます。",
-        "スマホをWi-Fiに加えてUSBケーブルでも接続できます（アプリ1.3）。"
+        "引き換え・コマンド・キーで、アバターに物を投げられます。トマト、パイ、水風船、スライム、アヒル、キス、紙吹雪など22種類。自分の画像も使えます。",
+        "当たると体が揺れ、驚いた顔になり、しばらく汚れが残ります。3D・2D・PNGに対応。",
+        "ふちどり：光る縁でキャラクターを目立たせます。色は自由、レインボーも選べます。",
+        "新しいカメラエフェクト11種類：ネオン、ホログラム、雨粒、サーモグラフィー、鉛筆画、万華鏡など。",
+        "1つの引き換えで複数のエフェクトを組み合わせられます。"
       ],
       "fixed": [
-        "PCが有線接続でも、スマホがPCを見つけられます。Windowsが止めている場合はお知らせします。",
-        "アバターのウィンドウをタイトルでキャプチャしている場合は、OBSで一度選び直してください。"
+        "髪・服・腕が体を突き抜けにくくなりました。モデルごとに体の形を測ります。",
+        "キーボードとマウスを隠しているときは、入力しても指が動きません。",
+        "手動で始めたダンスは、タブを離れると止まります。ループのボタンも見やすくなりました。",
+        "OBSで、半透明の縁と床の影が暗くにじまなくなりました。"
       ]
     },
     "zh": {
       "label": "🇨🇳 简体中文",
-      "title": "PIM Tracker v0.2.7：VRM Tracker 更名",
+      "title": "PIM Tracker v0.2.8：观众可以向你扔东西",
       "added": [
-        "VRM Tracker 现在叫 PIM Tracker，因为它不再只支持 .vrm。设置会保留。",
-        "菜单只显示当前形象（3D、2D 或 PNGTuber）能用的功能。",
-        "2D 颜色：可更改 .pmnk 模型的头发、眼睛、皮肤和衣服。PNGTuber 可更改整体色调。",
-        "OBS 在菜单中有了自己的页面。",
-        "菜单的每个部分都有“使用方法”按钮：三个简短步骤教你使用。",
-        "面板有六种主题，也可以用两种颜色做自己的主题，并用代码分享。",
-        "可以打开用 PIM RIG2D 高级模式制作的 .pmnk，并使用其自带动作。",
-        "除 Wi-Fi 外，手机还可通过 USB 数据线连接（应用 1.3）。"
+        "用兑换、命令或按键向虚拟形象扔东西：番茄、奶油派、水球、史莱姆、小黄鸭、亲吻、彩纸等 22 种，也可以用自己的图片。",
+        "被砸中会晃动、露出惊讶的表情，污渍会留一会儿。3D、2D 和 PNG 都支持。",
+        "描边：发光的边缘让角色更突出，颜色任选，也可以是彩虹。",
+        "11 种新的镜头特效：霓虹、全息投影、玻璃雨滴、热成像、铅笔素描、万花筒等。",
+        "一个兑换可以叠加多种特效。"
       ],
       "fixed": [
-        "即使电脑使用网线，手机也能找到它。如果 Windows 阻止连接，程序会提示你。",
-        "如果你按标题捕获角色窗口，请在 OBS 中重新选择一次。"
+        "头发、衣服和手臂更不容易穿过身体：程序会测量每个模型的体型。",
+        "隐藏键盘和鼠标后，打字时手指不再动。",
+        "手动开始的舞蹈在离开标签页时会停止，循环按钮也更显眼。",
+        "在 OBS 中，半透明边缘和地面阴影不再偏暗。"
       ]
     }
   }
