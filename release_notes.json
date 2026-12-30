@@ -1,75 +1,75 @@
 {
-  "version": "0.2.8",
-  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.2.8-con-clave.zip",
+  "version": "0.2.9",
+  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.2.9-con-clave.zip",
   "zip_password": "pmnk123",
-  "banner_url": "https://pmnkvt.com/assets/screenshots/live/throw.jpg",
+  "banner_url": "https://pmnkvt.com/assets/screenshots/live/events.jpg",
   "languages": {
     "es": {
       "label": "🇪🇸 Español",
-      "title": "PIM Tracker v0.2.8: tu chat te lanza cosas",
+      "title": "PIM Tracker v0.2.9: tu avatar reacciona a todo tu canal",
       "added": [
-        "Lanza cosas a tu avatar con un canje, un comando o una tecla: tomates, tartas, globos de agua, slime, patos de goma, besos, confeti… Hay 22, o usa tu propia imagen.",
-        "Recibe el golpe, pone cara de sorpresa y se queda manchado un rato. Con 3D, 2D y PNG.",
-        "Contorno: un borde con resplandor para que tu personaje resalte. Del color que quieras o arcoíris.",
-        "11 efectos de cámara nuevos: neón, holograma, lluvia, cámara térmica, dibujo a lápiz, caleidoscopio y más.",
-        "Un canje puede juntar varios efectos."
+        "Pestaña «Eventos»: tu avatar reacciona cuando te siguen, se suscriben, regalan suscripciones, mandan bits o llega una raid.",
+        "Cada evento puede leer un mensaje o escribirlo en OBS, con tu letra, tus colores y una imagen, GIF o vídeo.",
+        "Un canje hace varias acciones, cada una a su tiempo, y puede cambiar según el modelo que lleves.",
+        "10 voces naturales para leer mensajes: descarga opcional y gratis (400 MB). No incluyen chino.",
+        "Elige quién usa cada comando (subs, VIP o moderadores) y cuánto espera cada persona."
       ],
       "fixed": [
-        "El pelo, la ropa y los brazos atraviesan menos el cuerpo: el programa mide la forma de cada modelo.",
-        "Con el teclado y el ratón ocultos, los dedos ya no se mueven al escribir.",
-        "El baile que pones a mano para al salir de su pestaña, y el botón del bucle se ve mejor.",
-        "En OBS, los bordes medio transparentes y la sombra del suelo ya no salen con un tono oscuro."
+        "La voz y los golpes suenan también en OBS, por la «Pantalla de canjes».",
+        "Los mensajes largos se leen enteros, y si uno no se puede leer, el avatar lo dice.",
+        "Los canjes vuelven a llegar solos si se corta la conexión con Twitch.",
+        "El color canjeado funciona también en 2D."
       ]
     },
     "en": {
       "label": "🇺🇸 English",
-      "title": "PIM Tracker v0.2.8: your chat throws things at you",
+      "title": "PIM Tracker v0.2.9: your avatar reacts to your whole channel",
       "added": [
-        "Throw things at your avatar with a redeem, a command or a key: tomatoes, pies, water balloons, slime, rubber ducks, kisses, confetti… There are 22, or use your own image.",
-        "It takes the hit, looks surprised and stays stained for a while. With 3D, 2D and PNG.",
-        "Outline: a glowing edge that makes your character stand out. Any color, or rainbow.",
-        "11 new camera effects: neon, hologram, rain, thermal camera, pencil sketch, kaleidoscope and more.",
-        "One redeem can combine several effects."
+        "“Events” tab: your avatar reacts when someone follows, subscribes, gifts subs, sends Bits or raids you.",
+        "Each event can read a message aloud or write it in OBS, with your font, your colors and an image, GIF or video.",
+        "One redeem can do several actions, each at its own time, and change depending on the model you wear.",
+        "10 natural voices to read messages: an optional, free download (400 MB). Chinese is not included.",
+        "Choose who can use each command (subs, VIPs or mods) and how long each person waits."
       ],
       "fixed": [
-        "Hair, clothes and arms go through the body less: the app measures the shape of each model.",
-        "With the keyboard and mouse hidden, the fingers no longer move when you type.",
-        "A dance you start by hand stops when you leave its tab, and the loop button is easier to see.",
-        "In OBS, half-transparent edges and the floor shadow no longer look darker than they should."
+        "The voice and the hits are heard in OBS too, through the “Redeem screen”.",
+        "Long messages are read in full, and if one can’t be read, the avatar says so.",
+        "Redeems come back on their own if the connection with Twitch drops.",
+        "Redeemed colors work in 2D too."
       ]
     },
     "ja": {
       "label": "🇯🇵 日本語",
-      "title": "PIM Tracker v0.2.8：チャットから物が飛んでくる",
+      "title": "PIM Tracker v0.2.9：チャンネルの出来事にアバターが反応",
       "added": [
-        "引き換え・コマンド・キーで、アバターに物を投げられます。トマト、パイ、水風船、スライム、アヒル、キス、紙吹雪など22種類。自分の画像も使えます。",
-        "当たると体が揺れ、驚いた顔になり、しばらく汚れが残ります。3D・2D・PNGに対応。",
-        "ふちどり：光る縁でキャラクターを目立たせます。色は自由、レインボーも選べます。",
-        "新しいカメラエフェクト11種類：ネオン、ホログラム、雨粒、サーモグラフィー、鉛筆画、万華鏡など。",
-        "1つの引き換えで複数のエフェクトを組み合わせられます。"
+        "「イベント」タブ：フォロー、サブスク、サブスクギフト、ビッツ、レイドにアバターが反応します。",
+        "イベントごとに、メッセージを読み上げたり、OBSに表示したりできます。フォント、色、画像・GIF・動画も選べます。",
+        "1つの引き換えで複数の動作を、それぞれのタイミングで実行。使うモデルごとに変えることもできます。",
+        "メッセージを読む自然な声を10種類追加（無料・任意ダウンロード、約400 MB）。中国語は含まれません。",
+        "コマンドを使える人（サブスク・VIP・モデレーター）と、1人ごとの待ち時間を選べます。"
       ],
       "fixed": [
-        "髪・服・腕が体を突き抜けにくくなりました。モデルごとに体の形を測ります。",
-        "キーボードとマウスを隠しているときは、入力しても指が動きません。",
-        "手動で始めたダンスは、タブを離れると止まります。ループのボタンも見やすくなりました。",
-        "OBSで、半透明の縁と床の影が暗くにじまなくなりました。"
+        "声と当たった音が「引き換え画面」を通じてOBSでも鳴ります。",
+        "長いメッセージも最後まで読み、読めないときはアバターが知らせます。",
+        "Twitchとの接続が切れても、引き換えが自動で復帰します。",
+        "引き換えの色変更が2Dでも使えます。"
       ]
     },
     "zh": {
       "label": "🇨🇳 简体中文",
-      "title": "PIM Tracker v0.2.8：观众可以向你扔东西",
+      "title": "PIM Tracker v0.2.9：虚拟形象会对整个频道做出反应",
       "added": [
-        "用兑换、命令或按键向虚拟形象扔东西：番茄、奶油派、水球、史莱姆、小黄鸭、亲吻、彩纸等 22 种，也可以用自己的图片。",
-        "被砸中会晃动、露出惊讶的表情，污渍会留一会儿。3D、2D 和 PNG 都支持。",
-        "描边：发光的边缘让角色更突出，颜色任选，也可以是彩虹。",
-        "11 种新的镜头特效：霓虹、全息投影、玻璃雨滴、热成像、铅笔素描、万花筒等。",
-        "一个兑换可以叠加多种特效。"
+        "新增“事件”标签页：有人关注、订阅、赠送订阅、送 Bits 或突袭时，虚拟形象会做出反应。",
+        "每个事件都能朗读消息，或把它显示在 OBS 中，字体、颜色以及图片、GIF 或视频都可自选。",
+        "一次兑换可以执行多个动作，各有各的开始时间，还能根据所用模型而不同。",
+        "新增 10 种自然语音朗读留言：免费可选下载（约 400 MB），不含中文。",
+        "可以选择谁能使用每条命令（订阅者、VIP 或管理员），以及每个人的等待时间。"
       ],
       "fixed": [
-        "头发、衣服和手臂更不容易穿过身体：程序会测量每个模型的体型。",
-        "隐藏键盘和鼠标后，打字时手指不再动。",
-        "手动开始的舞蹈在离开标签页时会停止，循环按钮也更显眼。",
-        "在 OBS 中，半透明边缘和地面阴影不再偏暗。"
+        "语音和击中的声音也会通过“兑换画面”在 OBS 中播放。",
+        "长消息会完整朗读；无法朗读时，虚拟形象会说明。",
+        "与 Twitch 的连接中断后，兑换会自动恢复。",
+        "兑换的颜色在 2D 中也有效。"
       ]
     }
   }

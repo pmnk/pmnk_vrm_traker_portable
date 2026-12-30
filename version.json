@@ -1,10 +1,10 @@
 {
     "channel":  "stable",
-    "zip_file":  "VRM-Traker-v0.2.8-con-clave.zip",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.8-update.zip",
-    "published_at":  "2026-12-28T21:16:23-05:00",
+    "zip_file":  "VRM-Traker-v0.2.9-con-clave.zip",
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.9-update.zip",
+    "published_at":  "2026-12-29T19:20:48-05:00",
     "apk_file":  "VRM-Tracker-Camara.apk",
-    "version":  "0.2.8",
+    "version":  "0.2.9",
     "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
-    "notes":  "Tu chat puede lanzarle cosas a tu avatar: tomates, tartas, slime, confeti… 22 a elegir o tu propia imagen, en 3D, 2D y PNG. Un contorno para que tu personaje resalte y 11 efectos nuevos; un canje puede juntar varios. El cuerpo se atraviesa menos, los dedos se quedan quietos si ocultas el teclado y el baile para al salir de su pestaña."
+    "notes":  "Tu avatar reacciona cuando te siguen, se suscriben, regalan suscripciones, mandan bits o llega una raid, con tu mensaje en voz alta o en OBS. Un canje puede hacer varias cosas, cada una a su tiempo, y cambiar según el modelo. 10 voces naturales para leer mensajes (descarga opcional y gratis). Eliges quién usa cada comando, y la voz y los golpes suenan también en OBS."
 }

@@ -13,7 +13,7 @@
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.2.8-con-clave.zip`** from [pmnkvt.com](https://pmnkvt.com) or the portable repository. It has a password so antivirus does not block the download: **`pmnk123`**.
+1. Download **`VRM-Traker-v0.2.9-con-clave.zip`** from [pmnkvt.com](https://pmnkvt.com) or the portable repository. It has a password so antivirus does not block the download: **`pmnk123`**.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
@@ -177,7 +177,7 @@ Stream **only the avatar** (3D, 2D or PNGTuber) with zero buttons or UI:
 
 ## 9. Twitch Integration (1-Click OAuth, Channel Points + Chat)
 
-Viewers can trigger dances, expressions, effects and poses, or transform your character live. The **Twitch** section has three tabs: **Rules**, **Rewards** and **Launcher**.
+Viewers can trigger dances, expressions, effects and poses, or transform your character live. The **Twitch** section has four tabs: **Rules**, **Rewards**, **Events** and **Launcher**.
 
 ### Rules: what each reward or command does
 
@@ -185,10 +185,11 @@ Viewers can trigger dances, expressions, effects and poses, or transform your ch
 2. EventSub (Channel Point redemptions) and Chat connect automatically and load your active rewards.
 3. Click **`+ Add Twitch rule`** to launch the step-by-step wizard:
    - **1. How is it triggered?** By a **Channel Point Reward** (pick it from the list), a **Chat Command** (e.g. `!macarena`) or a **Button or key**, without Twitch. Any of them can also have its own key.
+     - **Who can use it?** For commands: anyone, or only subscribers, VIPs or moderators (several at once if you like), or only you. You always can. Followers cannot be chosen, because Twitch chat does not say who follows you.
    - **2. What should the avatar do?** Tap a tile:
      - **Dance** or **.vrma animation:** you also choose where the camera goes meanwhile.
      - **Facial expression**, **Change pose**, **Switch to PNGTuber / state** and **Stop dance**.
-     - **Change color or texture:** tap a whole part (hair, clothes, eyes…) or a single texture, which lights up on the avatar when you point at it. Then choose the color, how much it tints and the glow.
+     - **Change color or texture:** tap a whole part (hair, clothes, eyes…) or a single texture, which lights up on the avatar when you point at it. Then choose the color, how much it tints and the glow. **The whole avatar** and the whole parts also work in 2D: with separate images the entire drawing changes, and with a `.pmnk` model it can also be done by parts.
      - **Go bald:** removes all the hair. If a hat or a pair of ears goes with it, tap them to keep them.
      - **Stick out the tongue:** choose how it moves and how far it comes out. Works with VRoid Studio models and with models that include their own tongue gesture.
      - **Camera effect:** any of them, or several at once, with their strength.
@@ -196,14 +197,44 @@ Viewers can trigger dances, expressions, effects and poses, or transform your ch
        - **22 to choose from:** the messy ones (tomato, egg, cream pie, snowball, water balloon), liquids in any color (water, slime, paint), the ones that bounce (rubber duck, flip-flop, toy hammer, ball, fish, paper ball, bone, coins, hearts, roses, stars), kisses, which stick, and confetti and heart rain.
        - **Your own image:** use yours, ideally a PNG with a transparent background.
        - You set how many, the size, how hard they hit, where they go, the volume and how long stains last.
-       - In OBS it shows inside your avatar’s source. The sound plays through your PC speakers.
-     - **Read the message aloud:** a Windows voice reads what the viewer writes, with no internet and no cost, and the character moves its mouth. You choose the voice, volume, speed, pitch, maximum length and the words that are not read. Links are not read. The reward must ask for a text; with a command, it reads what comes after it.
+       - In OBS it shows inside your avatar’s source. The hit plays on your PC and also through the “Redeem screen”, if you have it in OBS.
+     - **Read the message aloud:** a voice reads what the viewer writes, with no internet and no cost, and the character moves its mouth. At first it uses the Windows voices; with **Download natural voices** (about 400 MB, only once) you get 10 voices that sound much more human, 5 women and 5 men, in English, Spanish, Japanese and 28 more languages. Windows reads Chinese, if it has a Chinese voice installed. These voices are made with AI: tell your audience, for example in the title of the reward, and do not use them to impersonate anyone. **Listen** tries them only on your PC. You choose the voice, volume, speed, pitch, maximum length and the words that are not read. In **People whose messages are not read** you write the names of anyone you do not want to hear. Links are not read, and if a message cannot be read (only links or emojis, or a language with no voice), it says “Sorry, I can't read this.” Stuck keys (“aaaaaaa”) and text pasted over and over get a joke in return; if you turn that option off, they are read once or twice. Laughs are read. The reward must ask for a text; with a command, it reads what comes after it.
      - **Show on screen:** an image, a GIF, a video or a sound on top of your OBS scene. You choose a fixed or random spot, the size, how many appear and how they come in. It needs the **Redeem screen** (section 8).
      - **Switch .vrm model:** pick another of your models by its portrait.
-   - **3. Which avatar does it work with?** The 3D model, the 2D image or both. If you created the reward from the app, it turns off by itself on Twitch when it does not work, and turns on again when you go back.
-   - **4. Duration & cooldown:** how long it lasts and how long before it can run again. When it ends, your color, hair, pose or model comes back. With **No limit**, the change stays until you remove it.
+   - **3. Which avatar does it work with?** The 3D model, the 2D image, both, or only the ones you pick in **Choose models**. That way the same reward can do one thing with one model and something else with another. If you created the reward from the app, it turns off by itself on Twitch when it does not work, and turns on again when you go back.
+   - **4. Duration & cooldown:** how long it lasts and how long before it can run again. Commands can also have a wait for each person, so nobody repeats them nonstop while everyone else can still use them. When it ends, your color, hair, pose or model comes back. With **No limit**, the change stays until you remove it.
    - **Show it on the avatar while I edit** shows each change right away, in OBS too. Turn it off if you are live.
 4. Test any rule with **Test**. While a change is on, its card shows the time left and a **Remove** button. Monitor activity in the live Twitch log.
+
+### Events: followers, subs, Bits and raids
+
+Your character can react on its own, without anyone redeeming anything. Go to **Twitch → Events**, leave **Listen to what happens on the channel** on and pick an event. Each one has its own message and its own actions, and you can use both or just one.
+
+**The message**, the same for all your models:
+
+- **Read it aloud**, **Write it in OBS** or both.
+- Tap a ready-made phrase, such as “@ana followed you”, or write your own. `{name}` is the name and `{amount}` the amount. With `@{name}`, the at sign shows on screen and the voice does not say it.
+- With Bits and subs, the message the person writes can come out too.
+- For the written one, drag it to where you want it to appear and choose the size, the seconds, the box, the colors and how it comes in. **Use this look for every event** copies it to the others, and each one keeps its own image. It needs the **Redeem screen** (section 8).
+- **Font:** there are a few at hand and, in **All fonts on your PC…**, any font you have installed in Windows.
+- **Image, GIF or video:** put it above, below, on one side, behind, or separate in another place. It can also go inside the box. The video repeats while the message is up, and its sound plays through OBS.
+
+**What your avatar does**, with **+ Add action**: a dance, a color, an effect, throwing things… You can add several, and each one works for all your models or only for the ones you choose.
+
+| Event | You can set a minimum of |
+|---|---|
+| **New follower** | — |
+| **Subscription**, new or renewed | Months subscribed |
+| **Gifted subs** | How many at once |
+| **Bits** | How many |
+| **Raid** | How many people arrive |
+
+- **Different actions** run together, so you can combine a dance and a color.
+- **Several of the same kind:** the one with the highest minimum reached is used. With a tomato from 1 Bit and a hammer from 1000, someone sending 1500 throws the hammer. If several dances have the same minimum, one is picked at random, and whatever you made for the model you are wearing goes before the general one.
+- **Throw something:** more things can fall with more Bits, more people or more gifts.
+- **Permission for followers:** if you had already logged in with an earlier version, press **Grant permission on Twitch** once. Everything else comes through chat, with no new permissions and even without logging in.
+- Someone who unfollows and follows again does not trigger it twice until you reconnect. Names containing words from your “Words that are not read” list are neither spoken nor written.
+- **Test everything** runs it without waiting for the real thing.
 
 ### Rewards: create and change them without opening Twitch
 
@@ -226,7 +257,7 @@ Viewers can trigger dances, expressions, effects and poses, or transform your ch
 - Use **✏** to change what it does and give it a key. It works even while you are in a game.
 - The address of the **Redeem screen** for OBS is at the bottom.
 
-> Note: Channel Point redemptions require a Twitch Affiliate or Partner account. Chat commands (`!command`) and the **Launcher** work on any channel.
+> Note: Channel Point redemptions require a Twitch Affiliate or Partner account. Chat commands (`!command`), raids, Bits, subs and the **Launcher** work on any channel, even without logging in.
 >
 > Dances triggered by chat are ignored with 2D and PNGTuber avatars. If the avatar window is hidden, the dance only shows in OBS.
 

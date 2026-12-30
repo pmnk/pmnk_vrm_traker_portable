@@ -1,4 +1,4 @@
-﻿PIM Tracker v0.2.8 (Edicion Portable)
+﻿PIM Tracker v0.2.9 (Edicion Portable)
 ========================================
 
 Esta carpeta es 100% portable y no requiere instalar Visual C++ ni Python en Windows 10/11.

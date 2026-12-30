@@ -30,7 +30,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.2.8-con-clave.zip`** desde [pmnkvt.com](https://pmnkvt.com) o desde el repositorio portable. Lleva contraseña para que el antivirus no lo bloquee al bajarlo: **`pmnk123`**.
+1. Descarga **`VRM-Traker-v0.2.9-con-clave.zip`** desde [pmnkvt.com](https://pmnkvt.com) o desde el repositorio portable. Lleva contraseña para que el antivirus no lo bloquee al bajarlo: **`pmnk123`**.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -245,7 +245,7 @@ Si quieres capturar **únicamente el avatar**, sea 3D, 2D o PNGTuber, sin que ap
 
 ## 9. Integración con Twitch (Canjes de Puntos + Chat)
 
-Conecta tu canal para que tus espectadores activen bailes, expresiones, efectos y poses, o transformen a tu personaje en vivo. La sección **Twitch** tiene tres pestañas: **Reglas**, **Canjes** y **Lanzador**.
+Conecta tu canal para que tus espectadores activen bailes, expresiones, efectos y poses, o transformen a tu personaje en vivo. La sección **Twitch** tiene cuatro pestañas: **Reglas**, **Canjes**, **Eventos** y **Lanzador**.
 
 ### Reglas: qué hace cada canje o comando
 
@@ -254,10 +254,11 @@ Conecta tu canal para que tus espectadores activen bailes, expresiones, efectos 
 3. Al autorizar, PIM Tracker se conecta automáticamente a **EventSub** (canjes de Puntos del Canal) y al **Chat**, y carga la lista de tus recompensas activas.
 4. Pulsa **`+ Nueva regla de Twitch`** para abrir el **Asistente paso a paso**:
    - **1. ¿Cómo se activa?** Con un **Canje de Puntos del Canal** (elígelo de la lista), con un **Comando de Chat** (ej. `!macarena`) o con un **Botón o tecla**, sin Twitch. Cualquiera de ellos puede tener además su propia tecla.
+     - **¿Quién puede usarlo?** En los comandos: cualquiera, o solo suscriptores, VIP o moderadores (también varios a la vez), o solo tú. Tú puedes siempre. No se puede elegir a los seguidores, porque el chat de Twitch no dice quién lo es.
    - **2. ¿Qué hará el avatar?** Toca una casilla:
      - **Bailar** o **Animación .vrma:** elige también dónde se pone la cámara mientras dura.
      - **Expresión facial**, **Cambiar pose**, **Cambiar a PNGTuber / estado** y **Detener baile**.
-     - **Cambiar color o textura:** toca una parte entera (pelo, ropa, ojos…) o una sola textura, que se ilumina en el avatar al señalarla. Después elige el color, cuánto tiñe y el resplandor.
+     - **Cambiar color o textura:** toca una parte entera (pelo, ropa, ojos…) o una sola textura, que se ilumina en el avatar al señalarla. Después elige el color, cuánto tiñe y el resplandor. **Todo el avatar** y las partes enteras sirven también en 2D: con imágenes sueltas cambia todo el dibujo, y con un modelo `.pmnk`, también por partes.
      - **Dejar calvo:** quita todo el pelo. Si con él se va un gorro o unas orejas, tócalos para que se queden.
      - **Sacar la lengua:** elige cómo se mueve y cuánto asoma. Funciona con los modelos de VRoid Studio y con los que traen su propio gesto de lengua.
      - **Efecto de cámara:** cualquiera de ellos, o varios a la vez, con su fuerza.
@@ -265,14 +266,44 @@ Conecta tu canal para que tus espectadores activen bailes, expresiones, efectos 
        - **22 a elegir:** los que manchan (tomate, huevo, tarta, bola de nieve, globo de agua), los líquidos del color que quieras (agua, slime, pintura), los que rebotan (pato de goma, chancla, martillo, pelota, pez, bola de papel, hueso, monedas, corazones, rosas, estrellas), los besos, que se quedan pegados, y las lluvias de confeti y de corazones.
        - **Imagen propia:** usa la tuya, mejor un PNG con fondo transparente.
        - Decides la cantidad, el tamaño, la fuerza del golpe, a dónde va, el volumen y cuánto dura la mancha.
-       - En OBS se ve dentro del recuadro de tu avatar. El ruido sale por el altavoz del PC.
-     - **Leer el mensaje en voz alta:** una voz de Windows lee lo que escribe el espectador, sin internet ni coste, y el personaje mueve la boca. Eliges la voz, el volumen, la velocidad, el tono, el máximo de letras y las palabras que no se leen. Los enlaces no se leen. El canje tiene que pedir un texto; con un comando, lee lo que va detrás.
+       - En OBS se ve dentro del recuadro de tu avatar. El golpe suena en tu PC y también por la «Pantalla de canjes», si la tienes puesta en OBS.
+     - **Leer el mensaje en voz alta:** una voz lee lo que escribe el espectador, sin internet ni coste, y el personaje mueve la boca. De entrada usa las voces de Windows; con **Descargar voces naturales** (unos 400 MB, una sola vez) tienes 10 voces mucho más humanas, 5 de mujer y 5 de hombre, en español, inglés, japonés y 28 idiomas más. El chino lo lee Windows, si tiene instalada una voz china. Son voces creadas con IA: avisa a tu público, por ejemplo en el título del canje, y no las uses para hacerte pasar por alguien. **Escuchar** las prueba solo en tu PC. Eliges la voz, el volumen, la velocidad, el tono, el máximo de letras y las palabras que no se leen. En **Gente a la que no se le lee nada** escribes los nombres de quien no quieras oír. Los enlaces no se leen, y si un mensaje no se puede leer (solo lleva enlaces o emojis, o está en un idioma sin voz), dice «Lo siento, no puedo leer esto». A las teclas pegadas («aaaaaaa») y a los textos copiados una y otra vez les contesta con una broma; si quitas esa opción, los lee una o dos veces. Las risas se leen. El canje tiene que pedir un texto; con un comando, lee lo que va detrás.
      - **Mostrar en pantalla:** una imagen, un GIF, un vídeo o un sonido encima de tu escena de OBS. Eliges un sitio fijo o al azar, el tamaño, cuántas salen y cómo entran. Necesita la **Pantalla de canjes** (apartado 8).
      - **Cambiar modelo .vrm:** elige otro de tus modelos por su retrato.
-   - **3. ¿Con qué avatar funciona?** Con el modelo 3D, con la imagen 2D o con los dos. Si el canje lo creaste desde el programa, se apaga solo en Twitch cuando no sirve y se enciende al volver.
-   - **4. Tiempo y enfriamiento:** cuánto dura y cuánto hay que esperar para repetirlo. Al acabar vuelven tu color, tu pelo, tu pose o tu modelo. Con **Sin límite**, el cambio se queda hasta que lo quites.
+   - **3. ¿Con qué avatar funciona?** Con el modelo 3D, con la imagen 2D, con los dos o solo con los que marques en **Elegir modelos**. Así un mismo canje puede hacer una cosa con un modelo y otra distinta con otro. Si el canje lo creaste desde el programa, se apaga solo en Twitch cuando no sirve y se enciende al volver.
+   - **4. Tiempo y enfriamiento:** cuánto dura y cuánto hay que esperar para repetirlo. En los comandos puedes poner además una espera para cada persona, así nadie lo repite sin parar y los demás sí pueden usarlo. Al acabar vuelven tu color, tu pelo, tu pose o tu modelo. Con **Sin límite**, el cambio se queda hasta que lo quites.
    - **Ver en el avatar mientras edito** enseña cada cambio al momento, también en OBS. Apágalo si estás en directo.
 5. Usa **Probar** en cualquier regla para verificarla antes del stream. Mientras un cambio está puesto, su tarjeta enseña el tiempo que queda y el botón **Quitar**. Revisa el **Registro en vivo de Twitch** abajo.
+
+### Eventos: seguidores, suscripciones, bits y raids
+
+Tu personaje puede reaccionar solo, sin que nadie canjee nada. Ve a **Twitch → Eventos**, deja encendido **Escuchar lo que pasa en el canal** y elige un evento. Cada uno tiene su mensaje y sus acciones, y puedes usar las dos cosas o solo una.
+
+**El mensaje**, el mismo para todos tus modelos:
+
+- **Leer en voz alta**, **Escribir en OBS** o las dos cosas.
+- Toca una frase hecha, como «@ana te ha seguido», o escribe la tuya. `{name}` es el nombre y `{amount}`, la cantidad. Si pones `@{name}`, la arroba se ve en pantalla y la voz no la dice.
+- Con los bits y las suscripciones puede salir también el mensaje que escriba la persona.
+- Para el escrito, arrástralo al sitio donde quieras que salga y elige el tamaño, los segundos, el recuadro, los colores y cómo entra. **Usar este aspecto en todos los eventos** lo copia a los demás, y cada uno conserva su imagen. Necesita la **Pantalla de canjes** (apartado 8).
+- **Tipo de letra:** hay unas cuantas a mano y, en **Todas las de tu PC…**, cualquiera que tengas instalada en Windows.
+- **Imagen, GIF o vídeo:** ponla encima, debajo, a un lado, de fondo o suelta en otro sitio. También puede ir dentro del recuadro. El vídeo se repite mientras dura el mensaje y su sonido sale por OBS.
+
+**Lo que hace tu avatar**, con **+ Añadir acción**: un baile, un color, un efecto, lanzarle cosas… Puedes añadir varias, y cada una vale para todos tus modelos o solo para los que elijas.
+
+| Evento | Desde cuánto puedes elegir |
+|---|---|
+| **Seguidor nuevo** | — |
+| **Suscripción** nueva o renovada | Meses que lleva |
+| **Suscripciones regaladas** | Cuántas de una vez |
+| **Bits** | Cuántos |
+| **Raid** | Cuánta gente llega |
+
+- **Varias acciones distintas** salen a la vez: así juntas un baile y un color.
+- **Varias de la misma clase:** sale la del mínimo más alto que se alcance. Con un tomate desde 1 bit y un martillo desde 1000, quien manda 1500 lanza el martillo. Si hay varios bailes con el mismo mínimo, sale uno al azar, y lo que hayas hecho para el modelo que llevas va antes que lo general.
+- **Lanzar algo:** pueden caer más cosas cuantos más bits, más gente o más regalos.
+- **Permiso para los seguidores:** si ya habías iniciado sesión con una versión anterior, pulsa **Dar permiso en Twitch** una vez. Lo demás llega por el chat, sin permisos nuevos y también sin iniciar sesión.
+- Quien deja de seguirte y vuelve a seguirte no lo activa otra vez hasta que reconectes. Los nombres con palabras de tu lista de «Palabras que no se leen» no se dicen ni se escriben.
+- **Probar todo** lo pone en marcha sin esperar a que pase de verdad.
 
 ### Canjes: créalos y cámbialos sin abrir Twitch
 
@@ -295,7 +326,7 @@ En **Twitch → Lanzador** pones en marcha cualquier regla con un clic, estés o
 - Con **✏** cambias lo que hace y le pones una tecla. Funciona también con un juego delante.
 - Abajo está la dirección de la **Pantalla de canjes** para OBS.
 
-> Nota: Los **Canjes de Puntos del Canal** requieren una cuenta de Twitch Afiliado o Partner. Los **Comandos de Chat (`!comando`)** funcionan en cualquier canal incluso sin iniciar sesión, y el **Lanzador** no necesita ni canal.
+> Nota: Los **Canjes de Puntos del Canal** requieren una cuenta de Twitch Afiliado o Partner. Los **Comandos de Chat (`!comando`)**, las raids, los bits y las suscripciones funcionan en cualquier canal incluso sin iniciar sesión, y el **Lanzador** no necesita ni canal.
 >
 > Los bailes que lanza el chat se ignoran con el 2D y con el PNGTuber. Si tienes oculta la ventana del avatar, el baile sale solo por OBS.
 
@@ -321,6 +352,7 @@ En **Twitch → Lanzador** pones en marcha cualquier regla con un clic, estés o
 - **OBS ya no sale transparente:** tienes un fondo puesto. Apaga **En OBS** en **Apariencia → Fondo**.
 - **No puedo crear canjes:** Twitch solo da puntos del canal a afiliados y socios; mientras tanto, usa comandos de chat o el **Lanzador**. Si ya tienes puntos, pulsa **Dar permiso en Twitch** en **Twitch → Canjes**.
 - **La imagen o el sonido de un canje no sale en OBS:** añade la **Pantalla de canjes** como fuente de navegador (apartado 8) y comprueba que la salida OBS está activa.
+- **Las voces naturales no se descargan:** pulsa otra vez **Descargar voces naturales**; sigue donde se quedó. Necesitas unos 400 MB libres. Mientras tanto, lee una voz de Windows.
 - **No lee los mensajes en voz alta:** el canje tiene que pedir un texto al espectador. Se activa en **Twitch → Canjes → Editar → El espectador tiene que escribir algo**.
 - **No aparecen mis canjes en Twitch:** verifica que hayas iniciado sesión con el botón morado **Iniciar sesión con Twitch** y pulsa **Actualizar canjes**.
 
