@@ -1,75 +1,63 @@
 {
-  "version": "0.2.9",
-  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.2.9-con-clave.zip",
+  "version": "0.3.0",
+  "download_url": "https://github.com/pmnk/pmnk_vrm_traker_portable/raw/main/VRM-Traker-v0.3.0-con-clave.zip",
   "zip_password": "pmnk123",
-  "banner_url": "https://pmnkvt.com/assets/screenshots/live/events.jpg",
+  "banner_url": "https://pmnkvt.com/assets/2027/anuncio.jpg",
   "languages": {
     "es": {
       "label": "🇪🇸 Español",
-      "title": "PIM Tracker v0.2.9: tu avatar reacciona a todo tu canal",
+      "title": "PIM Tracker v0.3.0: ropa que se mueve y piel viva. ¡Feliz 2027!",
       "added": [
-        "Pestaña «Eventos»: tu avatar reacciona cuando te siguen, se suscriben, regalan suscripciones, mandan bits o llega una raid.",
-        "Cada evento puede leer un mensaje o escribirlo en OBS, con tu letra, tus colores y una imagen, GIF o vídeo.",
-        "Un canje hace varias acciones, cada una a su tiempo, y puede cambiar según el modelo que lleves.",
-        "10 voces naturales para leer mensajes: descarga opcional y gratis (400 MB). No incluyen chino.",
-        "Elige quién usa cada comando (subs, VIP o moderadores) y cuánto espera cada persona."
+        "Ropa con movimiento real: la de tu modelo se arruga, se dobla, se estira y se rompe si tiras de ella con el ratón. Viene apagada.",
+        "Agua: échale un cubo o pon lluvia. La ropa se moja, gotea y se seca sola.",
+        "Sección «Físicas»: elige si la ropa la calcula el procesador o la gráfica.",
+        "Canjes nuevos: cubo de agua, lluvia, secar y arreglar la ropa.",
+        "Piel: seis estilos con rubor, labios y luz de estudio, sin tocar tu archivo .vrm."
       ],
       "fixed": [
-        "La voz y los golpes suenan también en OBS, por la «Pantalla de canjes».",
-        "Los mensajes largos se leen enteros, y si uno no se puede leer, el avatar lo dice.",
-        "Los canjes vuelven a llegar solos si se corta la conexión con Twitch.",
-        "El color canjeado funciona también en 2D."
+        "Icono nuevo para 2027."
       ]
     },
     "en": {
       "label": "🇺🇸 English",
-      "title": "PIM Tracker v0.2.9: your avatar reacts to your whole channel",
+      "title": "PIM Tracker v0.3.0: clothes that move and living skin. Happy 2027!",
       "added": [
-        "“Events” tab: your avatar reacts when someone follows, subscribes, gifts subs, sends Bits or raids you.",
-        "Each event can read a message aloud or write it in OBS, with your font, your colors and an image, GIF or video.",
-        "One redeem can do several actions, each at its own time, and change depending on the model you wear.",
-        "10 natural voices to read messages: an optional, free download (400 MB). Chinese is not included.",
-        "Choose who can use each command (subs, VIPs or mods) and how long each person waits."
+        "Clothes with real movement: your model’s outfit creases, folds, stretches and tears if you pull it with the mouse. Off by default.",
+        "Water: throw a bucket or make it rain. Clothes get wet, drip and dry on their own.",
+        "“Physics” section: choose whether the processor or the graphics card works out the clothes.",
+        "New redeems: water bucket, rain, dry and mend the clothes.",
+        "Skin: six styles with blush, lips and studio light, without touching your .vrm file."
       ],
       "fixed": [
-        "The voice and the hits are heard in OBS too, through the “Redeem screen”.",
-        "Long messages are read in full, and if one can’t be read, the avatar says so.",
-        "Redeems come back on their own if the connection with Twitch drops.",
-        "Redeemed colors work in 2D too."
+        "New icon for 2027."
       ]
     },
     "ja": {
       "label": "🇯🇵 日本語",
-      "title": "PIM Tracker v0.2.9：チャンネルの出来事にアバターが反応",
+      "title": "PIM Tracker v0.3.0：動く服といきいきした肌。2027年もよろしく！",
       "added": [
-        "「イベント」タブ：フォロー、サブスク、サブスクギフト、ビッツ、レイドにアバターが反応します。",
-        "イベントごとに、メッセージを読み上げたり、OBSに表示したりできます。フォント、色、画像・GIF・動画も選べます。",
-        "1つの引き換えで複数の動作を、それぞれのタイミングで実行。使うモデルごとに変えることもできます。",
-        "メッセージを読む自然な声を10種類追加（無料・任意ダウンロード、約400 MB）。中国語は含まれません。",
-        "コマンドを使える人（サブスク・VIP・モデレーター）と、1人ごとの待ち時間を選べます。"
+        "本物のように動く服：モデルの服にしわが寄り、折れ、伸び、マウスで引っ張ると破れます。初期設定はオフです。",
+        "水：バケツの水をかけたり、雨を降らせたり。服はぬれて、しずくが落ち、自然に乾きます。",
+        "「物理」セクション：服の計算をCPUとGPUのどちらで行うか選べます。",
+        "新しい引き換え：バケツの水、雨、服を乾かす、服を直す。",
+        "肌：チーク、唇、スタジオ照明つきの6種類のスタイル。.vrmファイルは変更しません。"
       ],
       "fixed": [
-        "声と当たった音が「引き換え画面」を通じてOBSでも鳴ります。",
-        "長いメッセージも最後まで読み、読めないときはアバターが知らせます。",
-        "Twitchとの接続が切れても、引き換えが自動で復帰します。",
-        "引き換えの色変更が2Dでも使えます。"
+        "2027年の新しいアイコン。"
       ]
     },
     "zh": {
       "label": "🇨🇳 简体中文",
-      "title": "PIM Tracker v0.2.9：虚拟形象会对整个频道做出反应",
+      "title": "PIM Tracker v0.3.0：会动的衣服与鲜活的皮肤。2027 新年快乐！",
       "added": [
-        "新增“事件”标签页：有人关注、订阅、赠送订阅、送 Bits 或突袭时，虚拟形象会做出反应。",
-        "每个事件都能朗读消息，或把它显示在 OBS 中，字体、颜色以及图片、GIF 或视频都可自选。",
-        "一次兑换可以执行多个动作，各有各的开始时间，还能根据所用模型而不同。",
-        "新增 10 种自然语音朗读留言：免费可选下载（约 400 MB），不含中文。",
-        "可以选择谁能使用每条命令（订阅者、VIP 或管理员），以及每个人的等待时间。"
+        "真实摆动的衣服：模型的衣服会起皱、弯折、拉伸，用鼠标用力拉还会撕破。默认关闭。",
+        "水：可以泼一桶水或下雨，衣服会变湿、滴水并自然晾干。",
+        "“物理”部分：选择由处理器还是显卡来计算衣服。",
+        "新增兑换：水桶、下雨、晾干和修补衣服。",
+        "皮肤：六种风格，带腮红、唇色和影棚灯光，不会改动你的 .vrm 文件。"
       ],
       "fixed": [
-        "语音和击中的声音也会通过“兑换画面”在 OBS 中播放。",
-        "长消息会完整朗读；无法朗读时，虚拟形象会说明。",
-        "与 Twitch 的连接中断后，兑换会自动恢复。",
-        "兑换的颜色在 2D 中也有效。"
+        "2027 年新图标。"
       ]
     }
   }

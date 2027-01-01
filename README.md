@@ -18,7 +18,7 @@
 3. [Avatares: 3D (.vrm), 2D (.pmnk) y PNGTuber](#3-avatares-3d-vrm-2d-pmnk-y-pngtuber)
 4. [Cámara IA, guía por ratón, teléfono y micrófono](#4-cámara-ia-guía-por-ratón-teléfono-y-micrófono)
 5. [Seguimiento de manos 3D y bailes (.vrma)](#5-seguimiento-de-manos-3d-y-bailes-vrma)
-6. [Apariencia, poses y física del cabello (SpringBone)](#6-apariencia-poses-y-física-del-cabello-springbone)
+6. [Apariencia, ropa, piel y poses](#6-apariencia-ropa-piel-y-poses)
 7. [Expresiones faciales y atajos globales](#7-expresiones-faciales-y-atajos-globales)
 8. [Salida limpia para OBS Studio y Discord](#8-salida-limpia-para-obs-studio-y-discord)
 9. [Integración con Twitch (Canjes de Puntos + Chat)](#9-integración-con-twitch-canjes-de-puntos--chat)
@@ -30,7 +30,7 @@
 ## 1. Descarga, instalación y actualizaciones
 
 ### Descarga portable (recomendada)
-1. Descarga **`VRM-Traker-v0.2.9-con-clave.zip`** desde [pmnkvt.com](https://pmnkvt.com) o desde el repositorio portable. Lleva contraseña para que el antivirus no lo bloquee al bajarlo: **`pmnk123`**.
+1. Descarga **`VRM-Traker-v0.3.0-con-clave.zip`** desde [pmnkvt.com](https://pmnkvt.com) o desde el repositorio portable. Lleva contraseña para que el antivirus no lo bloquee al bajarlo: **`pmnk123`**.
 2. Descomprime la carpeta en cualquier ubicación con permisos de escritura (por ejemplo `C:\VRM-Traker\`).
 3. Ejecuta **`vrm_traker.exe`**.
    - **Instancia única:** si intentas abrir `vrm_traker.exe` cuando ya está ejecutándose, enfoca automáticamente tu ventana abierta en lugar de abrir copias repetidas.
@@ -178,16 +178,28 @@ Tu teléfono puede hacer de webcam: mueve la cara, los brazos y las manos del pe
 
 ---
 
-## 6. Apariencia, poses y física del cabello (SpringBone)
+## 6. Apariencia, ropa, piel y poses
 
 La sección **Apariencia** enseña las pestañas que sirven con tu avatar:
 - **Iluminación** (solo 3D): 4 estilos rápidos (*Anime Natural*, *Cálido*, *Neón Gamer*, *Suave Pastel*) más controles de luz principal, relleno, sombras toon, brillo de bordes, sombra en el suelo, exposición y saturación.
 - **Ojos y Texturas** (solo 3D): cambia los ojos, la cara, el pelo, la piel o la ropa de tu modelo. Se guarda por separado para cada modelo y tu archivo `.vrm` no se modifica.
+  - **Piel:** seis estilos (*Porcelana*, *Rosada*, *Maquillada*, *Natural*, *Con pecas* y *Con brillo*) con rubor, labios, contorno, pecas y poros, cada uno con su deslizador. **Luz: De estudio** ilumina a todo el personaje con una luz suave; con **La de «Iluminación»** manda esa pestaña. **La del modelo** lo quita todo.
   - **Resplandor** (`0 – 1.5`) enciende una luz propia con un halo, ideal para los ojos, que también puede subir y bajar sola. **Brillo**, **Saturación** y **Teñir** cambian el color.
   - **Texturas:** pulsa **Guardar textura…** para sacar el dibujo en PNG, píntalo en tu programa y cárgalo con **Cambiar imagen…** (PNG, JPG o WebP). No muevas después ese archivo: el programa lo lee desde donde lo guardaste.
   - **Nombre:** ponle uno a una textura (por ejemplo «Mechas») para elegirla en los canjes de Twitch. Las que se llaman igual cambian juntas, también en otros modelos.
   - **Quitar con el canje «Dejar calvo»:** aparece en las texturas del pelo. Desmárcalo si esa textura es un gorro, unas orejas o un adorno.
   - **Restablecer todo el modelo** le devuelve su aspecto original.
+- **Físicas** (solo 3D): todo lo que se mueve solo.
+  - **Ropa con movimiento real:** la ropa del modelo cuelga, se arruga y choca con el cuerpo. Viene apagada, porque usa más procesador: en uno de 8 núcleos, cerca de un 3 % en **Normal** y un 9 % en **Fino**. Solo se mueven las partes cuyo nombre dice que son ropa; en **Prendas** eliges cuáles y de qué tela es cada una (algodón, punto, vaquera, seda, cuero o nailon).
+  - **Calcular con:** el **Procesador** deja la gráfica libre para el juego. Con la **Gráfica**, lo que gasta la ropa en el procesador baja casi a la mitad; si el juego ya la tiene al máximo, puede perder algún fotograma.
+  - **Con el ratón, sobre la ropa:** en la ventana del avatar, haz clic y arrastra para **tirar de ella** o **echarle agua**. **Mover la cámara** deja el ratón como siempre.
+  - **Se puede romper:** si tiras mucho, se abre. En el pecho y las caderas no se abre nunca. **Arreglar la ropa** la deja como nueva, y con **Se arregla sola** los rotos se cierran poco a poco.
+  - **Agua:** **Cubo de agua** (de 30 a 1000 ml, cada vez en un sitio distinto), **Lluvia** y **Secar**. La ropa mojada se oscurece, gotea y se seca sola en los minutos que digas.
+  - **Física y movimiento corporal natural:** los hombros y la columna acompañan a la cabeza, con respiración y cambios de peso.
+  - **Física del cabello y ropa (SpringBone + Colisiones):** opcional, para los modelos que traen esos huesos.
+    - Compatible con **VRM 0.x** (`secondaryAnimation`) y **VRM 1.0** (`VRMC_springBone`).
+    - Al abrir un modelo, el programa mide la forma de su cuerpo y la suma a los colisionadores que traiga, para que el pelo, la ropa y los brazos lo atraviesen menos.
+    - Puedes activarlo/desactivarlo cuando quieras y regular su suavidad (`0.25 – 1.80`).
 - **Colores** (2D y PNGTuber): brillo, saturación y tinte del dibujo, como se explica en el apartado 3.
 - **Fondo:** pon algo detrás de tu personaje. El modelo 3D y la imagen 2D llevan cada uno el suyo.
   - **Elige uno de los 8 incluidos** o carga el tuyo con **Añadir archivo…**, o arrastrándolo a esta pestaña. No muevas después ese archivo: el programa lo lee desde donde está.
@@ -203,10 +215,7 @@ La sección **Apariencia** enseña las pestañas que sirven con tu avatar:
   - Los demás: **Cámara en mano**, **Bordes oscuros**, **Colores separados**, **Ensueño**, **Bajo el agua**, **Cinta VHS**, **Interferencias**, **Píxeles**, **Cómic**, **Blanco y negro**, **Cine antiguo**, **Arcoíris**, **Neón**, **Dibujo a lápiz**, **Cámara térmica**, **Holograma**, **Lluvia en el cristal**, **Latido**, **Remolino**, **Espejo**, **Caleidoscopio** y **Cabeza abajo**.
   - También puedes ponerlos como canje de Twitch, para que duren solo un rato.
 - **Posición** (2D y PNGTuber): tamaño y sitio del dibujo en la ventana y en OBS.
-- **Poses y Posición** (solo 3D): 5 poses predefinidas, controles finos de cámara 3D y el motor opcional de **Física del cabello y ropa (SpringBone + Colisiones)**:
-  - Compatible con **VRM 0.x** (`secondaryAnimation`) y **VRM 1.0** (`VRMC_springBone`).
-  - Al abrir un modelo, el programa mide la forma de su cuerpo y la suma a los colisionadores que traiga, para que el pelo, la ropa y los brazos lo atraviesen menos.
-  - Puedes activarlo/desactivarlo cuando quieras y regular su suavidad (`0.25 – 1.80`).
+- **Poses y Posición** (solo 3D): 5 poses predefinidas, el encuadre de la cámara y las manos vistas desde arriba.
 - **Ventana:** modo siempre visible, sin bordes, fondo transparente, bloqueo de clics (*click-through*) y tamaños rápidos.
 - La salida a OBS tiene ahora su propia sección en el menú: **OBS** (apartado 8).
 
@@ -267,6 +276,7 @@ Conecta tu canal para que tus espectadores activen bailes, expresiones, efectos 
        - **Imagen propia:** usa la tuya, mejor un PNG con fondo transparente.
        - Decides la cantidad, el tamaño, la fuerza del golpe, a dónde va, el volumen y cuánto dura la mancha.
        - En OBS se ve dentro del recuadro de tu avatar. El golpe suena en tu PC y también por la «Pantalla de canjes», si la tienes puesta en OBS.
+     - **Ropa y agua:** **Lluvia**, **Secar la ropa** o **Arreglar la ropa**. El cubo está en **Lanzar algo → Agua**. Necesitan las **Físicas** encendidas en ese modelo.
      - **Leer el mensaje en voz alta:** una voz lee lo que escribe el espectador, sin internet ni coste, y el personaje mueve la boca. De entrada usa las voces de Windows; con **Descargar voces naturales** (unos 400 MB, una sola vez) tienes 10 voces mucho más humanas, 5 de mujer y 5 de hombre, en español, inglés, japonés y 28 idiomas más. El chino lo lee Windows, si tiene instalada una voz china. Son voces creadas con IA: avisa a tu público, por ejemplo en el título del canje, y no las uses para hacerte pasar por alguien. **Escuchar** las prueba solo en tu PC. Eliges la voz, el volumen, la velocidad, el tono, el máximo de letras y las palabras que no se leen. En **Gente a la que no se le lee nada** escribes los nombres de quien no quieras oír. Los enlaces no se leen, y si un mensaje no se puede leer (solo lleva enlaces o emojis, o está en un idioma sin voz), dice «Lo siento, no puedo leer esto». A las teclas pegadas («aaaaaaa») y a los textos copiados una y otra vez les contesta con una broma; si quitas esa opción, los lee una o dos veces. Las risas se leen. El canje tiene que pedir un texto; con un comando, lee lo que va detrás.
      - **Mostrar en pantalla:** una imagen, un GIF, un vídeo o un sonido encima de tu escena de OBS. Eliges un sitio fijo o al azar, el tamaño, cuántas salen y cómo entran. Necesita la **Pantalla de canjes** (apartado 8).
      - **Cambiar modelo .vrm:** elige otro de tus modelos por su retrato.

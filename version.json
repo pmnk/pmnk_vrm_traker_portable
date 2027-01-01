@@ -1,10 +1,10 @@
 {
     "channel":  "stable",
-    "zip_file":  "VRM-Traker-v0.2.9-con-clave.zip",
-    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.2.9-update.zip",
-    "published_at":  "2026-12-29T19:20:48-05:00",
+    "zip_file":  "VRM-Traker-v0.3.0-con-clave.zip",
+    "download_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/VRM-Traker-v0.3.0-update.zip",
+    "published_at":  "2027-01-01T03:15:01-05:00",
     "apk_file":  "VRM-Tracker-Camara.apk",
-    "version":  "0.2.9",
+    "version":  "0.3.0",
     "exe_url":  "https://raw.githubusercontent.com/pmnk/pmnk_vrm_traker_portable/main/vrm_traker.exe",
-    "notes":  "Tu avatar reacciona cuando te siguen, se suscriben, regalan suscripciones, mandan bits o llega una raid, con tu mensaje en voz alta o en OBS. Un canje puede hacer varias cosas, cada una a su tiempo, y cambiar según el modelo. 10 voces naturales para leer mensajes (descarga opcional y gratis). Eliges quién usa cada comando, y la voz y los golpes suenan también en OBS."
+    "notes":  "La ropa de tu modelo se mueve como tela de verdad: cuelga, se arruga, se estira y se rompe si tiras de ella con el ratón (apagada de fábrica, en Apariencia \u003e Físicas). Cubo de agua y lluvia: la ropa se moja, gotea y se seca. Puede calcularla el procesador o la gráfica. Canjes nuevos: cubo de agua, lluvia, secar y arreglar. Piel con seis estilos, rubor, labios y luz de estudio. Icono nuevo de 2027. ¡Feliz año!"
 }

@@ -13,7 +13,7 @@
 
 ## 1. Download, Portable Setup & Updates
 
-1. Download **`VRM-Traker-v0.2.9-con-clave.zip`** from [pmnkvt.com](https://pmnkvt.com) or the portable repository. It has a password so antivirus does not block the download: **`pmnk123`**.
+1. Download **`VRM-Traker-v0.3.0-con-clave.zip`** from [pmnkvt.com](https://pmnkvt.com) or the portable repository. It has a password so antivirus does not block the download: **`pmnk123`**.
 2. Extract the folder anywhere with write access (for example `C:\VRM-Traker\`) and run **`vrm_traker.exe`**.
    - Single-instance protection: launching `vrm_traker.exe` when already open automatically brings your existing window to the front instead of opening duplicates.
    - If Windows SmartScreen displays *"Windows protected your PC"* on first run, click **More info → Run anyway**.
@@ -120,17 +120,26 @@ Each kind has its own tab and remembers what you were using. Looking at a tab do
 
 ---
 
-## 6. Appearance, Poses & Optional Hair Physics (`SpringBone`)
+## 6. Appearance, clothes, skin and poses
 
 The **Appearance** section shows the tabs that work with your avatar:
 
 - **Lighting** (3D only): 4 presets (*Natural Anime*, *Warm*, *Neon Gamer*, *Soft Pastel*) plus light direction, fill light, toon shadows, rim glow, ground shadow, exposure, and saturation.
 - **Eyes & Textures** (3D only): change the eyes, face, hair, skin or clothes of your model. Changes are saved separately for each model and your `.vrm` file is never modified.
+  - **Skin:** six styles (*Porcelain*, *Rosy*, *Made up*, *Natural*, *Freckled* and *Dewy*) with blush, lips, contour, freckles and pores, each with its own slider. The studio light gives the whole character a soft light; you can also keep the one from **Lighting**. **As in the model** removes everything.
   - **Glow** (`0 – 1.5`) turns on a light of its own with a halo, ideal for the eyes, and it can rise and fall by itself. **Brightness**, **Saturation** and **Tint** change the color.
   - **Textures:** click **Save texture…** to export the artwork as PNG, paint it in your own program and load it with **Change image…** (PNG, JPG or WebP). Do not move that file afterwards: the app reads it from where you saved it.
   - **Name:** give a texture one (for example “Streaks”) so you can pick it in Twitch redeems. Textures that share a name change together, in other models too.
   - **Remove with the “Go bald” redeem:** shown for hair textures. Untick it if that texture is a hat, ears or an ornament.
   - **Reset whole model** brings back its original look.
+- **Physics** (3D only): everything that moves on its own.
+  - **Clothes that move for real:** the model’s clothes hang, wrinkle and bump into the body. Off by default, because it uses more CPU: on an 8-core one, about 3% on **Normal** and 9% on **Fine**. Only the parts whose name says they are clothes move; in **Garments** you choose which ones and what fabric each one is (cotton, knit, denim, silk, leather or nylon).
+  - **Calculate with:** the **CPU** leaves the graphics card free for your game. With the **Graphics card**, what the clothes use on the CPU drops to almost half; if your game already has it at its limit, it may lose a few frames.
+  - **With the mouse, on the clothes:** in the avatar window, click and drag to **pull them** or **pour water**. **Move the camera** leaves the mouse as usual.
+  - **It can tear:** pull hard and the fabric opens. It never opens on the chest or the hips. **Mend the clothes** makes them like new, and with **It mends itself** the tears close little by little.
+  - **Water:** **Bucket of water** (30 to 1000 ml, in a different place each time), **Rain** and **Dry**. Wet clothes turn darker, drip and dry on their own in the minutes you choose.
+  - **Natural body physics & motion:** shoulders and spine follow the head, with breathing and weight shifts.
+  - **Hair & cloth physics (SpringBone + Collisions):** optional, for **VRM 0.x & 1.0** models that include those bones. When you open a model, the app measures the shape of its body so hair, clothes and arms go through it less. Smoothness: `0.25 – 1.80`.
 - **Colors** (2D and PNGTuber): brightness, saturation and tint of the drawing, as explained in section 3.
 - **Background:** put something behind your character. The 3D model and the 2D image each have their own.
   - **Pick one of the 8 included** or load yours with **Add file…**, or by dragging it onto this tab. Do not move that file afterwards: the app reads it from where it is.
@@ -147,7 +156,7 @@ The **Appearance** section shows the tabs that work with your avatar:
   - The others: **Handheld camera**, **Dark edges**, **Split colors**, **Dreamy**, **Underwater**, **VHS tape**, **Glitch**, **Pixels**, **Comic**, **Black and white**, **Old film**, **Rainbow**, **Neon**, **Pencil sketch**, **Thermal camera**, **Hologram**, **Rain on glass**, **Heartbeat**, **Swirl**, **Mirror**, **Kaleidoscope** and **Upside down**.
   - You can also use them as Twitch redeems, so they only last a while.
 - **Position** (2D and PNGTuber): size and place of the drawing in the window and in OBS.
-- **Poses & Hair/Cloth Physics (Optional, 3D only):** 5 preset poses plus native **VRM 0.x & 1.0 SpringBone physics + body colliders** (when you open a model, the app measures the shape of its body so hair, clothes and arms go through it less). Toggle on/off and adjust smoothness (`0.25 – 1.80`) anytime in **Appearance → Poses & Framing**.
+- **Poses & Framing** (3D only): 5 preset poses, the camera framing and the hands seen from above.
 - **Window:** always-on-top toggle, borderless, transparent background, click-through, and quick sizes.
 
 ---
@@ -198,6 +207,7 @@ Viewers can trigger dances, expressions, effects and poses, or transform your ch
        - **Your own image:** use yours, ideally a PNG with a transparent background.
        - You set how many, the size, how hard they hit, where they go, the volume and how long stains last.
        - In OBS it shows inside your avatar’s source. The hit plays on your PC and also through the “Redeem screen”, if you have it in OBS.
+     - **Clothes and water:** **Rain**, **Dry the clothes** or **Mend the clothes**. The bucket is in **Throw something → Water**. They need **Physics** turned on for that model.
      - **Read the message aloud:** a voice reads what the viewer writes, with no internet and no cost, and the character moves its mouth. At first it uses the Windows voices; with **Download natural voices** (about 400 MB, only once) you get 10 voices that sound much more human, 5 women and 5 men, in English, Spanish, Japanese and 28 more languages. Windows reads Chinese, if it has a Chinese voice installed. These voices are made with AI: tell your audience, for example in the title of the reward, and do not use them to impersonate anyone. **Listen** tries them only on your PC. You choose the voice, volume, speed, pitch, maximum length and the words that are not read. In **People whose messages are not read** you write the names of anyone you do not want to hear. Links are not read, and if a message cannot be read (only links or emojis, or a language with no voice), it says “Sorry, I can't read this.” Stuck keys (“aaaaaaa”) and text pasted over and over get a joke in return; if you turn that option off, they are read once or twice. Laughs are read. The reward must ask for a text; with a command, it reads what comes after it.
      - **Show on screen:** an image, a GIF, a video or a sound on top of your OBS scene. You choose a fixed or random spot, the size, how many appear and how they come in. It needs the **Redeem screen** (section 8).
      - **Switch .vrm model:** pick another of your models by its portrait.
